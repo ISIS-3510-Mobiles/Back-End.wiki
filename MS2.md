@@ -1,6 +1,3 @@
-# ISIS3510 - Wiki
-
-In this wiki, we add evidence of the team's weekly work.
 
 ## MS2
 
