@@ -6,7 +6,7 @@
 Introduce yourself, explain the purpose of the interview, ensure confidentiality, and obtain the participant's consent to participate and record the interview.
 
 **Script:**  
-"Hi, my name is [Your Name]. We are developing an app called 'Logra tu Ahorro UAndes' to help students at Universidad de los Andes better manage their weekly and monthly expenses. We would like to record this interview for academic purposes and we will be kept your responses confidential. Would you be comfortable with us recording your voice during this interview, and would you like to participate?"
+"Hi, my name is [Your Name]. We are developing an app called 'Logra tu Ahorro UniAndes' to help students at Universidad de los Andes better manage their weekly and monthly expenses. We would like to record this interview for academic purposes and we will be kept your responses confidential. Would you be comfortable with us recording your voice during this interview, and would you like to participate?"
 
 ## Getting to Know the Interviewee
 
@@ -55,7 +55,7 @@ Gather final thoughts and thank the interviewee for their time.
 
 **Questions:**
 - "Is there anything else you would like to add or any suggestions to improve this app concept?"
-- "Would you like to be kept informed about the development of 'Logra tu Ahorro UAndes'?"
+- "Would you like to be kept informed about the development of 'Logra tu Ahorro UniAndes'?"
 
 **Comment:**  
 "Thank you very much for your time and for sharing your insights. Your feedback is invaluable to us in developing this app."
