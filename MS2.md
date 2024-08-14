@@ -22,3 +22,8 @@ Safety is a growing concern, and many students are unprepared to handle emergenc
 
    - **Problem Solved:** **Lack of preparedness and quick response options during emergencies on campus.**
    - **Description:** This proposal focuses on enhancing campus safety by addressing the growing concern of students' unpreparedness for emergencies. It resolves the issue of lacking immediate access to safety resources and trained peers, which can be crucial for the well-being and safety of the university community.
+
+## Interviews 
+- [Interview On-campus safety Juan Pablo Hidalgo](https://github.com/ISIS-3510-Mobiles/Back-End/wiki/Interview-by-Juan-Pablo-Hidalgo-to-Laura-Hidalgo)
+- [Interview Structure logra tu ahorro UniAndes](https://github.com/ISIS-3510-Mobiles/Back-End/wiki/Interview-Structure-logra-tu-ahorro-UniAndes)
+- [Interview Structure ReUsAndes](https://github.com/ISIS-3510-Mobiles/Back-End/wiki/Interview-Structure-ReUsAndes)
