@@ -1,4 +1,4 @@
-##Structure
+## Structure
 Introduction
 
     Introduction and Purpose
@@ -48,6 +48,6 @@ Wrap-Up
         Let them know how their feedback will be used and any next steps.
 
 ## Interview
-(Link)[https://github.com/ISIS-3510-Mobiles/Back-End/blob/main/Laura%20interview.m4a]
+!(Link)[https://github.com/ISIS-3510-Mobiles/Back-End/blob/main/Laura%20interview.m4a]
 ## Summary
-(Link)[https://github.com/ISIS-3510-Mobiles/Back-End/blob/main/Sumary.m4a]
+!(Link)[https://github.com/ISIS-3510-Mobiles/Back-End/blob/main/Sumary.m4a]
