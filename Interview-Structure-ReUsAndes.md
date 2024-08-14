@@ -1,4 +1,4 @@
-#Introduction and Consent 
+# Introduction and Consent 
 
  
 
@@ -14,7 +14,7 @@ Question:
 
  
 
-#Getting to Know the Interviewee 
+# Getting to Know the Interviewee 
 
 Purpose: Understand the interviewee's personal context, such as their semester of study, major, and fashion preferences. 
 
@@ -38,7 +38,7 @@ Questions:
 
  
 
-#Identifying the Problem 
+# Identifying the Problem 
 
  
 
@@ -58,7 +58,7 @@ Questions:
 
  
 
-#Evaluating the Marketplace Concept 
+# Evaluating the Marketplace Concept 
 
  
 
@@ -78,7 +78,7 @@ Questions:
 
  
 
-#Interaction with Technology 
+# Interaction with Technology 
 
  
 
@@ -95,7 +95,7 @@ Questions:
 "What type of notifications or alerts would you like to receive from an app like this?" 
 
 
-#Closing and Reflection 
+# Closing and Reflection 
 
  
 
@@ -113,7 +113,7 @@ Questions:
 
  
 
-#Appreciation  
+# Appreciation  
 
  
 
