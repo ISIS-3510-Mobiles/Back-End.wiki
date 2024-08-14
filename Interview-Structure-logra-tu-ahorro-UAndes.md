@@ -1,4 +1,4 @@
-# Interview for the Development of the App "Logra tu Ahorro UAndes"
+# Structure
 
 ## Introduction and Consent
 
