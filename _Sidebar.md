@@ -5,4 +5,5 @@
 - [Interview On-campus safety Juan Pablo Hidalgo](https://github.com/ISIS-3510-Mobiles/Back-End/wiki/Interview-by-Juan-Pablo-Hidalgo-to-Laura-Hidalgo)
 - [Interview Structure logra tu ahorro UniAndes](https://github.com/ISIS-3510-Mobiles/Back-End/wiki/Interview-Structure-logra-tu-ahorro-UniAndes)
 - [Interview Structure ReUsAndes](https://github.com/ISIS-3510-Mobiles/Back-End/wiki/Interview-Structure-ReUsAndes)
+- [Interview Structure StartUp Uniandes](https://github.com/ISIS-3510-Mobiles/Back-End/wiki/Interview-Structure-StartUp-Uniandes)
 
