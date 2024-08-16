@@ -131,29 +131,25 @@ Comment:
 
 ## Interview 1 by Andrés Galvis
 https://github.com/user-attachments/assets/adb3c695-6588-4d07-bbff-f9573ac1b512
+
+### Insights Interview 1
+
+| **What**                                                                                               | **How**                                                                                               | **Why**                                                                                                                                              | **Who**                                                     |
+|--------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------|
+| The user has clothes he is not currently using | The user is feeling unsatisffied having those clothes taking space in his wardrope.  | The user is not using tthem either because he does not like the style or didn´t fit him. | Student with a specific style, who sometimes gets clothes that don´t fit him or his style.                |
+| The user buys second hand clothing once or twice per month.    | The user has to go to the caracas avenue to buy second hand clothes.                            | The caracas avenue is known for having good second hand clothe stores.                                 | Student who buys second hand clothing and has specific stores where he buys them.                  |
+| The user does not find clothes that match his style. | The user approaches the store and does not find clothes that satisfy him according to his style. | Second hand stores do not have clothing for his style avaliable at all times.                                 | Student who sometimes can´t find clothes his style.                |
+| A second hand marketplace avaliable on mobiles, with reliable sellers.   | University students could be more reliable than buying clothes from a store from a stranger. | University student belong to a community and that might cause them to be more commited to sell quality clothing.               | Engineering Student who trusts other Students more than strangers.                |
+
+
 ## Interview 2 by Felipe Rueda
-https://github.com/user-attachments/assets/06f31d47-73c9-477f-9d8b-2c152ce80569
+https://github.com/ISIS-3510-Mobiles/Back-End/blob/main/docs/MS2/EcoStyle/Audio%20interview%20Felipe%20Rueda.mp3
 
+### Insights Interview 2
 
+| **What**                                                                 | **How**                                                                 | **Why**                                                                      | **Who**                                              |
+|--------------------------------------------------------------------------|--------------------------------------------------------------------------|-------------------------------------------------------------------------------|------------------------------------------------------|
+| The user feels that clothing is expensive and difficult to find in suitable sizes. | The user finds clothing options, but they are disorganized and hard to browse. | Available options are not very active or well-organized. | Someone who likes clothing but has trouble finding second-hand options that work for them. |
+| The user tries to sell or buy second-hand clothing.                       | The user uses mobile apps to try to buy or sell used clothing.             | They don’t find good options for second-hand clothing.                        | Someone looking for budget-friendly alternatives to match their style. |
+| The user shops in Bogotá or on local Instagram profiles.                  | The user explores physical stores and social media profiles to find second-hand clothing. | It’s hard to find suitable options, and in-person shopping isn’t always successful. | Student who trusts local or university recommendations more. |
 
-
-
-
-## Insights Interview 1
-
-| **What**                                                                                               | **How**                                                                                               | **Why**                                                                                                                                              | **Who**                                                     |
-|--------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------|
-| The user has clothes he is not currently using | The user is feeling unsatisffied having those clothes taking space in his wardrope.  | The user is not using tthem either because he does not like the style or didn´t fit him. | Student with a specific style, who sometimes gets clothes that don´t fit him or his style.                |
-| The user buys second hand clothing once or twice per month.    | The user has to go to the caracas avenue to buy second hand clothes.                            | The caracas avenue is known for having good second hand clothe stores.                                 | Student who buys second hand clothing and has specific stores where he buys them.                  |
-| The user does not find clothes that match his style. | The user approaches the store and does not find clothes that satisfy him according to his style. | Second hand stores do not have clothing for his style avaliable at all times.                                 | Student who sometimes can´t find clothes his style.                |
-| A second hand marketplace avaliable on mobiles, with reliable sellers.   | University students could be more reliable than buying clothes from a store from a stranger. | University student belong to a community and that might cause them to be more commited to sell quality clothing.               | Engineering Student who trusts other Students more than strangers.                |
-
-
-## Insights Interview 2
-
-| **What**                                                                                               | **How**                                                                                               | **Why**                                                                                                                                              | **Who**                                                     |
-|--------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------|
-| The user has clothes he is not currently using | The user is feeling unsatisffied having those clothes taking space in his wardrope.  | The user is not using tthem either because he does not like the style or didn´t fit him. | Student with a specific style, who sometimes gets clothes that don´t fit him or his style.                |
-| The user buys second hand clothing once or twice per month.    | The user has to go to the caracas avenue to buy second hand clothes.                            | The caracas avenue is known for having good second hand clothe stores.                                 | Student who buys second hand clothing and has specific stores where he buys them.                  |
-| The user does not find clothes that match his style. | The user approaches the store and does not find clothes that satisfy him according to his style. | Second hand stores do not have clothing for his style avaliable at all times.                                 | Student who sometimes can´t find clothes his style.                |
-| A second hand marketplace avaliable on mobiles, with reliable sellers.   | University students could be more reliable than buying clothes from a store from a stranger. | University student belong to a community and that might cause them to be more commited to sell quality clothing.               | Engineering Student who trusts other Students more than strangers.                |
