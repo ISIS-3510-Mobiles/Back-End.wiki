@@ -136,6 +136,10 @@ https://drive.google.com/file/d/1qCqAGoD9nEL6zWDMOQ_mFwb-L5ONMkkh/view?usp=shari
 ### Journey Map by Felipe Rueda
 ![image](https://github.com/user-attachments/assets/ef359a06-8bf5-48ae-b906-3f795bc99fb0)
 
+### Journey Map 2 by Juan Pablo Hidalgo
+![Desktop(3)](https://github.com/user-attachments/assets/8f23537a-5481-44f0-9fbf-65072d6419db)
+
+
 
 
 ## Insights Interview 1
