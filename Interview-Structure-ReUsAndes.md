@@ -133,6 +133,9 @@ Comment:
 https://github.com/user-attachments/assets/adb3c695-6588-4d07-bbff-f9573ac1b512
 ## Interview 2
 https://drive.google.com/file/d/1qCqAGoD9nEL6zWDMOQ_mFwb-L5ONMkkh/view?usp=sharing
+### Journey Map
+![image](https://github.com/user-attachments/assets/ef359a06-8bf5-48ae-b906-3f795bc99fb0)
+
 
 
 ## Insights Interview 1
