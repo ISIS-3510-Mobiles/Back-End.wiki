@@ -56,3 +56,6 @@ Gather final thoughts and thank the interviewee for their time.
 
 **Comment:**
 "Thank you very much for your time and for sharing your opinion. Your feedback is very valuable to us in developing this app."
+
+## Interview
+[Link](https://github.com/ISIS-3510-Mobiles/Back-End/blob/main/docs/MS2/Startup%20Uniandes/Interview%20David%20Burgos%20-%20StartUp%20Uniandes.m4a)
