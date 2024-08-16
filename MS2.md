@@ -29,6 +29,12 @@ Safety is a growing concern, and many students are unprepared to handle emergenc
 - [Interview Structure logra tu ahorro UniAndes](https://github.com/ISIS-3510-Mobiles/Back-End/wiki/Interview-Structure-logra-tu-ahorro-UniAndes)
 - [Interview Structure ReUsAndes by Andrés Galvis and Felipe Rueda ](https://github.com/ISIS-3510-Mobiles/Back-End/wiki/Interview-Structure-ReUsAndes)
 
+### Journey Map by Felipe Rueda
+![image](https://github.com/user-attachments/assets/ef359a06-8bf5-48ae-b906-3f795bc99fb0)
+
+### Journey Map 2 by Juan Pablo Hidalgo
+![Desktop(3)](https://github.com/user-attachments/assets/8f23537a-5481-44f0-9fbf-65072d6419db)
+
 ## Video
 [Youtube](https://youtu.be/GR8C4phWZ1E)
 
