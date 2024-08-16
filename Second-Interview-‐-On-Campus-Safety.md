@@ -48,11 +48,11 @@ Wrap-Up
         Let them know how their feedback will be used and any next steps.
 
 ## Interview
-[Link](https://github.com/ISIS-3510-Mobiles/Back-End/blob/main/Second%20Intervew%20Campus%20Safety.m4a)
+[Link](https://github.com/ISIS-3510-Mobiles/Back-End/blob/main/docs/MS2/Campus%20safety/Second%20Intervew%20Campus%20Safety.m4a)
 ## Transcript
-[Link](https://github.com/ISIS-3510-Mobiles/Back-End/blob/main/Transcript%20Second%20Interview.pdf)
+[Link](https://github.com/ISIS-3510-Mobiles/Back-End/blob/main/docs/MS2/Campus%20safety/Transcript%20Second%20Interview.pdf)
 ## Summary
-[Link](https://github.com/ISIS-3510-Mobiles/Back-End/blob/main/Sumary.pdf)
+[Link](https://github.com/ISIS-3510-Mobiles/Back-End/blob/main/docs/MS2/Campus%20safety/Sumary.pdf)
 
 ## Insights
 
