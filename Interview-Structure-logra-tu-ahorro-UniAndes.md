@@ -62,11 +62,11 @@ Gather final thoughts and thank the interviewee for their time.
 
 ## Interview
 
-[Link](https://github.com/ISIS-3510-Mobiles/Back-End/blob/main/Complete%20interview%20logra%20tu%20ahorro%20uniandes.mp4)
+[Link](https://github.com/ISIS-3510-Mobiles/Back-End/blob/main/docs/MS2/Logra%20tu%20ahorro/Complete%20interview%20logra%20tu%20ahorro%20uniandes.mp4)
 
 ## Summary
 
-[Link](https://github.com/ISIS-3510-Mobiles/Back-End/blob/main/Sumary%20logra%20tu%20ahorro%20uniandes.mp4)
+[Link](https://github.com/ISIS-3510-Mobiles/Back-End/blob/main/docs/MS2/Logra%20tu%20ahorro/Sumary%20logra%20tu%20ahorro%20uniandes.mp4)
 
 
 ## Insights
