@@ -1,4 +1,4 @@
-### Problematicas
+# Problematicas
 ## 1) StartUp Uniandes
 A crowdfunding app for projects within the University, providing investment opportunities and funding for projects. Each project will be associated with a risk factor so that students know how profitable a project is and the likelihood of recovering and earning more from their investment.
 
