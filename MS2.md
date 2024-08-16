@@ -27,4 +27,4 @@ Safety is a growing concern, and many students are unprepared to handle emergenc
 - [Interview On-campus safety Juan Pablo Hidalgo](https://github.com/ISIS-3510-Mobiles/Back-End/wiki/Interview-by-Juan-Pablo-Hidalgo-to-Laura-Hidalgo)
 - [Second Interview On-campus Safety David Leon](https://github.com/ISIS-3510-Mobiles/Back-End/wiki/Second-Interview-%E2%80%90-On-Campus-Safety)
 - [Interview Structure logra tu ahorro UniAndes](https://github.com/ISIS-3510-Mobiles/Back-End/wiki/Interview-Structure-logra-tu-ahorro-UniAndes)
-- [Interview Structure ReUsAndes](https://github.com/ISIS-3510-Mobiles/Back-End/wiki/Interview-Structure-ReUsAndes)
+- [Interview Structure ReUsAndes by Andrés Galvis and Felipe Rueda ](https://github.com/ISIS-3510-Mobiles/Back-End/wiki/Interview-Structure-ReUsAndes)
