@@ -132,7 +132,7 @@ Comment:
 ## Interview 1 by Andrés Galvis
 https://github.com/user-attachments/assets/adb3c695-6588-4d07-bbff-f9573ac1b512
 ## Interview 2 by Felipe Rueda
-https://drive.google.com/file/d/1qCqAGoD9nEL6zWDMOQ_mFwb-L5ONMkkh/view?usp=sharing
+https://github.com/ISIS-3510-Mobiles/Back-End/blob/main/docs/MS2/EcoStyle/Audio%20interview%20Felipe%20Rueda.mp3
 
 
 
