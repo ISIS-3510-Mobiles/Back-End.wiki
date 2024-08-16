@@ -33,7 +33,7 @@ Safety is a growing concern, and many students are unprepared to handle emergenc
 ![image](https://github.com/user-attachments/assets/ef359a06-8bf5-48ae-b906-3f795bc99fb0)
 
 ### Journey Map 2 by Juan Pablo Hidalgo
-![Desktop(3)](https://github.com/user-attachments/assets/8f23537a-5481-44f0-9fbf-65072d6419db)
+[![Desktop(3)](https://github.com/user-attachments/assets/8f23537a-5481-44f0-9fbf-65072d6419db)](https://www.figma.com/design/0HlbE7iRodubXg3B06ApA4/Customer-Journey-Map-(Copy)?node-id=43-235&t=jwX1aVhIPl5Bch3R-1)
 
 ## Video
 [Youtube](https://youtu.be/GR8C4phWZ1E)
