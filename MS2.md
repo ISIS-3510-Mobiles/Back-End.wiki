@@ -34,3 +34,6 @@ Safety is a growing concern, and many students are unprepared to handle emergenc
 
 ## Brainstorm
 [Figma](https://www.figma.com/board/Y90ASXbHICuGeQNXAHkXz3/brainstorm?node-id=0-1&t=gQYSJcFsB3FB3KAv-1)
+
+## Prototype
+[Figma](https://www.figma.com/design/sGVOnVIWEcPEYcTw2GYU5W/ReUsAndes?node-id=11-161&t=7aYho6hIuvrBfgOB-1)
