@@ -87,15 +87,11 @@ Each idea was accompanied by a brief explanation to clarify its purpose and pote
 
 Lastly, we shifted our focus to generating ideas for marketing campaigns. We explored various strategies to attract users, including:
 
-- Leveraging university confession pages for promotion
+- University confession pages for promotion
 - Creating referral programs
 - Employing email marketing targeted at students
 - Seasonal promotions
 - Partnerships with specialized stores
-
-We categorized these ideas under "Campaign 1," forming a cohesive plan that could be developed further to effectively reach our target audience.
-
----
 
 In summary, our brainstorming process was collaborative and methodical, enabling us to capture a diverse range of ideas across essential and additional features, as well as marketing strategies and innovative functionalities. This process provided a solid foundation for further development and strategic decision-making.
 
