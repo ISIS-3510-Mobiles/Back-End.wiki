@@ -30,8 +30,7 @@ Safety is a growing concern, and many students are unprepared to handle emergenc
 - [Interview Structure EcoStyle by Andrés Galvis and Felipe Rueda ](https://github.com/ISIS-3510-Mobiles/Back-End/wiki/Interview-Structure-EcoStyle)
 
 ### Journey Map by Andres Galvis
-[![Captura de pantalla 2024-08-16 231915](https://github.com/user-attachments/assets/a6498754-844b-42be-80f9-3ce6dd101bae)]
-(https://www.figma.com/design/gGD8IR0vdwxy3REZxxtkRG/Seler-journey-map?node-id=0-1&t=IO6ECUDND2osWkSD-1)
+[![Captura de pantalla 2024-08-16 231915](https://github.com/user-attachments/assets/a6498754-844b-42be-80f9-3ce6dd101bae)](https://www.figma.com/design/gGD8IR0vdwxy3REZxxtkRG/Seler-journey-map?node-id=0-1&t=IO6ECUDND2osWkSD-1)
 
 ### Journey Map 2 by Juan Pablo Hidalgo
 [![Desktop(6)](https://github.com/user-attachments/assets/db5937b7-6138-4660-b00a-73f742a27188)](https://www.figma.com/design/0HlbE7iRodubXg3B06ApA4/Customer-Journey-Map-(Copy)?node-id=43-235&t=jwX1aVhIPl5Bch3R-1)
