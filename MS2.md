@@ -63,8 +63,17 @@ We also dedicated a session to brainstorming additional features that would be *
 
 These ideas were collected and organized on colored sticky notes, allowing us to easily visualize and discuss which features could enhance our product. This helped us prioritize the features that could provide extra value without being essential.
 
+## Innovative Features
+In the next stage, we brainstormed *innovative features* that could set our product apart in the market. Proposed ideas included:
+
+- Virtual Try-On using AR technology
+- AI Stylist
+- Sustainability Tracking
+
+Each idea was accompanied by a brief explanation to clarify its purpose and potential impact. This structured approach allowed us to compare the innovative features and prioritize those with the highest potential to differentiate our product and appeal to users.
+
 ## Marketing Campaign Ideas
-In the next stage, we shifted our focus to generating ideas for marketing campaigns. We explored various strategies to attract users, including:
+Lastly, we shifted our focus to generating ideas for marketing campaigns. We explored various strategies to attract users, including:
 
 - Leveraging university confession pages for promotion
 - Creating referral programs
@@ -73,15 +82,6 @@ In the next stage, we shifted our focus to generating ideas for marketing campai
 - Partnerships with specialized stores
 
 We categorized these ideas under "Campaign 1," forming a cohesive plan that could be developed further to effectively reach our target audience.
-
-## Innovative Features
-Lastly, we brainstormed *innovative features* that could set our product apart in the market. Proposed ideas included:
-
-- Virtual Try-On using AR technology
-- AI Stylist
-- Sustainability Tracking
-
-Each idea was accompanied by a brief explanation to clarify its purpose and potential impact. This structured approach allowed us to compare the innovative features and prioritize those with the highest potential to differentiate our product and appeal to users.
 
 ---
 
