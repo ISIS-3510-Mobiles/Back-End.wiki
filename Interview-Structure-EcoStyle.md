@@ -132,6 +132,7 @@ Comment:
 ## Interview 1 by Andrés Galvis
 Most Important Parts
 https://github.com/user-attachments/assets/adb3c695-6588-4d07-bbff-f9573ac1b512
+
 ### Full Interview 1 by Andrés Galvis
 https://github.com/user-attachments/assets/20e8ed15-568b-4c91-b301-f30de66e1762
 
