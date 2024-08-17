@@ -47,7 +47,7 @@ In the brainstorming process as a team we started to generate and organize key i
 
 ## Must-Have Features
 
-<img width="862" alt="Captura de pantalla 2024-08-16 a la(s) 10 33 25 p  m" src="https://github.com/user-attachments/assets/7f5028f5-fea7-4e62-9310-061f594f4135">
+<img width="906" alt="Captura de pantalla 2024-08-16 a la(s) 10 33 12 p  m" src="https://github.com/user-attachments/assets/fcab824d-17f6-4535-956b-2cd93bb8765b">
 
 We began by brainstorming the *must-have* features essential for our project, these are some of the most important:
 
@@ -59,7 +59,7 @@ These features were identified as non-negotiable elements that the project needs
 
 ## Nice-to-Have Features
 
-<img width="906" alt="Captura de pantalla 2024-08-16 a la(s) 10 33 12 p  m" src="https://github.com/user-attachments/assets/fcab824d-17f6-4535-956b-2cd93bb8765b">
+<img width="862" alt="Captura de pantalla 2024-08-16 a la(s) 10 33 25 p  m" src="https://github.com/user-attachments/assets/7f5028f5-fea7-4e62-9310-061f594f4135">
 
 We also dedicated a session to brainstorming additional features that would be *nice to have* for our project. Each team member contributed ideas such as:
 
