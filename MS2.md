@@ -93,6 +93,8 @@ Lastly, we shifted our focus to generating ideas for marketing campaigns. We exp
 - Seasonal promotions
 - Partnerships with specialized stores
 
+These strategies will allow us to attract a broader audience and maximize our impact by combining direct promotions with strategic partnerships.
+
 In summary, our brainstorming process was collaborative and methodical, enabling us to capture a diverse range of ideas across essential and additional features, as well as marketing strategies and innovative functionalities. This process provided a solid foundation for further development and strategic decision-making.
 
 
