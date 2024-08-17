@@ -36,7 +36,7 @@ Safety is a growing concern, and many students are unprepared to handle emergenc
 [![Desktop(6)](https://github.com/user-attachments/assets/db5937b7-6138-4660-b00a-73f742a27188)](https://www.figma.com/design/0HlbE7iRodubXg3B06ApA4/Customer-Journey-Map-(Copy)?node-id=43-235&t=jwX1aVhIPl5Bch3R-1)
 
 ## Video
-[Youtube](https://youtu.be/GR8C4phWZ1E)
+[Youtube](https://youtu.be/D3IqfTBeyXE)
 
 ## Brainstorm
 [Figma](https://www.figma.com/board/Y90ASXbHICuGeQNXAHkXz3/brainstorm?node-id=0-1&t=gQYSJcFsB3FB3KAv-1)
