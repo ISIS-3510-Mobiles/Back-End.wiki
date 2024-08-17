@@ -46,6 +46,7 @@ Safety is a growing concern, and many students are unprepared to handle emergenc
 In the brainstorming process as a team we started to generate and organize key ideas across four specific areas: **Must-Have Features**, **Nice-to-Have Features**, **Marketing Campaign Ideas**, and **Innovative Functionalities**.
 
 ## Must-Have Features
+
 We began by brainstorming the *must-have* features essential for our project, these are some of the most important:
 
 - Detail of products
