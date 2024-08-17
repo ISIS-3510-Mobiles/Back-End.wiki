@@ -148,7 +148,10 @@ https://github.com/user-attachments/assets/20e8ed15-568b-4c91-b301-f30de66e1762
 
 
 ## Interview 2 by Felipe Rueda
+### Sumary:
 https://github.com/ISIS-3510-Mobiles/Back-End/blob/main/docs/MS2/EcoStyle/Audio%20interview%20Felipe%20Rueda.mp3
+### Interview Complete:
+https://github.com/ISIS-3510-Mobiles/Back-End/blob/main/docs/MS2/EcoStyle/Audio%20interview%20Felipe%20Rueda%20Complete.mp3
 
 ### Insights Interview 2
 
