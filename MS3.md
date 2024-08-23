@@ -85,11 +85,10 @@ In summary, our brainstorming process was collaborative and methodical, enabling
 ![Empathy map_2024-08-23_14-50-20](https://github.com/user-attachments/assets/213dbfe2-cb15-4796-82d1-18bd81a5a0d1)
 
 ### Empathy map 4
-![Empathy Map 4](https://github.com/user-attachments/assets/0c69ddb4-74d9-4e35-aa79-fe5298e3d6c6)
-
+![Empathy Map 4](https://github.com/user-attachments/assets/e2ea00ec-db62-46bd-81de-f994c6134058)
 
 ### Empathy map 5
-![Empathy Map 5](https://github.com/user-attachments/assets/29bce80e-040e-4448-9d3f-7c92297dd9d5)
+![Empathy Map 5](https://github.com/user-attachments/assets/96bc4292-0847-4510-a4f7-41962a7b750c)
 
 ## 4. Personas
 
