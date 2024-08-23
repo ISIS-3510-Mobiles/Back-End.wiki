@@ -1,6 +1,63 @@
 # MS3
 
 ## 1. Brainstorm
+[Figma](https://www.figma.com/board/Y90ASXbHICuGeQNXAHkXz3/brainstorm?node-id=0-1&t=gQYSJcFsB3FB3KAv-1)
+
+# Brainstorming Process
+
+In the brainstorming process as a team we started to generate and organize key ideas across four specific areas: **Must-Have Features**, **Nice-to-Have Features**, **Marketing Campaign Ideas**, and **Innovative Functionalities**.
+
+## Must-Have Features
+
+<img width="906" alt="Captura de pantalla 2024-08-16 a la(s) 10 33 12 p  m" src="https://github.com/user-attachments/assets/fcab824d-17f6-4535-956b-2cd93bb8765b">
+
+We began by brainstorming the *must-have* features essential for our project, these are some of the most important:
+
+- Detail of products
+- Payment Integration
+- User Authentication
+
+These features were identified as non-negotiable elements that the project needs to include to meet user expectations and ensure functionality.
+
+## Nice-to-Have Features
+
+<img width="862" alt="Captura de pantalla 2024-08-16 a la(s) 10 33 25 p  m" src="https://github.com/user-attachments/assets/7f5028f5-fea7-4e62-9310-061f594f4135">
+
+We also dedicated a session to brainstorming additional features that would be *nice to have* for our project. Each team member contributed ideas such as:
+
+- Virtual Try-On
+- Recommendation Engine
+- Social Feed
+
+These ideas were collected and organized on colored sticky notes, allowing us to easily visualize and discuss which features could enhance our product. This helped us prioritize the features that could provide extra value without being essential.
+
+## Innovative Features
+
+<img width="601" alt="Captura de pantalla 2024-08-16 a la(s) 10 32 40 p  m" src="https://github.com/user-attachments/assets/2eb2b2e8-78bf-4f68-bf1b-89fdebdf55b6">
+
+In the next stage, we brainstormed *innovative features* that could set our product apart in the market. Proposed ideas included:
+
+- Virtual Try-On using AR technology
+- AI Stylist
+- Sustainability Tracking
+
+Each idea was accompanied by a brief explanation to clarify its purpose and potential impact. This structured approach allowed us to compare the innovative features and prioritize those with the highest potential to differentiate our product and appeal to users.
+
+## Marketing Campaign Ideas
+
+<img width="683" alt="Captura de pantalla 2024-08-16 a la(s) 10 32 53 p  m" src="https://github.com/user-attachments/assets/80c686c1-ae3b-4c68-b717-0bec6a195660">
+
+Lastly, we shifted our focus to generating ideas for marketing campaigns. We explored various strategies to attract users, including:
+
+- University confession pages for promotion
+- Creating referral programs
+- Employing email marketing targeted at students
+- Seasonal promotions
+- Partnerships with specialized stores
+
+These strategies will allow us to attract a broader audience and maximize our impact by combining direct promotions with strategic partnerships.
+
+In summary, our brainstorming process was collaborative and methodical, enabling us to capture a diverse range of ideas across essential and additional features, as well as marketing strategies and innovative functionalities. This process provided a solid foundation for further development and strategic decision-making.
 
 ## 2. The Idea
 
