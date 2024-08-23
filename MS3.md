@@ -5,19 +5,19 @@
 
 ### Brainstorming Process
 
-In the brainstorming process as a team we started to generate and organize key ideas across four specific areas: **Must-Have Features**, **Nice-to-Have Features**, **Marketing Campaign Ideas**, and **Innovative Functionalities**. Using the class methodology, we’ve developed a range of ideas that balance practicality, user appeal, and innovation. These concepts aim to meet the needs and interests of our target audience by exploring logical solutions, engaging features, team favorites, and ambitious risks. These converging ideas are:
+In the brainstorming process as a team we started to generate and organize key ideas across four specific areas: **Must-Have Features**, **Nice-to-Have Features**, **Marketing Campaign Ideas**, and **Innovative Functionalities**. Using the class methodology, we’ve developed a range of ideas that balance practicality, user appeal, and innovation. These concepts aim to meet the needs and interests of our target audience by exploring logical solutions, engaging features, team favorites, and ambitious risks. 
 
-- The Rational Choice:
-A straightforward app where students can easily buy, sell, or trade clothes with one another. It’s a simple, campus-specific marketplace that helps students find affordable outfits, keeping things practical and budget-friendly.
+#### Converging Ideas
 
-- Most Likely to Delight:
-An app feature that suggests clothing based on your style, what’s trending on campus, or what your friends are wearing. This AI-driven recommendation system would make shopping fun and personal, grabbing attention by showcasing what’s hot among students.
+![Converging Ideas](https://github.com/user-attachments/assets/4c2b552a-5585-4a60-aac1-e236478a6083)
 
-- The Darling:
-Curated collections of second-hand clothing that reflect university pride. Like school colors, logos, and vintage pieces. It’s a way to shop sustainably while connecting with the campus community and showing off school spirit.
+- The Rational Choice: A simple, campus-focused marketplace where students can easily buy, sell, or trade clothes, making it practical and affordable.
 
-- The Long Shot:
-A virtual try-on feature that lets users see how clothes would look on them through augmented reality. It’s a high-risk, high-reward idea that could revolutionize online second-hand shopping, but it would require significant technological investment.
+- Most Likely to Delight: An AI feature that suggests clothing based on personal style, campus trends, or friends’ choices, adding a fun and personalized touch.
+
+- The Darling: Curated second-hand collections featuring school colors and logos, promoting sustainability and university pride.
+
+- The Long Shot: A virtual try-on feature using augmented reality, offering a game-changing but risky innovation for online second-hand shopping.
 
 #### Must-Have Features
 
