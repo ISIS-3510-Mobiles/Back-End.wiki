@@ -80,10 +80,10 @@ In summary, our brainstorming process was collaborative and methodical, enabling
 
 ## 4. Personas
 
-###Persona 1
+### Persona 1
 ![WhatsApp Image 2024-08-21 at 10 41 35_c4b617dd](https://github.com/user-attachments/assets/94850b8c-7f87-49a8-aaa8-00794aae8b39)
 
-###Persona 2
+### Persona 2
 ![WhatsApp Image 2024-08-20 at 11 49 54_a76ef536](https://github.com/user-attachments/assets/7c8fe773-ebe7-42fa-9642-4d14d8394d4a)
 
 ## 5. Solution
