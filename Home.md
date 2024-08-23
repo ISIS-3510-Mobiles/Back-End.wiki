@@ -11,5 +11,5 @@ In this wiki, we add evidence of the team's weekly work.
 - Juan David Vasquez Hernandez
 
 ## Sprint 1
-[MS2](https://github.com/ISIS-3510-Mobiles/Back-End/wiki/MS2)
-[MS3](https://github.com/ISIS-3510-Mobiles/Back-End/wiki/MS3)
+- [MS2](https://github.com/ISIS-3510-Mobiles/Back-End/wiki/MS2)
+- [MS3](https://github.com/ISIS-3510-Mobiles/Back-End/wiki/MS3)
