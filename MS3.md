@@ -124,6 +124,9 @@ After analyzing these insights, we applied a final **convergence** strategy by f
 ### Persona 2
 ![WhatsApp Image 2024-08-20 at 11 49 54_a76ef536](https://github.com/user-attachments/assets/7c8fe773-ebe7-42fa-9642-4d14d8394d4a)
 
+### Persona 3
+![Persona 3](https://github.com/user-attachments/assets/d3a37205-3cbe-4dc3-b3fb-56a64c0f01d5)
+
 ## 5. Solution
 ### **Solution Description: EcoStyle – Second-Hand Fashion Marketplace App**
 
