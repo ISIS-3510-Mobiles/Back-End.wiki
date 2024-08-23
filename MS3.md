@@ -115,6 +115,10 @@ After analyzing these insights, we applied a final **convergence** strategy by f
 ### Empathy map 5
 ![5to Empathy Map](https://github.com/user-attachments/assets/ba8160b5-381c-4587-98f0-8cc25ebb3d01)
 
+### Empathy map 6
+![image](https://github.com/user-attachments/assets/c8864d6e-e409-41e0-b6ef-97cae6f41df3)
+
+
 
 ## 4. Personas
 
