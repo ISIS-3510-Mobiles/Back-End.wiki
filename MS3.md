@@ -9,7 +9,8 @@ In the brainstorming process as a team we started to generate and organize key i
 
 #### Converging Ideas
 
-![Converging Ideas](https://github.com/user-attachments/assets/0827e5ba-5c6a-4597-9efd-2597d7033d06)
+<img width="604" alt="Screenshot 2024-08-23 at 4 21 16 PM" src="https://github.com/user-attachments/assets/4663280b-733f-4400-9652-9d1851a7d4d4">
+
 
 - The Rational Choice: A simple, campus-focused marketplace where students can easily buy, sell, or trade clothes, making it practical and affordable.
 
@@ -111,7 +112,8 @@ After analyzing these insights, we applied a final **convergence** strategy by f
 ![Empathy Map 4](https://github.com/user-attachments/assets/e2ea00ec-db62-46bd-81de-f994c6134058)
 
 ### Empathy map 5
-![Empathy Map 5](https://github.com/user-attachments/assets/96bc4292-0847-4510-a4f7-41962a7b750c)
+![5to Empathy Map](https://github.com/user-attachments/assets/ba8160b5-381c-4587-98f0-8cc25ebb3d01)
+
 
 ## 4. Personas
 
