@@ -92,6 +92,9 @@ In summary, our brainstorming process was collaborative and methodical, enabling
 #### **Overview:**
 EcoStyle is a second-hand fashion marketplace app designed to empower university students like Sarah and Emily to shop for stylish, affordable, and sustainable clothing while contributing to a circular economy. The app offers an easy-to-use platform where users can browse, purchase, and track the sustainability impact of their fashion choices. By providing a community-driven marketplace, EcoStyle connects like-minded students who share a passion for fashion, budget-conscious shopping, and sustainability.
 
+EcoStyle addresses several pain points faced by students in the second-hand fashion market. Many students struggle with the inconsistent availability of clothing that matches their personal style, as well as concerns about the quality and fit of second-hand items. Additionally, the hassle of physically visiting stores and the lack of reliable sellers can make second-hand shopping feel overwhelming. EcoStyle solves these challenges by offering a curated, user-friendly platform with filters, trusted peer sellers, and detailed product descriptions. The app also emphasizes sustainability by helping users track their positive environmental impact, encouraging more informed and responsible fashion choices.
+
+
 #### **Target Users:**
 - **Primary Persona:** Sarah, the Sustainability Advocate
 - **Secondary Persona:** Emily, the Budget-Conscious Trendsetter
