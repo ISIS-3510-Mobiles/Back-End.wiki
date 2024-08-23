@@ -16,9 +16,10 @@
 
 [5to Empathy Map](https://github.com/user-attachments/files/16730363/5to.Empathy.Map_2024-08-22_16-45-28.pdf)
 
-
-
-
 ## 4. Personas
+
+![WhatsApp Image 2024-08-21 at 10 41 35_c4b617dd](https://github.com/user-attachments/assets/94850b8c-7f87-49a8-aaa8-00794aae8b39)
+
+![WhatsApp Image 2024-08-20 at 11 49 54_a76ef536](https://github.com/user-attachments/assets/7c8fe773-ebe7-42fa-9642-4d14d8394d4a)
 
 ## 5. Solution
