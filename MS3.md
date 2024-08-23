@@ -87,3 +87,41 @@ Persona 2
 ![WhatsApp Image 2024-08-20 at 11 49 54_a76ef536](https://github.com/user-attachments/assets/7c8fe773-ebe7-42fa-9642-4d14d8394d4a)
 
 ## 5. Solution
+Overview:
+
+This second-hand fashion marketplace app is designed to empower university students like Sarah and Emily to shop for stylish, affordable, and sustainable clothing while contributing to a circular economy. The app offers an easy-to-use platform where users can browse, purchase, and track the sustainability impact of their fashion choices. By providing a community-driven marketplace, the app connects like-minded students who share a passion for fashion, budget-conscious shopping, and sustainability.
+Target Users:
+
+    Primary Persona: Sarah, the Sustainability Advocate
+    Secondary Persona: Emily, the Budget-Conscious Trendsetter
+
+Key Features:
+
+    Login View:
+        Users can securely log in or sign up using their email, social media accounts, or university credentials. The streamlined login process ensures quick access to the marketplace, while also providing personalized features based on user preferences and past behavior.
+
+    Profile View:
+        Users can customize their profiles with a photo, bio, and style preferences. The profile view also displays a user’s transaction history, saved items, and sustainability score, which tracks their positive impact on the environment based on their second-hand purchases. Additionally, users can follow other profiles to keep up with their style and items.
+
+    List of Items View:
+        The marketplace’s main interface where users can browse a curated list of second-hand clothing and accessories. Items are organized by categories such as clothing type, size, style, and brand. Users can filter their search results to find specific items, and the app highlights trending and recently added products. Each item listing includes an image, price, seller information, and sustainability impact score.
+
+    Detail View:
+        When an item is selected, the detail view provides an in-depth look at the product. Users can see multiple images of the item, a detailed description, condition, seller ratings, and shipping options. The view also includes recommendations for similar items, as well as DIY upcycling ideas for creative users like Emily. Users can easily add the item to their cart or wishlist from this view.
+
+    Cart View:
+        The cart view allows users to review and manage the items they have selected for purchase. It displays item details, prices, and a subtotal, along with the option to apply any student discounts or promo codes. Users can also remove items or save them for later. An estimated sustainability impact is shown at the bottom, indicating how their purchase helps reduce waste and carbon emissions.
+
+    Checkout View:
+        The checkout process is designed to be quick and seamless, offering various payment options such as credit/debit cards, PayPal, or university payment plans. Users can choose their preferred shipping method and review their order before finalizing it. A confirmation message is displayed upon completion, along with an option to share their purchase on social media to inspire others.
+
+    Sustainability View:
+        This view offers users a personalized dashboard that tracks their sustainability impact over time. The app calculates how much clothing waste, water, and carbon emissions users have saved by shopping second-hand. Users can set sustainability goals, compare their impact with the community, and receive badges for reaching milestones. Educational content is also included to help users learn more about sustainable fashion and lifestyle choices.
+
+Added Value:
+
+    Community-Driven: Users can follow and interact with peers within their university community, building trust and creating a reliable marketplace.
+    Sustainability Insights: The app provides unique insights into the environmental impact of users’ shopping habits, rewarding them for making eco-friendly choices.
+    DIY Inspiration: Creative users can access DIY ideas for upcycling their second-hand finds, encouraging a culture of creativity and sustainability.
+
+This solution combines affordability, sustainability, and community engagement, making it the go-to platform for students passionate about fashion and the environment.
