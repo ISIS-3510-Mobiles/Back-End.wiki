@@ -99,33 +99,39 @@ EcoStyle is a second-hand fashion marketplace app designed to empower university
 #### **Key Features:**
 1. **Login View:**  
    - Users can securely log in or sign up using their email, social media accounts, or university credentials. The streamlined login process ensures quick access to the marketplace, while also providing personalized features based on user preferences and past behavior.
+
 ![image](https://github.com/user-attachments/assets/b6e8ba65-ebb3-4ea9-afa8-f7dcaee8fdff)
 
 2. **Profile View:**  
    - Users can customize their profiles with a photo, bio, and style preferences. The profile view also displays a user’s transaction history, saved items, and sustainability score, which tracks their positive impact on the environment based on their second-hand purchases. Additionally, users can follow other profiles to keep up with their style and items.
+
 ![image](https://github.com/user-attachments/assets/edf14e8b-7084-4bfb-b654-24f3f6b3df38)
 
 3. **List of Items View:**  
    - The marketplace’s main interface where users can browse a curated list of second-hand clothing and accessories. Items are organized by categories such as clothing type, size, style, and brand. Users can filter their search results to find specific items, and the app highlights trending and recently added products. Each item listing includes an image, price, seller information, and sustainability impact score.
+
 ![image](https://github.com/user-attachments/assets/460bb2c8-0296-4194-8be8-c0c30f963acc)
 
 4. **Detail View:**  
    - When an item is selected, the detail view provides an in-depth look at the product. Users can see multiple images of the item, a detailed description, condition, seller ratings, and shipping options. The view also includes recommendations for similar items, as well as DIY upcycling ideas for creative users like Emily. Users can easily add the item to their cart or wishlist from this view.
+
 ![image](https://github.com/user-attachments/assets/a8b3d519-5f0e-496c-bd75-45f1259efec2)
 
 
 5. **Cart View:**  
    - The cart view allows users to review and manage the items they have selected for purchase. It displays item details, prices, and a subtotal, along with the option to apply any student discounts or promo codes. Users can also remove items or save them for later. An estimated sustainability impact is shown at the bottom, indicating how their purchase helps reduce waste and carbon emissions.
+
 ![image](https://github.com/user-attachments/assets/ce6dc502-008d-4d3d-949f-669f5e626726)
 
 6. **Checkout View:**  
    - The checkout process is designed to be quick and seamless, offering various payment options such as credit/debit cards, PayPal, or university payment plans. Users can choose their preferred shipping method and review their order before finalizing it. A confirmation message is displayed upon completion, along with an option to share their purchase on social media to inspire others.
+
 ![image](https://github.com/user-attachments/assets/12073298-7aa7-4d3f-a52a-1a4719a818b8)
 
 7. **Sustainability View:**  
    - This view offers users a personalized dashboard that tracks their sustainability impact over time. The app calculates how much clothing waste, water, and carbon emissions users have saved by shopping second-hand. Users can set sustainability goals, compare their impact with the community, and receive badges for reaching milestones. Educational content is also included to help users learn more about sustainable fashion and lifestyle choices.
-![image](https://github.com/user-attachments/assets/db67032d-0bad-4e54-baac-27aacb6bf868)
 
+![image](https://github.com/user-attachments/assets/db67032d-0bad-4e54-baac-27aacb6bf868)
 
 #### **Added Value:**
 - **Community-Driven:** Users can follow and interact with peers within their university community, building trust and creating a reliable marketplace.
