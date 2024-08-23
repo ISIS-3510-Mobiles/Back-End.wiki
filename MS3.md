@@ -9,7 +9,7 @@ In the brainstorming process as a team we started to generate and organize key i
 
 #### Converging Ideas
 
-![Converging Ideas](https://github.com/user-attachments/assets/4c2b552a-5585-4a60-aac1-e236478a6083)
+![Converging Ideas](https://github.com/user-attachments/assets/0827e5ba-5c6a-4597-9efd-2597d7033d06)
 
 - The Rational Choice: A simple, campus-focused marketplace where students can easily buy, sell, or trade clothes, making it practical and affordable.
 
