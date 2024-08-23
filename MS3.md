@@ -3,11 +3,11 @@
 ## 1. Brainstorm
 [Figma](https://www.figma.com/board/Y90ASXbHICuGeQNXAHkXz3/brainstorm?node-id=0-1&t=gQYSJcFsB3FB3KAv-1)
 
-# Brainstorming Process
+### Brainstorming Process
 
 In the brainstorming process as a team we started to generate and organize key ideas across four specific areas: **Must-Have Features**, **Nice-to-Have Features**, **Marketing Campaign Ideas**, and **Innovative Functionalities**.
 
-## Must-Have Features
+#### Must-Have Features
 
 <img width="906" alt="Captura de pantalla 2024-08-16 a la(s) 10 33 12 p  m" src="https://github.com/user-attachments/assets/fcab824d-17f6-4535-956b-2cd93bb8765b">
 
@@ -19,7 +19,7 @@ We began by brainstorming the *must-have* features essential for our project, th
 
 These features were identified as non-negotiable elements that the project needs to include to meet user expectations and ensure functionality.
 
-## Nice-to-Have Features
+#### Nice-to-Have Features
 
 <img width="862" alt="Captura de pantalla 2024-08-16 a la(s) 10 33 25 p  m" src="https://github.com/user-attachments/assets/7f5028f5-fea7-4e62-9310-061f594f4135">
 
@@ -31,7 +31,7 @@ We also dedicated a session to brainstorming additional features that would be *
 
 These ideas were collected and organized on colored sticky notes, allowing us to easily visualize and discuss which features could enhance our product. This helped us prioritize the features that could provide extra value without being essential.
 
-## Innovative Features
+#### Innovative Features
 
 <img width="601" alt="Captura de pantalla 2024-08-16 a la(s) 10 32 40 p  m" src="https://github.com/user-attachments/assets/2eb2b2e8-78bf-4f68-bf1b-89fdebdf55b6">
 
@@ -43,7 +43,7 @@ In the next stage, we brainstormed *innovative features* that could set our prod
 
 Each idea was accompanied by a brief explanation to clarify its purpose and potential impact. This structured approach allowed us to compare the innovative features and prioritize those with the highest potential to differentiate our product and appeal to users.
 
-## Marketing Campaign Ideas
+#### Marketing Campaign Ideas
 
 <img width="683" alt="Captura de pantalla 2024-08-16 a la(s) 10 32 53 p  m" src="https://github.com/user-attachments/assets/80c686c1-ae3b-4c68-b717-0bec6a195660">
 
