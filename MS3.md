@@ -73,6 +73,29 @@ In summary, our brainstorming process was collaborative and methodical, enabling
 
 ## 2. The Idea
 
+### Decision Process: Convergence and Divergence Strategies
+
+During the process of selecting an idea for the semester, we applied divergence and convergence strategies to explore and refine our options. We began with a **divergence** phase, conducting a brainstorming session to generate a wide range of ideas. Then, we implemented **convergence** strategies by filtering ideas based on criteria such as potential support for students and conducting a group vote to select the most promising ones. This process led us to identify four key ideas for further analysis:
+
+- **StartUp Uniandes**: A crowdfunding and networking platform among students to support university projects.
+- **EcoStyleUniandes**: An app for buying and selling second-hand clothing among students.
+- **Safety On Campus**: An initiative to improve student safety on campus.
+- **Logra tu Ahorro Uniandes**: A tool to help students save money and manage their weekly expenses.
+
+### Interviews and Insights
+To refine our choice, we conducted interviews with potential users to gather insights on each idea. Here’s a summary of the most relevant findings:
+
+- **StartUp Uniandes**: Students face challenges in finding funding methods and contacts to develop their projects. While they appreciate the idea of a crowdfunding platform, many value the possibility of connecting with other students and experts who can contribute skills rather than money.
+
+- **Logra tu Ahorro Uniandes**: Students emphasized the importance of managing expenses, particularly related to food. There is interest in tools that provide clear visualizations of spending and simple features for financial management, though there are concerns about privacy and security in using financial apps.
+
+- **EcoStyleUniandes**: Users see significant value in a platform that facilitates buying and selling second-hand clothing. They highlighted the importance of a well-organized user profile that allows for a personalized experience and easy access to local, reliable options. Additionally, there is a need to improve the organization and availability of affordable, quality clothing.
+
+- **Safety On Campus**: Students noted challenges in efficient communication during emergencies and a lack of clarity in drill instructions. The importance of simplifying technology to make emergency response tools more accessible was also highlighted.
+
+### Final Decision
+After analyzing these insights, we applied a final **convergence** strategy by filtering the ideas that received the most positive feedback from students and evaluating the feasibility of each one. We conducted an internal vote and discussed the options as a team. After considering the relevance and potential impact of each proposal, we decided to choose **EcoStyleUniandes** as the main idea to develop during the semester. This decision was based on the clear demand for solutions that facilitate the buying and selling of second-hand clothing and the platform’s ability to offer tangible and personalized value to students.
+
 ## 3. Empathy maps
 
 ### Empathy map 1
