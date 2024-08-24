@@ -107,7 +107,7 @@ After analyzing these insights, we applied a final **convergence** strategy by f
 
 ### Empathy map 3
 
-![WhatsApp Image 2024-08-21 at 14 10 59_a02e21e2](https://github.com/user-attachments/assets/ad331122-6c61-4602-86c5-2bb8ef4fe3b1)
+![Empathy Map JuanD_2024-08-23_21-52-11](https://github.com/user-attachments/assets/f7cce57a-b787-4f5b-882b-ddcfe633ff1e)
 
 ### Empathy map 4
 ![Empathy Map 4](https://github.com/user-attachments/assets/e2ea00ec-db62-46bd-81de-f994c6134058)
@@ -115,8 +115,6 @@ After analyzing these insights, we applied a final **convergence** strategy by f
 ### Empathy map 5
 ![5to Empathy Map](https://github.com/user-attachments/assets/ba8160b5-381c-4587-98f0-8cc25ebb3d01)
 
-### Empathy map 6
-![Empathy Map JuanD_2024-08-23_21-52-11](https://github.com/user-attachments/assets/f7cce57a-b787-4f5b-882b-ddcfe633ff1e)
 
 
 
