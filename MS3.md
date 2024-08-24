@@ -115,7 +115,7 @@ https://app.mural.co/t/grupo33web7413/m/grupo33web7413/1724170854293/6126410a63a
 ![Empathy Map JuanD_2024-08-23_21-52-11](https://github.com/user-attachments/assets/f7cce57a-b787-4f5b-882b-ddcfe633ff1e)
 
 ### Empathy map 4
-![Empathy Map 4](https://github.com/user-attachments/assets/e2ea00ec-db62-46bd-81de-f994c6134058)
+![Untitled_2024-08-24_02-38-03](https://github.com/user-attachments/assets/41049d1f-88e7-4d00-b436-8044c094dbb2)
 
 ### Empathy map 5
 ![5to Empathy Map](https://github.com/user-attachments/assets/ba8160b5-381c-4587-98f0-8cc25ebb3d01)
