@@ -102,7 +102,7 @@ After analyzing these insights, we applied a final **convergence** strategy by f
 ### Empathy map 1
 https://app.mural.co/t/grupo33web7413/m/grupo33web7413/1724170854293/6126410a63a08c32893190b8657bea88a7806096?sender=uebb06e5d344e023f78f09544
 
-###Persona:
+### Persona:
 A student trying to save money while still wanting to maintain a trendy wardrobe through affordable second-hand clothing.
 
 ![Captura](https://github.com/user-attachments/assets/ed15e176-5610-4362-ae5a-083a14077bb7)
