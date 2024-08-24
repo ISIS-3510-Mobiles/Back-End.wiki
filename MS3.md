@@ -135,7 +135,7 @@ https://app.mural.co/t/grupo33web7413/m/grupo33web7413/1724170854293/6126410a63a
 ![Persona 3](https://github.com/user-attachments/assets/d3a37205-3cbe-4dc3-b3fb-56a64c0f01d5)
 
 ### persona 4
-![Persona 4](https://github.com/user-attachments/assets/a21391f9-852d-4316-8553-89994b8b4b09)
+![Persona 4](https://github.com/user-attachments/assets/3059dc2e-cf2f-4283-9205-963ffb7bb093)
 
 
 ## 5. Solution
