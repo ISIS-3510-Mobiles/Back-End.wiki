@@ -103,7 +103,8 @@ After analyzing these insights, we applied a final **convergence** strategy by f
 ![Empathy map_2024-08-23_14-43-07](https://github.com/user-attachments/assets/0599614f-94b5-43d9-8405-2c61052c5585)
 
 ### Empathy map 2
-![Copy of Empathy map_2024-08-24_00-58-02](https://github.com/user-attachments/assets/2c9f8e8c-8cf6-4100-afdd-ba06ed661532)
+
+![Copy of Empathy map_2024-08-24_00-59-44](https://github.com/user-attachments/assets/287b5c8e-5929-44d5-b1a9-c4a524fde12d)
 
 
 ### Empathy map 3
