@@ -13,3 +13,4 @@ In this wiki, we add evidence of the team's weekly work.
 ## Sprint 1
 - [MS2](https://github.com/ISIS-3510-Mobiles/Back-End/wiki/MS2)
 - [MS3](https://github.com/ISIS-3510-Mobiles/Back-End/wiki/MS3)
+- [MS4](https://github.com/ISIS-3510-Mobiles/Back-End/wiki/MS4)
