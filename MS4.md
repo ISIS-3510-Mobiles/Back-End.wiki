@@ -83,6 +83,10 @@ EcoStyle combines affordability, sustainability, and community engagement, makin
 - **Alternatives:** "I rely on public marketplaces like Facebook or Craigslist, but there’s no guarantee of quality, and I have to take a chance with each purchase."
 - **Solution:** A peer-reviewed second-hand clothing app that features trusted university community sellers, along with detailed item descriptions and verified seller ratings to ensure quality and build trust.
 
+## 4. Context Canvas
+![Context Canvas Moviles drawio](https://github.com/user-attachments/assets/759b35fd-157b-4843-a2b6-01745927e404)
+
+
 ## 5. Business Questions
 
 ### Type2:
