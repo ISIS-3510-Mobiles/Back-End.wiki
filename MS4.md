@@ -106,6 +106,11 @@ EcoStyle combines affordability, sustainability, and community engagement, makin
 
 ## 5. Business Questions
 
+### **Type 1 Business Question (App's Telemetry):**
+- **Question:** "Which specific app feature is causing the most crashes, and what is the frequency of these crashes during peak usage times?"
+
+- **Context:** This question focuses on identifying performance and stability issues within the app by pinpointing the exact features that are causing the most crashes. By understanding the frequency and timing of these issues, the development team can prioritize fixes to enhance app reliability and improve the overall user experience, especially during high-traffic periods.
+
 ### Type2:
 "How often has the user interacted with the app in the past week to browse or sell items?"
 
@@ -119,3 +124,8 @@ EcoStyle combines affordability, sustainability, and community engagement, makin
 ### **Type 3 Business Question (Features Analysis):**
 - **Question:** "Should we implement a personalized item recommendation engine, and how will it affect user engagement and conversion rates?"
 - **Context:** This question aims to evaluate whether a new feature—personalized item recommendations—would be worth implementing, focusing on how it might impact key business metrics such as engagement and sales conversions. It helps in making an informed decision about feature development.
+
+## **Type* Business Question (Multi-Topic):**
+**Question:** "How can we leverage user activity data to improve in-app advertisements while simultaneously enhancing user satisfaction with personalized content?"
+
+**Context:** This question blends insights from telemetry data (such as user activity and engagement) and user experience metrics to find a balance between monetizing through ads and delivering value to the users. By analyzing where users spend the most time and what content they engage with, the app can strategically place personalized ads that are less intrusive and more aligned with user interests, thereby increasing revenue without compromising user satisfaction.
