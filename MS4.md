@@ -119,9 +119,6 @@ EcoStyle combines affordability, sustainability, and community engagement, makin
 - **Question2:** How often do users engage with the app’s notifications, and do these lead to increased interaction or sales?
 - **Context Q2:** This question aims to evaluate the effectiveness of app notifications in driving user engagement and transactions. By understanding how users respond to notifications, the goal is to optimize notification strategies to encourage more frequent interactions and ultimately boost sales. This can lead to a more personalized and engaging user experience, as well as improved revenue outcomes for the app.
 
-### Type3:
-"Are users frequently using the filter options when browsing, or are they relying on general browsing?"
-
 ### **Type 3 Business Question (Features Analysis):**
 - **Question1:** "Should we implement a personalized item recommendation engine, and how will it affect user engagement and conversion rates?"
 - **Context Q1:** This question aims to evaluate whether a new feature—personalized item recommendations—would be worth implementing, focusing on how it might impact key business metrics such as engagement and sales conversions. It helps in making an informed decision about feature development.
