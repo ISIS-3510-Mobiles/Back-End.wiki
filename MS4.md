@@ -113,13 +113,11 @@ EcoStyle combines affordability, sustainability, and community engagement, makin
 
 ### **Type 2 Business Question (Direct User Experience Improvement):**
 
-"How often has the user interacted with the app in the past week to browse or sell items?"
-
-- **Question1:** "How can we streamline the checkout process to reduce the time it takes for users to complete a purchase, improving overall satisfaction and reducing cart abandonment rates?"
+- **Question1:** How can we streamline the checkout process to reduce the time it takes for users to complete a purchase, improving overall satisfaction and reducing cart abandonment rates?
 - **Context Q1:** This question focuses on optimizing a key interaction within the app (the checkout process) to enhance user experience by making it faster and easier, which in turn can boost satisfaction and lower the likelihood of users abandoning their carts.
 
--**Question2:** How often do users engage with the app’s notifications, and do these lead to increased interaction or sales?
--**Context Q2:** This question aims to evaluate the effectiveness of app notifications in driving user engagement and transactions. By understanding how users respond to notifications, the goal is to optimize notification strategies to encourage more frequent interactions and ultimately boost sales. This can lead to a more personalized and engaging user experience, as well as improved revenue outcomes for the app.
+- **Question2:** How often do users engage with the app’s notifications, and do these lead to increased interaction or sales?
+- **Context Q2:** This question aims to evaluate the effectiveness of app notifications in driving user engagement and transactions. By understanding how users respond to notifications, the goal is to optimize notification strategies to encourage more frequent interactions and ultimately boost sales. This can lead to a more personalized and engaging user experience, as well as improved revenue outcomes for the app.
 
 ### Type3:
 "Are users frequently using the filter options when browsing, or are they relying on general browsing?"
