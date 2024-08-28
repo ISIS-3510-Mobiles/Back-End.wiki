@@ -101,7 +101,7 @@ EcoStyle combines affordability, sustainability, and community engagement, makin
 
 
 ## 4. Context Canvas
-![Context Canvas Moviles drawio](https://github.com/user-attachments/assets/759b35fd-157b-4843-a2b6-01745927e404)
+![Context Canvas Moviles drawio](https://github.com/user-attachments/assets/cf9a9bdf-6465-4dd3-8468-65b75f133ada)
 
 
 ## 5. Business Questions
