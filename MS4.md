@@ -59,6 +59,7 @@ EcoStyle addresses several pain points faced by students in the second-hand fash
 
 EcoStyle combines affordability, sustainability, and community engagement, making it the go-to platform for students passionate about fashion and the environment.
 ## 3. Problems-Alterative-Solutions (PAS)
+
 ### **PAS 1:**
 - **Problem:** "I need a way to find trendy second-hand clothes that fit my style without spending hours searching through stores and websites."
 
@@ -99,6 +100,15 @@ EcoStyle combines affordability, sustainability, and community engagement, makin
 - **Solution:**  
   *EcoStyle* includes a personalized style feed that suggests second-hand clothing items aligned with the user's specific aesthetic preferences, saving time and enhancing the shopping experience.
 
+### **PAS 7:**
+- **Problem:** "I’m looking for affordable, second-hand clothing within the university, but I want to make sure the items match my style before buying."
+- **Alternatives:** "I visit on-campus sales or second-hand events, but they are infrequent, and it’s hard to find items that fit my specific style."
+- **Solution:** A second-hand clothing app for university students that offers the option to reserve items online and view them in person on campus before making a final purchase.
+
+### **PAS 8:**
+- **Problem:** "I want to sell my second-hand clothes to other students, but I’m not sure how to price them fairly or find interested buyers."
+- **Alternatives:** "I try asking friends or posting on campus bulletin boards, but it’s hit or miss, and pricing can be tricky without guidance."
+- **Solution:** A university-focused second-hand clothing app that provides pricing suggestions based on similar listings and connects sellers with buyers within the campus community.
 
 ## 4. Context Canvas
 ![Context Canvas Moviles drawio](https://github.com/user-attachments/assets/cf9a9bdf-6465-4dd3-8468-65b75f133ada)
