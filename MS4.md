@@ -120,6 +120,20 @@ EcoStyle combines affordability, sustainability, and community engagement, makin
 - **Alternatives:** "I try to stick to reputable stores or buy only new clothing to avoid any hygiene issues, but this limits my ability to purchase second-hand items."
 - **Solution:** EcoStyle includes a quality assurance feature where all listed clothes undergo a verified cleaning process before being made available for purchase, ensuring that items meet hygiene standards.
 
+### **PAS 11:**
+- **Problem:** "I’m hesitant to buy second-hand clothes online because I’m not sure about the return policies."
+- **Alternatives:** "I stick to buying new clothes from stores with easy return policies, but this limits my options and increases costs."
+- **Solution:** A second-hand clothing app that offers a flexible, hassle-free return policy, giving users peace of mind when purchasing pre-owned items.
+
+### **PAS 12:**
+
+- **Problem:** 
+"I’m interested in learning more about fashion and trends, but I don’t have time to keep up with all the latest information."
+- **Alternatives:** 
+"I try to follow fashion blogs and social media, but it’s time-consuming, and I still miss out on relevant trends."
+- **Solution:** 
+A second-hand clothing app that includes a trend section, offering curated fashion tips, trend updates, and style guides, helping users stay informed and inspired without the extra effort.
+
 ## 4. Context Canvas
 ![Context Canvas Moviles drawio](https://github.com/user-attachments/assets/cf9a9bdf-6465-4dd3-8468-65b75f133ada)
 
