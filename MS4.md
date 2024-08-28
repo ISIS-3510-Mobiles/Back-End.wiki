@@ -123,8 +123,11 @@ EcoStyle combines affordability, sustainability, and community engagement, makin
 "Are users frequently using the filter options when browsing, or are they relying on general browsing?"
 
 ### **Type 3 Business Question (Features Analysis):**
-- **Question:** "Should we implement a personalized item recommendation engine, and how will it affect user engagement and conversion rates?"
-- **Context:** This question aims to evaluate whether a new feature—personalized item recommendations—would be worth implementing, focusing on how it might impact key business metrics such as engagement and sales conversions. It helps in making an informed decision about feature development.
+- **Question1:** "Should we implement a personalized item recommendation engine, and how will it affect user engagement and conversion rates?"
+- **Context Q1:** This question aims to evaluate whether a new feature—personalized item recommendations—would be worth implementing, focusing on how it might impact key business metrics such as engagement and sales conversions. It helps in making an informed decision about feature development.
+
+- **Question2:** "Should we remove or redesign the existing ‘Wishlist’ feature if it’s underutilized by users, and what impact would this change have on user satisfaction and overall app engagement?"
+- **Context Q2:** This question is designed to assess whether the current ‘Wishlist’ feature adds value to the user experience or if it’s being overlooked. By analyzing user engagement data, the business can decide whether to remove the feature, redesign it for better utility, or leave it as is. The goal is to optimize the app’s functionality by ensuring that all features contribute positively to user satisfaction and retention.
 
 ## **Type\* Business Question (Multi-Topic):**
 - **Question:** "How can we leverage user activity data to improve in-app advertisements while simultaneously enhancing user satisfaction with personalized content?"
