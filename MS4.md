@@ -58,6 +58,9 @@ EcoStyle addresses several pain points faced by students in the second-hand fash
 - **DIY Inspiration:** Creative users can access DIY ideas for upcycling their second-hand finds, encouraging a culture of creativity and sustainability.
 
 EcoStyle combines affordability, sustainability, and community engagement, making it the go-to platform for students passionate about fashion and the environment.
+## 2. Analytic Persona
+[Analytics Persona](https://drive.google.com/file/d/1ap0O87gQKzrHoCqYw4RDBcj4_EdP8P6t/view?usp=drive_link)
+
 ## 3. Problems-Alterative-Solutions (PAS)
 
 ### **PAS 1:**
