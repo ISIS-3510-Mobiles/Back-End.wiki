@@ -90,44 +90,44 @@ Here is a markdown table summarizing all the PAS entries:
 ## 5. Business Questions
 
 ### **Type 1 Business Question (App's Telemetry):**
-- **Question:** "Which specific app feature is causing the most crashes, and what is the frequency of these crashes during peak usage times?"
+- **Question:** "Which app features are contributing most to crashes, and how does the frequency of these crashes vary during peak usage times?"
 
 - **Context:** This question focuses on identifying performance and stability issues within the app by pinpointing the exact features that are causing the most crashes. By understanding the frequency and timing of these issues, the development team can prioritize fixes to enhance app reliability and improve the overall user experience, especially during high-traffic periods.
 
 ### **Type 2 Business Question (Direct User Experience Improvement):**
 
-- **Question1:** How can we streamline the checkout process to reduce the time it takes for users to complete a purchase, improving overall satisfaction and reducing cart abandonment rates?
+- **Question1:** "What specific changes can be made to the checkout process to reduce the time it takes for users to complete a purchase, and how might these improvements affect cart abandonment rates?"
 - **Context Q1:** This question focuses on optimizing a key interaction within the app (the checkout process) to enhance user experience by making it faster and easier, which in turn can boost satisfaction and lower the likelihood of users abandoning their carts.
 
-- **Question2:** How often do users engage with the app’s notifications, and do these lead to increased interaction or sales?
+- **Question2:** "In what ways do users engage with the app’s notifications, and how do these interactions influence their overall engagement and purchasing behavior?"
 - **Context Q2:** This question aims to evaluate the effectiveness of app notifications in driving user engagement and transactions. By understanding how users respond to notifications, the goal is to optimize notification strategies to encourage more frequent interactions and ultimately boost sales. This can lead to a more personalized and engaging user experience, as well as improved revenue outcomes for the app.
-- **Question 3:** How can we simplify the process of listing an item for sale to encourage more users to sell their unwanted clothes on the platform?
+- **Question 3:** "What steps can be taken to simplify the process of listing an item for sale, and how could these changes encourage more users to sell their unwanted clothes on the platform?"
 
 - **Context Q3:** This question addresses the user experience of selling items on EcoStyle. By streamlining the process and reducing friction points, the goal is to increase the number of listings, which in turn would create a more dynamic marketplace with a wider variety of products for buyers. This can enhance overall user satisfaction and engagement.
 
-- **Question 4:** How can we improve the visibility of the sustainability tracking feature to ensure more users engage with it regularly?
+- **Question 4:** "How can we enhance the visibility and accessibility of the sustainability tracking feature, and what impact would this have on user engagement with the feature?"
 
 - **Context Q4:** This question focuses on increasing user interaction with the sustainability tracking feature. By making it more prominent and easier to access, the app can better emphasize its core mission of sustainability, leading to a deeper sense of accomplishment for users and a stronger connection with the platform's purpose.
 
 
 ### **Type 3 Business Question (Features Analysis):**
-- **Question1:** "Should we implement a personalized item recommendation engine, and how will it affect user engagement and conversion rates?"
+- **Question1:** "What impact would implementing a personalized item recommendation engine have on user engagement and conversion rates, and how could this feature enhance the overall user experience?"
 - **Context Q1:** This question aims to evaluate whether a new feature—personalized item recommendations—would be worth implementing, focusing on how it might impact key business metrics such as engagement and sales conversions. It helps in making an informed decision about feature development.
 
-- **Question2:** "Should we remove or redesign the existing ‘Wishlist’ feature if it’s underutilized by users, and what impact would this change have on user satisfaction and overall app engagement?"
+- **Question2:** "How effectively is the ‘Wishlist’ feature being utilized by users, and what potential benefits or drawbacks could arise from removing or redesigning it?"
 - **Context Q2:** This question is designed to assess whether the current ‘Wishlist’ feature adds value to the user experience or if it’s being overlooked. By analyzing user engagement data, the business can decide whether to remove the feature, redesign it for better utility, or leave it as is. The goal is to optimize the app’s functionality by ensuring that all features contribute positively to user satisfaction and retention.
 
-- **Question 3:** Should we implement a social sharing feature that allows users to share their purchases and sustainability milestones on social media, and how will this affect user acquisition and brand visibility?
+- **Question 3:** "How could the implementation of a social sharing feature influence user acquisition and brand visibility, and what specific benefits could it bring to the platform?"
 
 - **Context Q3:** This question aims to explore whether adding a social sharing feature could increase user acquisition and enhance brand awareness. By encouraging users to share their positive experiences, EcoStyle could benefit from organic growth through social networks, while also reinforcing the app's focus on sustainability and community engagement.
 ### **Type 4 Business Question (Benefits of Data):**
 
-- **Question:** "How can we monetize the user-generated data on fashion preferences by partnering with sustainable fashion brands, and what potential revenue streams could this create?"
+- **Question:** "How can the user-generated data on fashion preferences be leveraged to create new revenue streams through partnerships with sustainable fashion brands, and what strategies would be most effective?"
 
 - **Context:** This question focuses on leveraging the valuable data collected from user interactions within the app, such as their fashion preferences, purchasing habits, and sustainability interests. By exploring partnerships with sustainable fashion brands, the company can identify opportunities to create new revenue streams, such as targeted advertising, affiliate marketing, or exclusive brand collaborations, all while aligning with the app's mission to promote sustainable fashion choices. The goal is to maximize the value of user data in a way that benefits both the company and the users by offering relevant and eco-friendly fashion options.
 
 ## **Type\* Business Question (Multi-Topic):**
-- **Question:** "How can we leverage user activity data to improve in-app advertisements while simultaneously enhancing user satisfaction with personalized content?"
+- **Question:** "How can user activity data be utilized to improve in-app advertisements while simultaneously enhancing user satisfaction through personalized content, and what strategies can balance these two objectives?"
 - **Context:** This question blends insights from telemetry data (such as user activity and engagement) and user experience metrics to find a balance between monetizing through ads and delivering value to the users. By analyzing where users spend the most time and what content they engage with, the app can strategically place personalized ads that are less intrusive and more aligned with user interests, thereby increasing revenue without compromising user satisfaction.
 
 ## **6. VD Map**
