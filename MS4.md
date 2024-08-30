@@ -157,6 +157,14 @@ A second-hand clothing app that includes a trend section, offering curated fashi
 
 - **Question2:** How often do users engage with the app’s notifications, and do these lead to increased interaction or sales?
 - **Context Q2:** This question aims to evaluate the effectiveness of app notifications in driving user engagement and transactions. By understanding how users respond to notifications, the goal is to optimize notification strategies to encourage more frequent interactions and ultimately boost sales. This can lead to a more personalized and engaging user experience, as well as improved revenue outcomes for the app.
+- **Question 3:** How can we simplify the process of listing an item for sale to encourage more users to sell their unwanted clothes on the platform?
+
+- **Context Q3:** This question addresses the user experience of selling items on EcoStyle. By streamlining the process and reducing friction points, the goal is to increase the number of listings, which in turn would create a more dynamic marketplace with a wider variety of products for buyers. This can enhance overall user satisfaction and engagement.
+
+- **Question 4:** How can we improve the visibility of the sustainability tracking feature to ensure more users engage with it regularly?
+
+- **Context Q4:** This question focuses on increasing user interaction with the sustainability tracking feature. By making it more prominent and easier to access, the app can better emphasize its core mission of sustainability, leading to a deeper sense of accomplishment for users and a stronger connection with the platform's purpose.
+
 
 ### **Type 3 Business Question (Features Analysis):**
 - **Question1:** "Should we implement a personalized item recommendation engine, and how will it affect user engagement and conversion rates?"
@@ -165,6 +173,9 @@ A second-hand clothing app that includes a trend section, offering curated fashi
 - **Question2:** "Should we remove or redesign the existing ‘Wishlist’ feature if it’s underutilized by users, and what impact would this change have on user satisfaction and overall app engagement?"
 - **Context Q2:** This question is designed to assess whether the current ‘Wishlist’ feature adds value to the user experience or if it’s being overlooked. By analyzing user engagement data, the business can decide whether to remove the feature, redesign it for better utility, or leave it as is. The goal is to optimize the app’s functionality by ensuring that all features contribute positively to user satisfaction and retention.
 
+- **Question 3:** Should we implement a social sharing feature that allows users to share their purchases and sustainability milestones on social media, and how will this affect user acquisition and brand visibility?
+
+- **Context Q3:** This question aims to explore whether adding a social sharing feature could increase user acquisition and enhance brand awareness. By encouraging users to share their positive experiences, EcoStyle could benefit from organic growth through social networks, while also reinforcing the app's focus on sustainability and community engagement.
 ### **Type 4 Business Question (Benefits of Data):**
 
 - **Question:** "How can we monetize the user-generated data on fashion preferences by partnering with sustainable fashion brands, and what potential revenue streams could this create?"
@@ -174,3 +185,7 @@ A second-hand clothing app that includes a trend section, offering curated fashi
 ## **Type\* Business Question (Multi-Topic):**
 - **Question:** "How can we leverage user activity data to improve in-app advertisements while simultaneously enhancing user satisfaction with personalized content?"
 - **Context:** This question blends insights from telemetry data (such as user activity and engagement) and user experience metrics to find a balance between monetizing through ads and delivering value to the users. By analyzing where users spend the most time and what content they engage with, the app can strategically place personalized ads that are less intrusive and more aligned with user interests, thereby increasing revenue without compromising user satisfaction.
+
+## **6. VD Map**
+![VD map drawio](https://github.com/user-attachments/assets/0a20f0b7-bbac-4021-9786-ec8cfe93f4ee)
+
