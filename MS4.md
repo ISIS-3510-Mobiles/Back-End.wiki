@@ -65,79 +65,24 @@ EcoStyle combines affordability, sustainability, and community engagement, makin
 
 ## 3. Problems-Alterative-Solutions (PAS)
 
-### **PAS 1:**
-- **Problem:** "I need a way to find trendy second-hand clothes that fit my style without spending hours searching through stores and websites."
+Here is a markdown table summarizing all the PAS entries:
 
-- **Alternatives:** "I visit multiple second hand stores but I will need to travel to each one of them."
 
-- **Solution:** A mobile second-hand clothing store.Where the user can find avaliable second-hand clothes without leaving their home. 
+| **Problem**                                                                                                           | **Alternatives**                                                                                                                   | **Solution**                                                                                                                                           |
+|-----------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
+| I need a way to find trendy second-hand clothes that fit my style without spending hours searching through stores and websites. | I visit multiple second-hand stores but I will need to travel to each one of them.                                                   | A mobile second-hand clothing store where the user can find available second-hand clothes without leaving their home.                                     |
+| I want to get rid of clothes I don’t use and are occupying space in my wardrobe.                                       | I try to sell them to relatives or friends, but the conversation turns awkward, and they might not buy them because they don’t like them or they don’t fit. | A second-hand clothing app that allows users to easily list their unwanted clothes with just a few clicks, offering features like quick photo uploads.    |
+| I want to be more environmentally conscious by buying second-hand clothes, but I don’t know how much of an impact my purchases are making. | I try to research sustainability metrics on my own, but the information is fragmented and hard to track.                             | A sustainability tracking feature within the second-hand clothing app that calculates and displays the environmental impact of each purchase.             |
+| I find it difficult to trust sellers when buying second-hand clothes online, especially regarding the condition of the items. | I rely on public marketplaces like Facebook or Craigslist, but there’s no guarantee of quality, and I have to take a chance with each purchase. | A peer-reviewed second-hand clothing app that features trusted university community sellers, with detailed item descriptions and verified seller ratings. |
+| I want to buy second-hand clothes, but I’m unsure if they’ll fit me without trying them on first.                      | I visit physical stores to try on second-hand clothes, but this takes a lot of time and limits my options to local shops.            | EcoStyle offers a virtual fitting feature where users can input their measurements and see how the clothes might fit them, reducing the uncertainty.       |
+| I’m concerned about the variety of styles available in second-hand shops, as I have a specific aesthetic I want to maintain. | I spend hours searching through various online platforms, often feeling disappointed by the limited options that match my style.      | EcoStyle includes a personalized style feed that suggests second-hand clothing items aligned with the user's specific aesthetic preferences.               |
+| I’m looking for affordable, second-hand clothing within the university, but I want to make sure the items match my style before buying. | I visit on-campus sales or second-hand events, but they are infrequent, and it’s hard to find items that fit my specific style.      | A second-hand clothing app for university students that offers the option to reserve items online and view them in person on campus before purchasing.     |
+| I want to sell my second-hand clothes to other students, but I’m not sure how to price them fairly or find interested buyers. | I try asking friends or posting on campus bulletin boards, but it’s hit or miss, and pricing can be tricky without guidance.         | A university-focused second-hand clothing app that provides pricing suggestions based on similar listings and connects sellers with buyers on campus.       |
+| I want to find unique, vintage second-hand clothing, but it’s challenging to discover these items among the mass-produced options available. | I spend a lot of time searching through online marketplaces or local stores, but it’s often difficult to find truly unique pieces. | EcoStyle features a curated collection of vintage and unique second-hand clothing, making it easier for users to discover one-of-a-kind items.             |
+| I’m concerned about the hygiene and cleanliness of second-hand clothes, especially when buying online.                 | I try to stick to reputable stores or buy only new clothing to avoid any hygiene issues, but this limits my ability to purchase second-hand items. | EcoStyle includes a quality assurance feature where all listed clothes undergo a verified cleaning process before being made available for purchase.        |
+| I’m hesitant to buy second-hand clothes online because I’m not sure about the return policies.                        | I stick to buying new clothes from stores with easy return policies, but this limits my options and increases costs.                 | A second-hand clothing app that offers a flexible, hassle-free return policy, giving users peace of mind when purchasing pre-owned items.                  |
+| I’m interested in learning more about fashion and trends, but I don’t have time to keep up with all the latest information. | I try to follow fashion blogs and social media, but it’s time-consuming, and I still miss out on relevant trends.                     | A second-hand clothing app that includes a trend section, offering curated fashion tips, trend updates, and style guides.                                  |
 
-### **PAS 2:**
-- **Problem:** "I want to get rid of clothes I don`t use and are ocuppying space in my wardrope."
-
-- **Alternatives:** "I try to sell it to relatives or friends but the conversation turns akward and they might not buy them because they don`t like them or fit them."
-
-- **Solution:** A second-hand clothing App that allows users to easily list their unwanted clothes with just a few clicks, offering features like quick photo uploads.
-
-### **PAS 3:**
-- **Problem:** "I want to be more environmentally conscious by buying second-hand clothes, but I don’t know how much of an impact my purchases are actually making."
-- **Alternatives:** "I try to research sustainability metrics on my own, but the information is fragmented and hard to track."
-- **Solution:** A sustainability tracking feature within the second-hand clothing app that calculates and displays the environmental impact of each purchase, making it easy for users to see how much waste and resources they’ve saved.
-
-### **PAS 4:**
-- **Problem:** "I find it difficult to trust sellers when buying second-hand clothes online, especially when it comes to the condition of the items."
-- **Alternatives:** "I rely on public marketplaces like Facebook or Craigslist, but there’s no guarantee of quality, and I have to take a chance with each purchase."
-- **Solution:** A peer-reviewed second-hand clothing app that features trusted university community sellers, along with detailed item descriptions and verified seller ratings to ensure quality and build trust.
-
-### **PAS 5:**
-- **Problem:**  
-  "I want to buy second-hand clothes, but I’m unsure if they’ll fit me well without trying them on first."
-- **Alternatives:**  
-  "I visit physical stores to try on second-hand clothes, but this takes a lot of time and limits my options to local shops."
-- **Solution:**  
-  *EcoStyle* offers a virtual fitting feature where users can input their measurements and see how the clothes might fit them, reducing the uncertainty of online shopping.
-
-### **PAS 6:**
-- **Problem:**  
-  "I’m concerned about the variety of styles available in second-hand shops, as I have a specific aesthetic I want to maintain."
-- **Alternatives:**  
-  "I spend hours searching through various online platforms, often feeling disappointed by the limited options that match my style."
-- **Solution:**  
-  *EcoStyle* includes a personalized style feed that suggests second-hand clothing items aligned with the user's specific aesthetic preferences, saving time and enhancing the shopping experience.
-
-### **PAS 7:**
-- **Problem:** "I’m looking for affordable, second-hand clothing within the university, but I want to make sure the items match my style before buying."
-- **Alternatives:** "I visit on-campus sales or second-hand events, but they are infrequent, and it’s hard to find items that fit my specific style."
-- **Solution:** A second-hand clothing app for university students that offers the option to reserve items online and view them in person on campus before making a final purchase.
-
-### **PAS 8:**
-- **Problem:** "I want to sell my second-hand clothes to other students, but I’m not sure how to price them fairly or find interested buyers."
-- **Alternatives:** "I try asking friends or posting on campus bulletin boards, but it’s hit or miss, and pricing can be tricky without guidance."
-- **Solution:** A university-focused second-hand clothing app that provides pricing suggestions based on similar listings and connects sellers with buyers within the campus community.
-
-### **PAS 9:**
-- **Problem:** "I want to find unique, vintage second-hand clothing, but it’s challenging to discover these items among the mass-produced options available."
-- **Alternatives:** "I spend a lot of time searching through online marketplaces or local stores, but it’s often difficult to find truly unique pieces."
-- **Solution:** EcoStyle features a curated collection of vintage and unique second-hand clothing, making it easier for users to discover one-of-a-kind items without the hassle of endless searching.
-
-### **PAS 10:**
-- **Problem:** "I’m concerned about the hygiene and cleanliness of second-hand clothes, especially when buying online."
-- **Alternatives:** "I try to stick to reputable stores or buy only new clothing to avoid any hygiene issues, but this limits my ability to purchase second-hand items."
-- **Solution:** EcoStyle includes a quality assurance feature where all listed clothes undergo a verified cleaning process before being made available for purchase, ensuring that items meet hygiene standards.
-
-### **PAS 11:**
-- **Problem:** "I’m hesitant to buy second-hand clothes online because I’m not sure about the return policies."
-- **Alternatives:** "I stick to buying new clothes from stores with easy return policies, but this limits my options and increases costs."
-- **Solution:** A second-hand clothing app that offers a flexible, hassle-free return policy, giving users peace of mind when purchasing pre-owned items.
-
-### **PAS 12:**
-
-- **Problem:** 
-"I’m interested in learning more about fashion and trends, but I don’t have time to keep up with all the latest information."
-- **Alternatives:** 
-"I try to follow fashion blogs and social media, but it’s time-consuming, and I still miss out on relevant trends."
-- **Solution:** 
-A second-hand clothing app that includes a trend section, offering curated fashion tips, trend updates, and style guides, helping users stay informed and inspired without the extra effort.
 
 ## 4. Context Canvas
 ![Context Canvas Moviles drawio](https://github.com/user-attachments/assets/cf9a9bdf-6465-4dd3-8468-65b75f133ada)
