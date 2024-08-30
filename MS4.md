@@ -84,6 +84,7 @@ Here is a markdown table summarizing all the PAS entries:
 
 
 ## 4. Context Canvas
+[Context Canvas](https://drive.google.com/file/d/15k6orGW_pMGzNulBrdM5yzlcYJBSX_2b/view)
 ![Context Canvas Moviles drawio](https://github.com/user-attachments/assets/c317f6ab-fe60-4f13-b408-bc57b49fa436)
 
 
