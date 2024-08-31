@@ -133,7 +133,8 @@ Here is a markdown table summarizing all the PAS entries:
 - **Context:** This question blends insights from benefits of data and user experience metrics to find a balance between monetizing through ads and delivering value to the users with the help of the information provided by their usage of the app. By analyzing where users spend the most time and what content they engage with, the app can strategically place personalized ads that are less intrusive and more aligned with user interests, thereby increasing revenue without compromising user satisfaction.
 
 ## **6. VD Map**
-[![VD map drawio(2)](https://github.com/user-attachments/assets/211c28a0-359f-4109-8da6-9ce67f2f555d)](https://drive.google.com/file/d/1RdRKC7x542najp47G8jvYwImumL1jKh3/view?usp=drive_link)
+[![VD map drawio(3)](https://github.com/user-attachments/assets/46ad5e70-e873-4f6f-abbf-e6d10d5da3b9)](https://drive.google.com/file/d/1RdRKC7x542najp47G8jvYwImumL1jKh3/view?usp=drive_link)
+
 
 
 
