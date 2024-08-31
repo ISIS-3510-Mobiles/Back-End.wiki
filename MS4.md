@@ -107,7 +107,7 @@ Here is a markdown table summarizing all the PAS entries:
 
 - **Context Q3:** This question addresses the user experience of selling items on EcoStyle. By streamlining the process and reducing friction points, the goal is to increase the number of listings, which in turn would create a more dynamic marketplace with a wider variety of products for buyers. This can enhance overall user satisfaction and engagement.
 
-- **Question 4:** "How can we enhance the visibility and accessibility of the sustainability tracking feature, and what impact would this have on user engagement with the feature?"
+- **Question 4:** "How frequently do users engage with the sustainability tracking feature, and what patterns can be observed in terms of user interaction over time?"
 
 - **Context Q4:** This question focuses on increasing user interaction with the sustainability tracking feature. By making it more prominent and easier to access, the app can better emphasize its core mission of sustainability, leading to a deeper sense of accomplishment for users and a stronger connection with the platform's purpose.
 
