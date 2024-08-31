@@ -133,6 +133,7 @@ Here is a markdown table summarizing all the PAS entries:
 - **Context:** This question blends insights from telemetry data (such as user activity and engagement) and user experience metrics to find a balance between monetizing through ads and delivering value to the users. By analyzing where users spend the most time and what content they engage with, the app can strategically place personalized ads that are less intrusive and more aligned with user interests, thereby increasing revenue without compromising user satisfaction.
 
 ## **6. VD Map**
-[![VD map drawio(1)](https://github.com/user-attachments/assets/8439109a-7ffa-439e-a3f6-1c42bb03efb4)](https://drive.google.com/file/d/1RdRKC7x542najp47G8jvYwImumL1jKh3/view?usp=drive_link)
+[![VD map drawio(2)](https://github.com/user-attachments/assets/211c28a0-359f-4109-8da6-9ce67f2f555d)](https://drive.google.com/file/d/1RdRKC7x542najp47G8jvYwImumL1jKh3/view?usp=drive_link)
+
 
 
