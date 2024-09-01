@@ -119,4 +119,21 @@ https://app.mural.co/t/grupo33web7413/m/grupo33web7413/1724170854293/6126410a63a
 
 ## **8. Functional scenarios**
 
+Scenario Name: Discovering a New Item
+
+Persona: Emily Carter, a first-semester marketing student who loves finding trendy clothes on a budget.
+Path: Emily opens the app during a break between classes and navigates to the "New Arrivals" section. She quickly browses through the latest listings, finds a jacket she likes, checks the price, and decides to buy it. She adds the jacket to her cart, enters her payment details, and completes the purchase.
+Features Involved: Browse catalog, view item details, add to cart, checkout, payment processing.
+
+Scenario Name: Checking Notifications
+
+Persona: Daniel Rodríguez, an eighth-semester environmental engineering student who wants to stay updated about his account activity.
+Path: Daniel opens the app and navigates to the "Notifications" section to check any new updates. He finds a notification about a discount on his favorite items and clicks on it to view the offer.
+Features Involved: View notifications, click notification, view item details.
+
 ## **9. Quality scenarios**
+| **Scenario Name**                      | **Attributes Involved**                 | **App Status and Context**                                          | **Changes in the Context**                                  | **System Reaction**                                                                                 |
+|----------------------------------------|-----------------------------------------|---------------------------------------------------------------------|-------------------------------------------------------------|------------------------------------------------------------------------------------------------------|
+| Shopping with Slow Internet            | Usability, responsiveness               | Emily is browsing the app on a slow internet connection at a cafe.  | Pages and images take longer to load than usual.             | The app displays a message, "Connection is slow, switching to low-data mode," and loads smaller images to maintain browsing speed. |
+| Low Battery Usage                       | Performance, efficiency                 | Sarah is using the app with her phone's battery below 10%.          | The phone switches to battery-saving mode, limiting app performance. | The app reduces non-essential animations and background processes, showing a notification: "Battery-saving mode enabled for optimal performance."  |
+
