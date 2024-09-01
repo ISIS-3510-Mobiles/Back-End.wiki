@@ -72,9 +72,9 @@ https://app.mural.co/t/grupo33web7413/m/grupo33web7413/1724170854293/6126410a63a
 ## 6. Business Questions
 
 ### **Type 1 Business Question (App's Telemetry):**
-- **Question:** "Which app features are contributing most to crashes, and how does the frequency of these crashes vary during peak usage times?"
+- **Question1:** "Which app features are contributing most to crashes, and how does the frequency of these crashes vary during peak usage times?"
 
-- **Context:** This question focuses on identifying performance and stability issues within the app by pinpointing the exact features that are causing the most crashes. By understanding the frequency and timing of these issues, the development team can prioritize fixes to enhance app reliability and improve the overall user experience, especially during high-traffic periods.
+- **Context Q1:** This question focuses on identifying performance and stability issues within the app by pinpointing the exact features that are causing the most crashes. By understanding the frequency and timing of these issues, the development team can prioritize fixes to enhance app reliability and improve the overall user experience, especially during high-traffic periods.
 
 ​- **Question2:** "Which day of the week do users log the most hours on the app?"
 
