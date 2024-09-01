@@ -117,6 +117,6 @@ https://app.mural.co/t/grupo33web7413/m/grupo33web7413/1724170854293/6126410a63a
 ## **7. VD Map**
 [![VD map drawio(3)](https://github.com/user-attachments/assets/46ad5e70-e873-4f6f-abbf-e6d10d5da3b9)](https://drive.google.com/file/d/1RdRKC7x542najp47G8jvYwImumL1jKh3/view?usp=drive_link)
 
-## **7. Functional scenarios**
+## **8. Functional scenarios**
 
-## **8. Quality scenarios**
+## **9. Quality scenarios**
