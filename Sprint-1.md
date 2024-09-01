@@ -1,4 +1,124 @@
-
+# Sprint 1
+## 1. Problem and Proposed solution
+### Problem
 ​Question: "Which day of the week do users log the most hours on the app?"
 
 Context: Knowing when users are most active can help tailor content delivery, feature updates, and promotional activities to times when they are most likely to be seen and interacted with. This simple metric can significantly impact user engagement strategies.
+
+## 2. Problems-Alterative-Solutions (PAS)
+
+Here is a markdown table summarizing all the PAS entries:
+
+| **#** | **Problem**                                                                                                           | **Alternatives**                                                                                                                   | **Solution**                                                                                                                                           |
+|-------|-----------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
+| 1     | I need a way to find trendy second-hand clothes that fit my style without spending hours searching through stores and websites. | I visit multiple second-hand stores but I will need to travel to each one of them.                                                   | A second-hand clothing app store where the user can find available second-hand clothes without leaving their home.                                     |
+| 2     | I want to get rid of clothes I don’t use and are occupying space in my wardrobe.                                       | I try to sell them to relatives or friends, but the conversation turns awkward, and they might not buy them because they don’t like them or they don’t fit. | A second-hand clothing app that allows users to easily list their unwanted clothes with just a few clicks, offering features like quick photo uploads.    |
+| 3     | I want to be more environmentally conscious by buying second-hand clothes, but I don’t know how much of an impact my purchases are making. | I try to research sustainability metrics on my own, but the information is fragmented and hard to track.                             | A sustainability tracking feature within the second-hand clothing app that calculates and displays the environmental impact of each purchase.             |
+| 4     | I find it difficult to trust sellers when buying second-hand clothes online, especially regarding the condition of the items. | I rely on public marketplaces like Facebook or Craigslist, but there’s no guarantee of quality, and I have to take a chance with each purchase. | A peer-reviewed second-hand clothing app that features trusted university community sellers, with detailed item descriptions and verified seller ratings. |
+| 5     | I want to buy second-hand clothes, but I’m unsure if they’ll fit me without trying them on first.                      | I visit physical stores to try on second-hand clothes, but this takes a lot of time and limits my options to local shops.            | EcoStyle offers a virtual fitting feature where users can input their measurements and see how the clothes might fit them, reducing the uncertainty.       |
+| 6     | I’m concerned about the variety of styles available in second-hand shops, as I have a specific aesthetic I want to maintain. | I spend hours searching through various online platforms, often feeling disappointed by the limited options that match my style.      | EcoStyle includes a personalized style feed that suggests second-hand clothing items aligned with the user's specific aesthetic preferences.               |
+| 7     | I’m looking for affordable, second-hand clothing within the university, but I want to make sure the items match my style before buying. | I visit on-campus sales or second-hand events, but they are infrequent, and it’s hard to find items that fit my specific style.      | A second-hand clothing app for university students that offers the option to reserve items online and view them in person on campus before purchasing.     |
+| 8     | I want to sell my second-hand clothes to other students, but I’m not sure how to price them fairly or find interested buyers. | I try asking friends or posting on campus bulletin boards, but it’s hit or miss, and pricing can be tricky without guidance.         | A university-focused second-hand clothing app that provides pricing suggestions based on similar listings and connects sellers with buyers on campus.       |
+| 9     | I want to find unique, vintage second-hand clothing, but it’s challenging to discover these items among the mass-produced options available. | I spend a lot of time searching through online marketplaces or local stores, but it’s often difficult to find truly unique pieces. | EcoStyle features a curated collection of vintage and unique second-hand clothing, making it easier for users to discover one-of-a-kind items.             |
+| 10    | I’m concerned about the hygiene and cleanliness of second-hand clothes, especially when buying online.                 | I try to stick to reputable stores or buy only new clothing to avoid any hygiene issues, but this limits my ability to purchase second-hand items. | EcoStyle includes a quality assurance feature where all listed clothes undergo a verified cleaning process before being made available for purchase.        |
+| 11    | I’m hesitant to buy second-hand clothes online because I’m not sure about the return policies.                        | I stick to buying new clothes from stores with easy return policies, but this limits my options and increases costs.                 | A second-hand clothing app that offers a flexible, hassle-free return policy, giving users peace of mind when purchasing pre-owned items.                  |
+| 12    | I’m interested in learning more about fashion and trends, but I don’t have time to keep up with all the latest information. | I try to follow fashion blogs and social media, but it’s time-consuming, and I still miss out on relevant trends.                     | A second-hand clothing app that includes a trend section, offering curated fashion tips, trend updates, and style guides.     
+
+## 3. Context Canvas
+[Context Canvas](https://drive.google.com/file/d/15k6orGW_pMGzNulBrdM5yzlcYJBSX_2b/view)
+![Context Canvas Moviles drawio](https://github.com/user-attachments/assets/c317f6ab-fe60-4f13-b408-bc57b49fa436)
+
+## 4. Personas
+
+### Persona 1
+![WhatsApp Image 2024-08-21 at 10 41 35_c4b617dd](https://github.com/user-attachments/assets/94850b8c-7f87-49a8-aaa8-00794aae8b39)
+
+### Persona 2
+![WhatsApp Image 2024-08-20 at 11 49 54_a76ef536](https://github.com/user-attachments/assets/7c8fe773-ebe7-42fa-9642-4d14d8394d4a)
+
+### Persona 3
+![Persona 3](https://github.com/user-attachments/assets/d3a37205-3cbe-4dc3-b3fb-56a64c0f01d5)
+
+### Persona 4
+![Persona 4](https://github.com/user-attachments/assets/3059dc2e-cf2f-4283-9205-963ffb7bb093)
+
+### Analytic persona
+[Analytics Persona](https://drive.google.com/file/d/1ap0O87gQKzrHoCqYw4RDBcj4_EdP8P6t/view?usp=drive_link)
+![Analytics Persona drawio](https://github.com/user-attachments/assets/c6c9be5a-9c8d-46bd-822a-e6c1f4ff6510)
+
+## 5. Empathy maps
+
+### Empathy map 1
+https://app.mural.co/t/grupo33web7413/m/grupo33web7413/1724170854293/6126410a63a08c32893190b8657bea88a7806096?sender=uebb06e5d344e023f78f09544
+
+![Captura](https://github.com/user-attachments/assets/ed15e176-5610-4362-ae5a-083a14077bb7)
+
+
+### Empathy map 2
+
+![Copy of Empathy map_2024-08-24_00-59-44](https://github.com/user-attachments/assets/287b5c8e-5929-44d5-b1a9-c4a524fde12d)
+
+
+### Empathy map 3
+
+![Empathy Map JuanD_2024-08-23_21-52-11](https://github.com/user-attachments/assets/f7cce57a-b787-4f5b-882b-ddcfe633ff1e)
+
+### Empathy map 4
+![Untitled_2024-08-24_02-38-03](https://github.com/user-attachments/assets/41049d1f-88e7-4d00-b436-8044c094dbb2)
+
+### Empathy map 5
+![5to Empathy Map](https://github.com/user-attachments/assets/ba8160b5-381c-4587-98f0-8cc25ebb3d01)
+
+## 6. Business Questions
+
+### **Type 1 Business Question (App's Telemetry):**
+- **Question:** "Which app features are contributing most to crashes, and how does the frequency of these crashes vary during peak usage times?"
+
+- **Context:** This question focuses on identifying performance and stability issues within the app by pinpointing the exact features that are causing the most crashes. By understanding the frequency and timing of these issues, the development team can prioritize fixes to enhance app reliability and improve the overall user experience, especially during high-traffic periods.
+
+​- **Question2:** "Which day of the week do users log the most hours on the app?"
+
+- **Context Q2:** Knowing when users are most active can help tailor content delivery, feature updates, and promotional activities to times when they are most likely to be seen and interacted with. This simple metric can significantly impact user engagement strategies.
+
+### **Type 2 Business Question (Direct User Experience Improvement):**
+
+- **Question1:** "What specific changes can be made to the checkout process to reduce the time it takes for users to complete a purchase, and how might these improvements affect cart abandonment rates?"
+- **Context Q1:** This question focuses on optimizing a key interaction within the app (the checkout process) to enhance user experience by making it faster and easier, which in turn can boost satisfaction and lower the likelihood of users abandoning their carts.
+
+- **Question2:** "In what ways do users engage with the app’s notifications, and how do these interactions influence their overall engagement and purchasing behavior?"
+- **Context Q2:** This question aims to evaluate the effectiveness of app notifications by entering the app when a notification appears or ignoring it completely. By understanding how users respond to notifications, the goal is to optimize notification strategies to encourage more frequent interactions and ultimately boost sales. This can lead to a more personalized and engaging user experience, as well as improved revenue outcomes for the app.
+- **Question 3:** "What steps can be taken to simplify the process of listing an item for sale, and how could these changes encourage more users to sell their unwanted clothes on the platform?"
+
+- **Context Q3:** This question addresses the user experience of selling items on EcoStyle. By streamlining the process and reducing friction points, the goal is to increase the number of listings, which in turn would create a more dynamic marketplace with a wider variety of products for buyers. This can enhance overall user satisfaction and engagement.
+
+- **Question 4:** "How frequently do users engage with the sustainability tracking feature, and what patterns can be observed in terms of user interaction over time?"
+
+- **Context Q4:** This question focuses on increasing user interaction with the sustainability tracking feature. By making it more prominent and easier to access, the app can better emphasize its core mission of sustainability, leading to a deeper sense of accomplishment for users and a stronger connection with the platform's purpose.
+
+
+### **Type 3 Business Question (Features Analysis):**
+- **Question1:** "What impact would implementing a personalized item recommendation engine have on user engagement and conversion rates, and how could this feature enhance the overall user experience?"
+- **Context Q1:** This question aims to evaluate whether a new feature—personalized item recommendations—would be worth implementing, focusing on how it might impact key business metrics such as engagement and sales conversions. It helps in making an informed decision about feature development.
+
+- **Question2:** "How effectively is the ‘Wishlist’ feature being utilized by users, and what potential benefits or drawbacks could arise from removing or redesigning it?"
+- **Context Q2:** This question is designed to assess whether the current ‘Wishlist’ feature adds value to the user experience or if it’s being overlooked. By analyzing user engagement data, the business can decide whether to remove the feature, redesign it for better utility, or leave it as is. The goal is to optimize the app’s functionality by ensuring that all features contribute positively to user satisfaction and retention.
+
+- **Question 3:** "How could the implementation of a social sharing feature influence user acquisition and brand visibility, and what specific benefits could it bring to the platform?"
+
+- **Context Q3:** This question aims to explore whether adding a social sharing feature could increase user acquisition and enhance brand awareness. By encouraging users to share their positive experiences, EcoStyle could benefit from organic growth through social networks, while also reinforcing the app's focus on sustainability and community engagement.
+### **Type 4 Business Question (Benefits of Data):**
+
+- **Question:** "How can the user-generated data on fashion preferences be leveraged to create new revenue streams through partnerships with sustainable fashion brands, and what strategies would be most effective?"
+
+- **Context:** This question focuses on leveraging the valuable data collected from user interactions within the app, such as their fashion preferences, purchasing habits, and sustainability interests. In this case the question evaluates how different strategies work in order to create new revenue streams and creating partnerships, and how successful are these strategies in acquiring new revenues by increasing the earning or new partnerships by expanding the amount of enterprises that offer their services within the app. Furthermore, by exploring partnerships with sustainable fashion brands, the company can identify opportunities to create more revenue streams, such as targeted advertising, affiliate marketing, or exclusive brand collaborations, all while aligning with the app's mission to promote sustainable fashion choices. The goal is to maximize the value of user data in a way that benefits both the company and the users by offering relevant and eco-friendly fashion options.
+
+## **Type\* Business Question (Multi-Topic):**
+- **Question:** "How can user activity data be utilized to improve in-app advertisements while simultaneously enhancing user satisfaction through personalized content, and what strategies can balance these two objectives?"
+- **Context:** This question blends insights from benefits of data and user experience metrics to find a balance between monetizing through ads and delivering value to the users with the help of the information provided by their usage of the app. By analyzing where users spend the most time and what content they engage with, the app can strategically place personalized ads that are less intrusive and more aligned with user interests, thereby increasing revenue without compromising user satisfaction.
+
+## **7. VD Map**
+[![VD map drawio(3)](https://github.com/user-attachments/assets/46ad5e70-e873-4f6f-abbf-e6d10d5da3b9)](https://drive.google.com/file/d/1RdRKC7x542najp47G8jvYwImumL1jKh3/view?usp=drive_link)
+
+## **7. Functional scenarios**
+
+## **8. Quality scenarios**
