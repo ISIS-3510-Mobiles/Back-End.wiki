@@ -51,6 +51,8 @@ EcoStyle addresses several pain points faced by students in the second-hand fash
    - This view offers users a personalized dashboard that tracks their sustainability impact over time. The app calculates how much clothing waste, water, and carbon emissions users have saved by shopping second-hand. Users can set sustainability goals, compare their impact with the community, and receive badges for reaching milestones. Educational content is also included to help users learn more about sustainable fashion and lifestyle choices.
 
 ![image](https://github.com/user-attachments/assets/db67032d-0bad-4e54-baac-27aacb6bf868)
+#### **Revenue Model**
+EcoStyle's revenue model combines transaction fees, premium memberships, and targeted advertising. We charge a small commission on every transaction, ensuring a consistent revenue stream as the marketplace grows. Additionally, premium memberships offer users exclusive benefits like early access to new items and free shipping, providing recurring income. Finally, we integrate targeted advertising from sustainable brands, aligning with our mission and resonating with our eco-conscious users. This multi-faceted approach not only generates revenue but also enhances the user experience, creating value for both users and advertisers.
 
 #### **Added Value:**
 - **Community-Driven:** Users can follow and interact with peers within their university community, building trust and creating a reliable marketplace.
@@ -58,6 +60,7 @@ EcoStyle addresses several pain points faced by students in the second-hand fash
 - **DIY Inspiration:** Creative users can access DIY ideas for upcycling their second-hand finds, encouraging a culture of creativity and sustainability.
 
 EcoStyle combines affordability, sustainability, and community engagement, making it the go-to platform for students passionate about fashion and the environment.
+
 
 
 ## 2. Problems-Alterative-Solutions (PAS)
