@@ -104,6 +104,12 @@ https://app.mural.co/t/grupo33web7413/m/grupo33web7413/1724170854293/6126410a63a
 - **Question 3:** "How could the implementation of a social sharing feature influence user acquisition and brand visibility, and what specific benefits could it bring to the platform?"
 
 - **Context Q3:** This question aims to explore whether adding a social sharing feature could increase user acquisition and enhance brand awareness. By encouraging users to share their positive experiences, EcoStyle could benefit from organic growth through social networks, while also reinforcing the app's focus on sustainability and community engagement.
+
+- **Question 4:** "What impact would introducing a virtual try-on feature have on the conversion rate and user satisfaction, particularly for users who are hesitant to buy without trying items first?"
+
+- **Context Q4:** This question seeks to evaluate whether a virtual try-on feature could alleviate user concerns about fit and appearance, potentially increasing the conversion rate and reducing return rates. By analyzing user feedback and sales data, we can determine if this high-risk, high-reward feature is worth the investment, and if it would significantly enhance the user experience.
+
+
 ### **Type 4 Business Question (Benefits of Data):**
 
 - **Question:** "How can the user-generated data on fashion preferences be leveraged to create new revenue streams through partnerships with sustainable fashion brands, and what strategies would be most effective?"
