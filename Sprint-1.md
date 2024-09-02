@@ -177,8 +177,16 @@ https://app.mural.co/t/grupo33web7413/m/grupo33web7413/1724170854293/6126410a63a
 - **Context:** This question focuses on leveraging the valuable data collected from user interactions within the app, such as their fashion preferences, purchasing habits, and sustainability interests. In this case the question evaluates how different strategies work in order to create new revenue streams and creating partnerships, and how successful are these strategies in acquiring new revenues by increasing the earning or new partnerships by expanding the amount of enterprises that offer their services within the app. Furthermore, by exploring partnerships with sustainable fashion brands, the company can identify opportunities to create more revenue streams, such as targeted advertising, affiliate marketing, or exclusive brand collaborations, all while aligning with the app's mission to promote sustainable fashion choices. The goal is to maximize the value of user data in a way that benefits both the company and the users by offering relevant and eco-friendly fashion options.
 
 ## **Type\* Business Question (Multi-Topic):**
-- **Question:** "How can user activity data be utilized to improve in-app advertisements while simultaneously enhancing user satisfaction through personalized content, and what strategies can balance these two objectives?"
-- **Context:** This question blends insights from benefits of data and user experience metrics to find a balance between monetizing through ads and delivering value to the users with the help of the information provided by their usage of the app. By analyzing where users spend the most time and what content they engage with, the app can strategically place personalized ads that are less intrusive and more aligned with user interests, thereby increasing revenue without compromising user satisfaction.
+- **Question 1:** "How can user activity data be utilized to improve in-app advertisements while simultaneously enhancing user satisfaction through personalized content, and what strategies can balance these two objectives?"
+- **Context 1:** This question blends insights from benefits of data and user experience metrics to find a balance between monetizing through ads and delivering value to the users with the help of the information provided by their usage of the app. By analyzing where users spend the most time and what content they engage with, the app can strategically place personalized ads that are less intrusive and more aligned with user interests, thereby increasing revenue without compromising user satisfaction.
+
+- **Question 2:**  
+*"What percentage of users remain active after their first 30 days, and which specific app features are most commonly used by these retained users?"*
+
+- **Context 2:**  
+This question seeks to quantify user retention by examining the percentage of users who continue to engage with the app after the first 30 days. It also aims to identify the specific features that contribute to this retention, allowing the team to understand which aspects of the app drive ongoing engagement. By focusing on these key features, the app can further optimize user experience to enhance retention rates and build long-term loyalty.
+
+
 
 ## **7. VD Map**
 [![VD map drawio(3)](https://github.com/user-attachments/assets/46ad5e70-e873-4f6f-abbf-e6d10d5da3b9)](https://drive.google.com/file/d/1RdRKC7x542najp47G8jvYwImumL1jKh3/view?usp=drive_link)
