@@ -205,6 +205,39 @@ Persona: Daniel Rodríguez, an eighth-semester environmental engineering student
 Path: Daniel opens the app and navigates to the "Notifications" section to check any new updates. He finds a notification about a discount on his favorite items and clicks on it to view the offer.
 Features Involved: View notifications, click notification, view item details.
 
+### Functional Scenario 3: Sarah's Eco-Friendly Shopping Experience
+
+**Persona:** Sarah, 20 years old, university student, environmentally conscious.
+
+**Scenario:**
+Sarah has recently become more committed to reducing her carbon footprint by purchasing second-hand clothing. She decides to use the EcoStyle app to make her next purchase.
+
+- **Step 1:** Sarah opens the EcoStyle app on her phone. She’s greeted by the personalized style feed that suggests sustainable and eco-friendly second-hand clothing options based on her previous interactions with the app.
+- **Step 2:** Sarah navigates to the sustainability tracking feature. She taps on her recent purchases to check the environmental impact, seeing how much water and waste she’s saved by choosing second-hand items instead of buying new ones.
+- **Step 3:** Sarah browses the app's curated collection of vintage clothing, paying special attention to items marked as sustainable. She filters the results to show only clothes that have been verified as eco-friendly.
+- **Step 4:** After selecting a few items she likes, Sarah adds them to her cart. She reviews the environmental benefits of her selections before proceeding to checkout.
+- **Step 5:** Sarah completes her purchase, feeling satisfied that she has contributed to reducing waste and supporting sustainable fashion. The app confirms her order and updates her sustainability impact statistics.
+
+**Goal:** Sarah successfully purchases environmentally-friendly second-hand clothes while tracking her positive impact on the environment.
+
+---
+
+### Functional Scenario 4: Emily's Fashion-Forward Search for Unique Styles
+
+**Persona:** Emily Carter, 23 years old, university student, fashion-driven.
+
+**Scenario:**
+Emily loves to stay on top of the latest fashion trends, but she also enjoys finding unique pieces that set her apart from the crowd. She uses the EcoStyle app to hunt for stylish second-hand clothing that fits her aesthetic.
+
+- **Step 1:** Emily opens the EcoStyle app and is immediately greeted by her personalized style feed. She’s excited to see trendy second-hand clothing options that align with her current fashion preferences.
+- **Step 2:** She navigates to the app’s curated collection of vintage items, looking for something special that no one else has. Emily scrolls through the collection, saving a few standout pieces to her wishlist.
+- **Step 3:** After browsing for a while, Emily receives a notification about new arrivals in the app that match her style. She clicks the notification and discovers a unique jacket that’s perfect for her wardrobe.
+- **Step 4:** Emily adds the jacket to her cart and checks out effortlessly. She’s pleased that she’s found something fashionable while also contributing to sustainable shopping practices.
+- **Step 5:** The app confirms her purchase, and Emily feels satisfied with her stylish find. She shares her purchase on social media directly from the app, showing off her fashion-forward choice.
+
+**Goal:** Emily successfully finds and purchases unique, fashion-forward second-hand clothing, enhancing her wardrobe while staying aligned with current trends.
+
+
 ## **9. Quality scenarios**
 | **Scenario Name**                      | **Attributes Involved**                 | **App Status and Context**                                          | **Changes in the Context**                                  | **System Reaction**                                                                                 |
 |----------------------------------------|-----------------------------------------|---------------------------------------------------------------------|-------------------------------------------------------------|------------------------------------------------------------------------------------------------------|
