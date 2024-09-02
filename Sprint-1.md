@@ -1,21 +1,21 @@
-# Sprint 1
-## 1. Selected Problem, proposed solution, revenue model, value proposal.
-### Problem
+
+# 1. Selected Problem, proposed solution, revenue model, value proposal.
+## Problem
 The problem revolves around the challenges university students face when trying to incorporate sustainable fashion into their lives. Despite their desire to shop second-hand and reduce their environmental footprint, many students struggle with the inefficiencies of traditional second-hand shopping methods. They often spend hours searching through multiple stores or unreliable online platforms, only to find that items don’t match their style, fit, or quality expectations. Additionally, students face difficulties in selling their unwanted clothes due to awkward social interactions and a lack of convenient platforms. The absence of a seamless, trustworthy solution that combines style discovery, sustainability, and community engagement creates barriers for students who want to make environmentally conscious fashion choices without sacrificing convenience or personal expression.
 
-### **Solution Description: EcoStyle – Second-Hand Fashion Marketplace App**
+## **Solution Description: EcoStyle – Second-Hand Fashion Marketplace App**
 
-#### **Overview:**
+### **Overview:**
 EcoStyle is a second-hand fashion marketplace app designed to empower university students like Sarah and Emily to shop for stylish, affordable, and sustainable clothing while contributing to a circular economy. The app offers an easy-to-use platform where users can browse, purchase, and track the sustainability impact of their fashion choices. By providing a community-driven marketplace, EcoStyle connects like-minded students who share a passion for fashion, budget-conscious shopping, and sustainability.
 
 EcoStyle addresses several pain points faced by students in the second-hand fashion market. Many students struggle with the inconsistent availability of clothing that matches their personal style, as well as concerns about the quality and fit of second-hand items. Additionally, the hassle of physically visiting stores and the lack of reliable sellers can make second-hand shopping feel overwhelming. EcoStyle solves these challenges by offering a curated, user-friendly platform with filters, trusted peer sellers, and detailed product descriptions. The app also emphasizes sustainability by helping users track their positive environmental impact, encouraging more informed and responsible fashion choices.
 
 
-#### **Target Users:**
+### **Target Users:**
 - **Primary Persona:** Sarah, the Sustainability Advocate
 - **Secondary Persona:** Emily, the Budget-Conscious Trendsetter
 
-#### **Key Features:**
+### **Key Features:**
 1. **Login View:**  
    - Users can securely log in or sign up using their email, social media accounts, or university credentials. The streamlined login process ensures quick access to the marketplace, while also providing personalized features based on user preferences and past behavior.
 
@@ -51,10 +51,10 @@ EcoStyle addresses several pain points faced by students in the second-hand fash
    - This view offers users a personalized dashboard that tracks their sustainability impact over time. The app calculates how much clothing waste, water, and carbon emissions users have saved by shopping second-hand. Users can set sustainability goals, compare their impact with the community, and receive badges for reaching milestones. Educational content is also included to help users learn more about sustainable fashion and lifestyle choices.
 
 ![image](https://github.com/user-attachments/assets/db67032d-0bad-4e54-baac-27aacb6bf868)
-#### **Revenue Model**
+### **Revenue Model**
 EcoStyle's revenue model combines transaction fees, premium memberships, and targeted advertising. We charge a small commission on every transaction, ensuring a consistent revenue stream as the marketplace grows. Additionally, premium memberships offer users exclusive benefits like early access to new items and free shipping, providing recurring income. Finally, we integrate targeted advertising from sustainable brands, aligning with our mission and resonating with our eco-conscious users. This multi-faceted approach not only generates revenue but also enhances the user experience, creating value for both users and advertisers.
 
-#### **Added Value:**
+### **Added Value:**
 - **Community-Driven:** Users can follow and interact with peers within their university community, building trust and creating a reliable marketplace.
 - **Sustainability Insights:** EcoStyle provides unique insights into the environmental impact of users’ shopping habits, rewarding them for making eco-friendly choices.
 - **DIY Inspiration:** Creative users can access DIY ideas for upcycling their second-hand finds, encouraging a culture of creativity and sustainability.
@@ -63,7 +63,7 @@ EcoStyle combines affordability, sustainability, and community engagement, makin
 
 
 
-## 2. Problems-Alterative-Solutions (PAS)
+# 2. Problems-Alterative-Solutions (PAS)
 
 Here is a markdown table summarizing all the PAS entries:
 
@@ -82,54 +82,54 @@ Here is a markdown table summarizing all the PAS entries:
 | 11    | I’m hesitant to buy second-hand clothes online because I’m not sure about the return policies.                        | I stick to buying new clothes from stores with easy return policies, but this limits my options and increases costs.                 | A second-hand clothing app that offers a flexible, hassle-free return policy, giving users peace of mind when purchasing pre-owned items.                  |
 | 12    | I’m interested in learning more about fashion and trends, but I don’t have time to keep up with all the latest information. | I try to follow fashion blogs and social media, but it’s time-consuming, and I still miss out on relevant trends.                     | A second-hand clothing app that includes a trend section, offering curated fashion tips, trend updates, and style guides.     
 
-## 3. Context Canvas
+# 3. Context Canvas
 [Context Canvas](https://drive.google.com/file/d/15k6orGW_pMGzNulBrdM5yzlcYJBSX_2b/view)
 ![Context Canvas Moviles drawio](https://github.com/user-attachments/assets/c317f6ab-fe60-4f13-b408-bc57b49fa436)
 
-## 4. Personas
+# 4. Personas
 
-### Persona 1
+## Persona 1
 ![WhatsApp Image 2024-08-21 at 10 41 35_c4b617dd](https://github.com/user-attachments/assets/94850b8c-7f87-49a8-aaa8-00794aae8b39)
 
-### Persona 2
+## Persona 2
 ![WhatsApp Image 2024-08-20 at 11 49 54_a76ef536](https://github.com/user-attachments/assets/7c8fe773-ebe7-42fa-9642-4d14d8394d4a)
 
-### Persona 3
+## Persona 3
 ![Persona 3](https://github.com/user-attachments/assets/d3a37205-3cbe-4dc3-b3fb-56a64c0f01d5)
 
-### Persona 4
+## Persona 4
 ![Persona 4](https://github.com/user-attachments/assets/3059dc2e-cf2f-4283-9205-963ffb7bb093)
 
-### Analytic persona
+## Analytic persona
 [Analytics Persona](https://drive.google.com/file/d/1ap0O87gQKzrHoCqYw4RDBcj4_EdP8P6t/view?usp=drive_link)
 ![Analytics Persona drawio](https://github.com/user-attachments/assets/c6c9be5a-9c8d-46bd-822a-e6c1f4ff6510)
 
-## 5. Empathy maps
+# 5. Empathy maps
 
-### Empathy map 1
+## Empathy map 1
 https://app.mural.co/t/grupo33web7413/m/grupo33web7413/1724170854293/6126410a63a08c32893190b8657bea88a7806096?sender=uebb06e5d344e023f78f09544
 
 ![Captura](https://github.com/user-attachments/assets/ed15e176-5610-4362-ae5a-083a14077bb7)
 
 
-### Empathy map 2
+## Empathy map 2
 
 ![Copy of Empathy map_2024-08-24_00-59-44](https://github.com/user-attachments/assets/287b5c8e-5929-44d5-b1a9-c4a524fde12d)
 
 
-### Empathy map 3
+## Empathy map 3
 
 ![Empathy Map JuanD_2024-08-23_21-52-11](https://github.com/user-attachments/assets/f7cce57a-b787-4f5b-882b-ddcfe633ff1e)
 
-### Empathy map 4
+## Empathy map 4
 ![Untitled_2024-08-24_02-38-03](https://github.com/user-attachments/assets/41049d1f-88e7-4d00-b436-8044c094dbb2)
 
-### Empathy map 5
+## Empathy map 5
 ![5to Empathy Map](https://github.com/user-attachments/assets/ba8160b5-381c-4587-98f0-8cc25ebb3d01)
 
-## 6. Business Questions
+# 6. Business Questions
 
-### **Type 1 Business Question (App's Telemetry):**
+## **Type 1 Business Question (App's Telemetry):**
 - **Question1:** "Which app features are contributing most to crashes, and how does the frequency of these crashes vary during peak usage times?"
 
 - **Context Q1:** This question focuses on identifying performance and stability issues within the app by pinpointing the exact features that are causing the most crashes. By understanding the frequency and timing of these issues, the development team can prioritize fixes to enhance app reliability and improve the overall user experience, especially during high-traffic periods.
@@ -138,7 +138,7 @@ https://app.mural.co/t/grupo33web7413/m/grupo33web7413/1724170854293/6126410a63a
 
 - **Context Q2:** Knowing when users are most active can help tailor content delivery, feature updates, and promotional activities to times when they are most likely to be seen and interacted with. This simple metric can significantly impact user engagement strategies.
 
-### **Type 2 Business Question (Direct User Experience Improvement):**
+## **Type 2 Business Question (Direct User Experience Improvement):**
 
 - **Question1:** "What specific changes can be made to the checkout process to reduce the time it takes for users to complete a purchase, and how might these improvements affect cart abandonment rates?"
 - **Context Q1:** This question focuses on optimizing a key interaction within the app (the checkout process) to enhance user experience by making it faster and easier, which in turn can boost satisfaction and lower the likelihood of users abandoning their carts.
@@ -154,7 +154,7 @@ https://app.mural.co/t/grupo33web7413/m/grupo33web7413/1724170854293/6126410a63a
 - **Context Q4:** This question focuses on increasing user interaction with the sustainability tracking feature. By making it more prominent and easier to access, the app can better emphasize its core mission of sustainability, leading to a deeper sense of accomplishment for users and a stronger connection with the platform's purpose.
 
 
-### **Type 3 Business Question (Features Analysis):**
+## **Type 3 Business Question (Features Analysis):**
 - **Question1:** "What impact would implementing a personalized item recommendation engine have on user engagement and conversion rates, and how could this feature enhance the overall user experience?"
 - **Context Q1:** This question aims to evaluate whether a new feature—personalized item recommendations—would be worth implementing, focusing on how it might impact key business metrics such as engagement and sales conversions. It helps in making an informed decision about feature development.
 
@@ -170,13 +170,13 @@ https://app.mural.co/t/grupo33web7413/m/grupo33web7413/1724170854293/6126410a63a
 - **Context Q4:** This question seeks to evaluate whether a virtual try-on feature could alleviate user concerns about fit and appearance, potentially increasing the conversion rate and reducing return rates. By analyzing user feedback and sales data, we can determine if this high-risk, high-reward feature is worth the investment, and if it would significantly enhance the user experience.
 
 
-### **Type 4 Business Question (Benefits of Data):**
+## **Type 4 Business Question (Benefits of Data):**
 
 - **Question:** "How can the user-generated data on fashion preferences be leveraged to create new revenue streams through partnerships with sustainable fashion brands, and what strategies would be most effective?"
 
 - **Context:** This question focuses on leveraging the valuable data collected from user interactions within the app, such as their fashion preferences, purchasing habits, and sustainability interests. In this case the question evaluates how different strategies work in order to create new revenue streams and creating partnerships, and how successful are these strategies in acquiring new revenues by increasing the earning or new partnerships by expanding the amount of enterprises that offer their services within the app. Furthermore, by exploring partnerships with sustainable fashion brands, the company can identify opportunities to create more revenue streams, such as targeted advertising, affiliate marketing, or exclusive brand collaborations, all while aligning with the app's mission to promote sustainable fashion choices. The goal is to maximize the value of user data in a way that benefits both the company and the users by offering relevant and eco-friendly fashion options.
 
-### **Type\* Business Question (Multi-Topic):**
+## **Type\* Business Question (Multi-Topic):**
 
 - **Question 1:** "How can user activity data be utilized to improve in-app advertisements while simultaneously enhancing user satisfaction through personalized content, and what strategies can balance these two objectives?"
 - **Context 1:** This question blends insights from benefits of data and user experience metrics to find a balance between monetizing through ads and delivering value to the users with the help of the information provided by their usage of the app. By analyzing where users spend the most time and what content they engage with, the app can strategically place personalized ads that are less intrusive and more aligned with user interests, thereby increasing revenue without compromising user satisfaction.
@@ -189,10 +189,10 @@ This question seeks to quantify user retention by examining the percentage of us
 
 
 
-## **7. VD Map**
+# **7. VD Map**
 [![VD map drawio(3)](https://github.com/user-attachments/assets/46ad5e70-e873-4f6f-abbf-e6d10d5da3b9)](https://drive.google.com/file/d/1RdRKC7x542najp47G8jvYwImumL1jKh3/view?usp=drive_link)
 
-## **8. Functional scenarios**
+# **8. Functional scenarios**
 
 Scenario Name: Discovering a New Item
 
@@ -206,7 +206,7 @@ Persona: Daniel Rodríguez, an eighth-semester environmental engineering student
 Path: Daniel opens the app and navigates to the "Notifications" section to check any new updates. He finds a notification about a discount on his favorite items and clicks on it to view the offer.
 Features Involved: View notifications, click notification, view item details.
 
-### Functional Scenario 3: Sarah's Eco-Friendly Shopping Experience
+## Functional Scenario 3: Sarah's Eco-Friendly Shopping Experience
 
 **Persona:** Sarah, 20 years old, university student, environmentally conscious.
 
@@ -223,7 +223,7 @@ Sarah has recently become more committed to reducing her carbon footprint by pur
 
 ---
 
-### Functional Scenario 4: Emily's Fashion-Forward Search for Unique Styles
+## Functional Scenario 4: Emily's Fashion-Forward Search for Unique Styles
 
 **Persona:** Emily Carter, 23 years old, university student, fashion-driven.
 
@@ -239,7 +239,7 @@ Emily loves to stay on top of the latest fashion trends, but she also enjoys fin
 **Goal:** Emily successfully finds and purchases unique, fashion-forward second-hand clothing, enhancing her wardrobe while staying aligned with current trends.
 
 
-## **9. Quality scenarios**
+# **9. Quality scenarios**
 | **Scenario Name**                      | **Attributes Involved**                 | **App Status and Context**                                          | **Changes in the Context**                                  | **System Reaction**                                                                                 |
 |----------------------------------------|-----------------------------------------|---------------------------------------------------------------------|-------------------------------------------------------------|------------------------------------------------------------------------------------------------------|
 | Shopping with Slow Internet            | Usability, responsiveness               | Emily is browsing the app on a slow internet connection at a cafe.  | Pages and images take longer to load than usual.             | The app displays a message, "Connection is slow, switching to low-data mode," and loads smaller images to maintain browsing speed. |
