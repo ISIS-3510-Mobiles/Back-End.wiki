@@ -238,6 +238,21 @@ Emily loves to stay on top of the latest fashion trends, but she also enjoys fin
 
 **Goal:** Emily successfully finds and purchases unique, fashion-forward second-hand clothing, enhancing her wardrobe while staying aligned with current trends.
 
+### Functional Scenario 5: Max's Last-Minute Event Outfit Hunt
+
+**Persona:** Max, 22 years old, university student, budget-conscious student.
+
+**Scenario:** Max has been invited to a last-minute social event and needs a stylish outfit quickly. He turns to the EcoStyle app to find the perfect second-hand ensemble that will make him stand out at the event while aligning with his values of sustainability.
+
+- **Step 1:** Max opens the EcoStyle app and logs in using his university credentials. He quickly navigates to the marketplace’s main interface, where he filters items by category, size, and style to find event-appropriate clothing.
+- **Step 2:** Max spots a trendy jacket and a pair of vintage jeans that catch his eye. He clicks on the items to view their details, checking the images, condition, and seller ratings to ensure they meet his standards.
+- **Step 3:** Satisfied with his selections, Max adds the jacket and jeans to his cart. He checks the app's estimated delivery times to ensure the items will arrive before the event.
+- **Step 4:** Max proceeds to checkout, selecting the fastest available shipping option. He applies a student discount and completes the purchase.
+- **Step 5:** The app confirms his order, and Max receives a notification that his items will arrive the next day. He feels relieved and excited about his new outfit, confident that he’ll make a great impression at the event while staying true to his sustainable shopping habits.
+
+**Goal:** Max successfully finds and purchases a stylish outfit on short notice, ensuring he’s ready for his event without compromising on his commitment to sustainability.
+
+
 
 # **9. Quality scenarios**
 | **Scenario Name**                      | **Attributes Involved**                 | **App Status and Context**                                          | **Changes in the Context**                                  | **System Reaction**                                                                                 |
