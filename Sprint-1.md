@@ -252,14 +252,30 @@ Emily loves to stay on top of the latest fashion trends, but she also enjoys fin
 
 **Goal:** Max successfully finds and purchases a stylish outfit on short notice, ensuring he’s ready for his event without compromising on his commitment to sustainability.
 
+### Functional Scenario 6: Daniel's Contribution to the Campus Eco-Community
+
+**Persona:** Daniel Rodriguez, 24 years old, university student, environmental engineering major.
+
+**Scenario:** Daniel wants to engage more with the eco-conscious community at his university by contributing items he no longer needs. He uses the EcoStyle app to list and donate his gently used clothes to other students.
+
+- **Step 1:** Daniel logs into the EcoStyle app and navigates to the "Donate/Share" section, where he can list items he no longer uses.
+- **Step 2:** He uploads photos of a few jackets and shirts, adding descriptions and selecting the "Donate to Campus Community" option.
+- **Step 3:** Daniel reviews the sustainability impact of his donated items, feeling good about extending their lifecycle rather than discarding them.
+- **Step 4:** After listing the items, Daniel receives notifications when other students express interest. He arranges a drop-off point on campus through the app.
+- **Step 5:** The app confirms the donation, and Daniel feels connected to the campus eco-community, knowing that his items will be reused sustainably.
+
+**Goal:** Daniel successfully donates his gently used clothes to fellow students, fostering a sense of community and sustainability on campus.
 
 
 # **9. Quality scenarios**
-| **Scenario Name**                      | **Attributes Involved**                 | **App Status and Context**                                          | **Changes in the Context**                                  | **System Reaction**                                                                                 |
-|----------------------------------------|-----------------------------------------|---------------------------------------------------------------------|-------------------------------------------------------------|------------------------------------------------------------------------------------------------------|
-| Shopping with Slow Internet            | Usability, responsiveness               | Emily is browsing the app on a slow internet connection at a cafe.  | Pages and images take longer to load than usual.             | The app displays a message, "Connection is slow, switching to low-data mode," and loads smaller images to maintain browsing speed. |
-| Low Battery Usage                      | Performance, efficiency                 | Sarah is using the app with her phone's battery below 10%.          | The phone switches to battery-saving mode, limiting app performance. | The app reduces non-essential animations and background processes, showing a notification: "Battery-saving mode enabled for optimal performance."  |
-| Location-Specific Recommendations      | Personalization, location services      | Emily is using the app while on a university campus.                | The app detects her location and suggests on-campus second-hand events. | The app shows a notification, "Check out on-campus second-hand events nearby!" and provides event details. |
-| Notification Overload                  | User experience, engagement             | Sarah is receiving multiple notifications from the app throughout the day. | Sarah feels overwhelmed by the frequency of notifications.  | The app suggests enabling "Do Not Disturb" mode, allowing Sarah to manage notification frequency in settings for a less intrusive experience.  |
+
+| **Scenario Name**                  | **Attributes Involved**          | **App Status and Context**                                     | **Changes in the Context**                           | **System Reaction**                                                                                     |
+|------------------------------------|----------------------------------|----------------------------------------------------------------|------------------------------------------------------|----------------------------------------------------------------------------------------------------------|
+| Shopping with Slow Internet        | Usability, responsiveness        | Emily is browsing the app on a slow internet connection at a cafe. | Pages and images take longer to load than usual.      | The app displays a message, "Connection is slow, switching to low-data mode," and loads smaller images to maintain browsing speed. |
+| Low Battery Usage                  | Performance, efficiency          | Sarah is using the app with her phone's battery below 10%.     | The phone switches to battery-saving mode, limiting app performance. | The app reduces non-essential animations and background processes, showing a notification: "Battery-saving mode enabled for optimal performance." |
+| Location-Specific Recommendations  | Personalization, location services | Emily is using the app while on a university campus.           | The app detects her location and suggests on-campus second-hand events. | The app shows a notification, "Check out on-campus second-hand events nearby!" and provides event details. |
+| Notification Overload              | User experience, engagement      | Sarah is receiving multiple notifications from the app throughout the day. | Sarah feels overwhelmed by the frequency of notifications. | The app suggests enabling "Do Not Disturb" mode, allowing Sarah to manage notification frequency in settings for a less intrusive experience. |
+| Night Mode Usability               | Usability, user experience       | Daniel is browsing the app late at night in a dimly lit room.  | The bright screen causes eye strain, making it uncomfortable for Daniel to continue using the app. He switches his phone to Night Mode | The app automatically switches to Night Mode, applying a dark theme to minimize eye strain. |
+### # 
 
 
