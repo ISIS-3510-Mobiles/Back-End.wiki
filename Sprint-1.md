@@ -266,16 +266,34 @@ Emily loves to stay on top of the latest fashion trends, but she also enjoys fin
 
 **Goal:** Daniel successfully donates his gently used clothes to fellow students, fostering a sense of community and sustainability on campus.
 
+### Functional Scenario 7: Daniel's Sustainable Purchase Decision
+
+**Persona:** Daniel Rodriguez, 24 years old, university student, environmental engineering major.
+
+**Scenario:** Daniel is comparing two similar items on the EcoStyle app, deciding which one has the better sustainability profile. He uses the app's sustainability impact data to make his final decision.
+
+- **Step 1:** Daniel logs into the EcoStyle app and searches for eco-friendly jackets. 
+- **Step 2:** He finds two second-hand jackets he likes but wants to choose the more environmentally sustainable option.
+- **Step 3:** Daniel taps on both items and reviews their environmental impact reports, including water savings, CO2 reduction, and waste prevention.
+- **Step 4:** Based on the sustainability data, Daniel chooses the jacket with a higher positive impact on the environment.
+- **Step 5:** He adds the chosen jacket to his cart and completes the purchase, satisfied that he made an eco-friendly decision.
+
+**Goal:** Daniel successfully uses the app’s sustainability tracking feature to make an informed purchase that aligns with his environmental values.
+
+
 
 # **9. Quality scenarios**
 
-| **Scenario Name**                  | **Attributes Involved**          | **App Status and Context**                                     | **Changes in the Context**                           | **System Reaction**                                                                                     |
-|------------------------------------|----------------------------------|----------------------------------------------------------------|------------------------------------------------------|----------------------------------------------------------------------------------------------------------|
-| Shopping with Slow Internet        | Usability, responsiveness        | Emily is browsing the app on a slow internet connection at a cafe. | Pages and images take longer to load than usual.      | The app displays a message, "Connection is slow, switching to low-data mode," and loads smaller images to maintain browsing speed. |
-| Low Battery Usage                  | Performance, efficiency          | Sarah is using the app with her phone's battery below 10%.     | The phone switches to battery-saving mode, limiting app performance. | The app reduces non-essential animations and background processes, showing a notification: "Battery-saving mode enabled for optimal performance." |
-| Location-Specific Recommendations  | Personalization, location services | Emily is using the app while on a university campus.           | The app detects her location and suggests on-campus second-hand events. | The app shows a notification, "Check out on-campus second-hand events nearby!" and provides event details. |
-| Notification Overload              | User experience, engagement      | Sarah is receiving multiple notifications from the app throughout the day. | Sarah feels overwhelmed by the frequency of notifications. | The app suggests enabling "Do Not Disturb" mode, allowing Sarah to manage notification frequency in settings for a less intrusive experience. |
-| Night Mode Usability               | Usability, user experience       | Daniel is browsing the app late at night in a dimly lit room.  | The bright screen causes eye strain, making it uncomfortable for Daniel to continue using the app. He switches his phone to Night Mode | The app automatically switches to Night Mode, applying a dark theme to minimize eye strain. |
+| **Scenario Name**                    | **Attributes Involved**          | **App Status and Context**                                     | **Changes in the Context**                           | **System Reaction**                                                                                     |
+|--------------------------------------|----------------------------------|----------------------------------------------------------------|------------------------------------------------------|----------------------------------------------------------------------------------------------------------|
+| Shopping with Slow Internet          | Usability, responsiveness        | Emily is browsing the app on a slow internet connection at a cafe. | Pages and images take longer to load than usual.      | The app displays a message, "Connection is slow, switching to low-data mode," and loads smaller images to maintain browsing speed. |
+| Low Battery Usage                    | Performance, efficiency          | Sarah is using the app with her phone's battery below 10%.     | The phone switches to battery-saving mode, limiting app performance. | The app reduces non-essential animations and background processes, showing a notification: "Battery-saving mode enabled for optimal performance." |
+| Location-Specific Recommendations    | Personalization, location services | Emily is using the app while on a university campus.           | The app detects her location and suggests on-campus second-hand events. | The app shows a notification, "Check out on-campus second-hand events nearby!" and provides event details. |
+| Notification Overload                | User experience, engagement      | Sarah is receiving multiple notifications from the app throughout the day. | Sarah feels overwhelmed by the frequency of notifications. | The app suggests enabling "Do Not Disturb" mode, allowing Sarah to manage notification frequency in settings for a less intrusive experience. |
+| Night Mode Usability                 | Usability, user experience       | Daniel is browsing the app late at night in a dimly lit room.  | The bright screen causes eye strain, making it uncomfortable for Daniel to continue using the app. He switches his phone to Night Mode. | The app automatically switches to Night Mode, applying a dark theme to minimize eye strain. |
+| Large File Upload for Selling Items  | Performance, efficiency          | Daniel is uploading high-resolution images of clothes he wants to sell. | The large files cause the app to lag, affecting he user experience.  | The app compresses the images automatically, providing a message: "Images compressed for faster upload. Original quality retained for viewing." |
+
+
 ### # 
 
 
