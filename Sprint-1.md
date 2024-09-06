@@ -19,38 +19,40 @@ EcoStyle addresses several pain points faced by students in the second-hand fash
 1. **Login View:**  
    - Users can securely log in or sign up using their email, social media accounts, or university credentials. The streamlined login process ensures quick access to the marketplace, while also providing personalized features based on user preferences and past behavior.
 
-![image](https://github.com/user-attachments/assets/b6e8ba65-ebb3-4ea9-afa8-f7dcaee8fdff)
+![image](https://github.com/user-attachments/assets/b0f47296-a180-497c-8a0d-2a6ab16e1730)
 
 2. **Profile View:**  
    - Users can customize their profiles with a photo, bio, and style preferences. The profile view also displays a user’s transaction history, saved items, and sustainability score, which tracks their positive impact on the environment based on their second-hand purchases. Additionally, users can follow other profiles to keep up with their style and items.
 
-![image](https://github.com/user-attachments/assets/edf14e8b-7084-4bfb-b654-24f3f6b3df38)
+![image](https://github.com/user-attachments/assets/775cdaf8-0029-44fa-a148-a84648abba51)
 
 3. **List of Items View:**  
    - The marketplace’s main interface where users can browse a curated list of second-hand clothing and accessories. Items are organized by categories such as clothing type, size, style, and brand. Users can filter their search results to find specific items, and the app highlights trending and recently added products. Each item listing includes an image, price, seller information, and sustainability impact score.
 
-![image](https://github.com/user-attachments/assets/460bb2c8-0296-4194-8be8-c0c30f963acc)
+![image](https://github.com/user-attachments/assets/17f0d907-1324-4b96-a7c4-17a2594aed5a)
 
 4. **Detail View:**  
    - When an item is selected, the detail view provides an in-depth look at the product. Users can see multiple images of the item, a detailed description, condition, seller ratings, and shipping options. The view also includes recommendations for similar items, as well as DIY upcycling ideas for creative users like Emily. Users can easily add the item to their cart or wishlist from this view.
 
-![image](https://github.com/user-attachments/assets/a8b3d519-5f0e-496c-bd75-45f1259efec2)
+![image](https://github.com/user-attachments/assets/ecdfaf57-7edc-41a7-956c-4ae33cbbe510)
+![image](https://github.com/user-attachments/assets/4f7922a6-4a44-465b-b8e7-0ad456b04aad)
+
 
 
 5. **Cart View:**  
    - The cart view allows users to review and manage the items they have selected for purchase. It displays item details, prices, and a subtotal, along with the option to apply any student discounts or promo codes. Users can also remove items or save them for later. An estimated sustainability impact is shown at the bottom, indicating how their purchase helps reduce waste and carbon emissions.
 
-![image](https://github.com/user-attachments/assets/ce6dc502-008d-4d3d-949f-669f5e626726)
+![image](https://github.com/user-attachments/assets/c9786049-420b-48e9-9a53-ea6a2b5a2c1c)
 
 6. **Checkout View:**  
    - The checkout process is designed to be quick and seamless, offering various payment options such as credit/debit cards, PayPal, or university payment plans. Users can choose their preferred shipping method and review their order before finalizing it. A confirmation message is displayed upon completion, along with an option to share their purchase on social media to inspire others.
 
-![image](https://github.com/user-attachments/assets/12073298-7aa7-4d3f-a52a-1a4719a818b8)
+![image](https://github.com/user-attachments/assets/30f828a5-163f-44fc-aa15-1b40690d4be9)
 
 7. **Sustainability View:**  
    - This view offers users a personalized dashboard that tracks their sustainability impact over time. The app calculates how much clothing waste, water, and carbon emissions users have saved by shopping second-hand. Users can set sustainability goals, compare their impact with the community, and receive badges for reaching milestones. Educational content is also included to help users learn more about sustainable fashion and lifestyle choices.
 
-![image](https://github.com/user-attachments/assets/db67032d-0bad-4e54-baac-27aacb6bf868)
+![image](https://github.com/user-attachments/assets/e8c4cce2-b442-4b54-a086-aefaaa21beb4)
 ### **Revenue Model**
 EcoStyle's revenue model combines transaction fees, premium memberships, and targeted advertising. We charge a small commission on every transaction, ensuring a consistent revenue stream as the marketplace grows. Additionally, premium memberships offer users exclusive benefits like early access to new items and free shipping, providing recurring income. Finally, we integrate targeted advertising from sustainable brands, aligning with our mission and resonating with our eco-conscious users. This multi-faceted approach not only generates revenue but also enhances the user experience, creating value for both users and advertisers.
 
