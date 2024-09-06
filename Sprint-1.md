@@ -165,9 +165,9 @@ https://app.mural.co/t/grupo33web7413/m/grupo33web7413/1724170854293/6126410a63a
 
 - **Context Q3:** This question aims to explore whether adding a social sharing feature could increase user acquisition and enhance brand awareness. By encouraging users to share their positive experiences, EcoStyle could benefit from organic growth through social networks, while also reinforcing the app's focus on sustainability and community engagement.
 
-- **Question 4:** "What impact would introducing a virtual try-on feature have on the conversion rate and user satisfaction, particularly for users who are hesitant to buy without trying items first?"
+- **Question 4:** "How could integrating an in-app messaging system between buyers and sellers improve transaction completion rates and overall user satisfaction?"
 
-- **Context Q4:** This question seeks to evaluate whether a virtual try-on feature could alleviate user concerns about fit and appearance, potentially increasing the conversion rate and reducing return rates. By analyzing user feedback and sales data, we can determine if this high-risk, high-reward feature is worth the investment, and if it would significantly enhance the user experience.
+- **Context Q4:** This question aims to evaluate whether allowing buyers and sellers to communicate directly through the app would lead to higher transaction completion rates. It considers the role of in-app messaging in fostering trust and facilitating smoother transactions, ultimately improving user satisfaction.
 
 
 ## **Type 4 Business Question (Benefits of Data):**
