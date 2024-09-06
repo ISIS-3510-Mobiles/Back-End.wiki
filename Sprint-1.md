@@ -320,7 +320,7 @@ Emily loves to stay on top of the latest fashion trends, but she also enjoys fin
 
 **Goal:** Sarah successfully lists and promotes eco-friendly second-hand clothing on the EcoStyle app, contributing to sustainable fashion awareness while supporting her values.
 
-##Functional Scenario 8: Sarah's Sustainable Wardrobe Expansion
+## Functional Scenario 9: Sarah's Sustainable Wardrobe Expansion
 **Persona:** Sarah, 21 years old, university student, passionate about environmental science and sustainability.
 
 **Scenario:** Sarah wants to expand her sustainable wardrobe by purchasing new second-hand clothing items that align with her eco-friendly values. She uses the EcoStyle app to browse for clothes that match her style and fit.
@@ -333,7 +333,7 @@ Emily loves to stay on top of the latest fashion trends, but she also enjoys fin
 
 **Goal:** Sarah successfully expands her wardrobe with second-hand, sustainable clothing through the EcoStyle app, ensuring the items align with her eco-conscious lifestyle​.
 
-##Functional Scenario 2: Alex's Artistic Sustainable Fashion Curation
+## Functional Scenario 10: Alex's Artistic Sustainable Fashion Curation
 **Persona:** Alex, 23 years old, graphic design student and freelance artist, passionate about sustainable fashion and creative expression.
 
 **Scenario:** Alex is looking to sell some unique, artistic second-hand clothing pieces on the EcoStyle app to showcase their creativity while supporting sustainable fashion.
