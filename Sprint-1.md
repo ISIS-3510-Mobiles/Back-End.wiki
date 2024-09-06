@@ -263,7 +263,7 @@ Emily loves to stay on top of the latest fashion trends, but she also enjoys fin
 
 **Goal:** Emily successfully finds and purchases unique, fashion-forward second-hand clothing, enhancing her wardrobe while staying aligned with current trends.
 
-### Functional Scenario 5: Emily's Last-Minute Event Outfit Hunt
+## Functional Scenario 5: Emily's Last-Minute Event Outfit Hunt
 
 **Persona:** Emily Carter, 23 years old, university student, fashion-driven.
 
@@ -277,7 +277,7 @@ Emily loves to stay on top of the latest fashion trends, but she also enjoys fin
 
 **Goal:** Emily successfully finds and purchases a stylish outfit on short notice, ensuring she’s ready for her event while keeping up to her own style standards and individuality.
 
-### Functional Scenario 6: Daniel's Contribution to the Campus Eco-Community
+## Functional Scenario 6: Daniel's Contribution to the Campus Eco-Community
 
 **Persona:** Daniel Rodriguez, 24 years old, university student, environmental engineering major.
 
@@ -291,7 +291,7 @@ Emily loves to stay on top of the latest fashion trends, but she also enjoys fin
 
 **Goal:** Daniel successfully donates his gently used clothes to fellow students, fostering a sense of community and sustainability on campus.
 
-### Functional Scenario 7: Daniel's Sustainable Purchase Decision
+## Functional Scenario 7: Daniel's Sustainable Purchase Decision
 
 **Persona:** Daniel Rodriguez, 24 years old, university student, environmental engineering major.
 
@@ -306,7 +306,7 @@ Emily loves to stay on top of the latest fashion trends, but she also enjoys fin
 **Goal:** Daniel successfully uses the app’s sustainability tracking feature to make an informed purchase that aligns with his environmental values.
 
 
-### Functional Scenario 8: Sarah's Eco-Friendly Fashion Promotion
+## Functional Scenario 8: Sarah's Eco-Friendly Fashion Promotion
 
 **Persona:** Sarah, 20 years old, university student, environmentally conscious.
 
@@ -320,7 +320,7 @@ Emily loves to stay on top of the latest fashion trends, but she also enjoys fin
 
 **Goal:** Sarah successfully lists and promotes eco-friendly second-hand clothing on the EcoStyle app, contributing to sustainable fashion awareness while supporting her values.
 
-###Functional Scenario 8: Sarah's Sustainable Wardrobe Expansion
+##Functional Scenario 8: Sarah's Sustainable Wardrobe Expansion
 **Persona:** Sarah, 21 years old, university student, passionate about environmental science and sustainability.
 
 **Scenario:** Sarah wants to expand her sustainable wardrobe by purchasing new second-hand clothing items that align with her eco-friendly values. She uses the EcoStyle app to browse for clothes that match her style and fit.
@@ -333,7 +333,7 @@ Emily loves to stay on top of the latest fashion trends, but she also enjoys fin
 
 **Goal:** Sarah successfully expands her wardrobe with second-hand, sustainable clothing through the EcoStyle app, ensuring the items align with her eco-conscious lifestyle​.
 
-###Functional Scenario 2: Alex's Artistic Sustainable Fashion Curation
+##Functional Scenario 2: Alex's Artistic Sustainable Fashion Curation
 **Persona:** Alex, 23 years old, graphic design student and freelance artist, passionate about sustainable fashion and creative expression.
 
 **Scenario:** Alex is looking to sell some unique, artistic second-hand clothing pieces on the EcoStyle app to showcase their creativity while supporting sustainable fashion.
