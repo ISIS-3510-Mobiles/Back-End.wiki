@@ -337,6 +337,8 @@ Emily loves to stay on top of the latest fashion trends, but she also enjoys fin
 | Large File Upload for Selling Items  | Performance, efficiency          | Daniel is uploading high-resolution images of clothes he wants to sell. | The large files cause the app to lag, affecting he user experience.  | The app compresses the images automatically, providing a message: "Images compressed for faster upload. Original quality retained for viewing." |
 | Selling During High Traffic Hours    | Performance, scalability         | Sarah is listing new items for sale during peak app usage hours. | The app experiences higher load due to increased traffic.  | The app prioritizes load distribution and reduces non-essential background tasks to maintain smooth browsing. |
 | Student Discount Validation Issues   | Usability, error handling        | Max is applying a student discount during checkout but encounters an error. | The discount code isn’t validated due to a glitch. | The app displays an error message with clear steps to troubleshoot the issue or contact support for assistance. |
+| Image Quality Adjustments in Low Light | Usability, accessibility        | Alex is trying to upload item photos in low-light conditions.    | The images appear too dark or unclear due to low light.  | The app suggests activating the "Low-Light Mode" for photos, which automatically adjusts brightness and contrast before upload. |
+| Bulk Item Listing Delay             | Performance, scalability         | Sarah is listing multiple items for sale simultaneously.        | The bulk upload causes a delay in processing.           | The app queues the listings and provides a progress bar with a message: "Listing items in progress, please wait..." |
 
 
 ### # 
