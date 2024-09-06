@@ -198,17 +198,38 @@ This question seeks to quantify user retention by examining the percentage of us
 
 # **8. Functional scenarios**
 
-Scenario Name: Discovering a New Item
+## Functional Scenario 1: Discovering a New Item
 
-Persona: Emily Carter, a first-semester marketing student who loves finding trendy clothes on a budget.
-Path: Emily opens the app during a break between classes and navigates to the "New Arrivals" section. She quickly browses through the latest listings, finds a jacket she likes, checks the price, and decides to buy it. She adds the jacket to her cart, enters her payment details, and completes the purchase.
-Features Involved: Browse catalog, view item details, add to cart, checkout, payment processing.
+**Persona:** Emily Carter, a first-semester marketing student who loves finding trendy clothes on a budget.
 
-Scenario Name: Checking Notifications
+**Scenario:**
+Emily enjoys finding fashionable items without breaking the bank. She uses the EcoStyle app to explore new clothing options and make a purchase.
 
-Persona: Daniel Rodríguez, an eighth-semester environmental engineering student who wants to stay updated about his account activity.
-Path: Daniel opens the app and navigates to the "Notifications" section to check any new updates. He finds a notification about a discount on his favorite items and clicks on it to view the offer.
-Features Involved: View notifications, click notification, view item details.
+- **Step 1:** Emily opens the EcoStyle app during a break between classes and navigates to the "New Arrivals" section.
+- **Step 2:** She browses through the latest listings and finds a jacket that catches her eye. Emily taps on the item to check the price and details.
+- **Step 3:** After deciding to buy it, she adds the jacket to her cart.
+- **Step 4:** Emily enters her payment details and completes the checkout process.
+- **Step 5:** The app confirms her purchase, and Emily feels satisfied with her trendy new find.
+
+**Goal:** Emily successfully purchases a trendy item from the "New Arrivals" section, staying within her budget.
+
+---
+
+## Functional Scenario 2: Checking Notifications
+
+**Persona:** Daniel Rodríguez, an eighth-semester environmental engineering student who wants to stay updated about his account activity.
+
+**Scenario:**
+Daniel likes to stay informed about deals and updates related to his favorite items on the EcoStyle app.
+
+- **Step 1:** Daniel opens the EcoStyle app and navigates to the "Notifications" section to check for any new updates.
+- **Step 2:** He finds a notification about a discount on one of his favorite items and taps on it to view the details.
+- **Step 3:** The app redirects Daniel to the item page, where he reviews the offer.
+- **Step 4:** Daniel decides to take advantage of the discount and adds the item to his cart.
+- **Step 5:** He completes the purchase and receives confirmation of his successful transaction.
+
+**Goal:** Daniel efficiently checks notifications, finds a discount on a favorite item, and completes a purchase.
+
 
 ## Functional Scenario 3: Sarah's Eco-Friendly Shopping Experience
 
