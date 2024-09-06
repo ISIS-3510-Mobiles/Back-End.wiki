@@ -346,6 +346,36 @@ Emily loves to stay on top of the latest fashion trends, but she also enjoys fin
 
 **Goal:** Alex successfully curates and sells unique, artistic pieces through the EcoStyle app, connecting with other users passionate about sustainable and creative fashion​
 
+## Functional Scenario 11: Alex's Creative Collaboration for Upcycled Fashion
+
+**Persona**: Alex, 23 years old, graphic design student and freelance artist passionate about sustainable fashion and creative expression.
+
+**Scenario**: Alex wants to collaborate with other artists to create a collection of upcycled, eco-friendly fashion items and sell them through the EcoStyle app.
+
+- **Step 1**: Alex logs into the EcoStyle app and navigates to the "Collaborations" section to explore opportunities for teaming up with other designers.
+- **Step 2**: They find a group of like-minded artists who specialize in upcycling clothing. Alex joins the collaboration and uploads sketches and designs for the group's project.
+- **Step 3**: The team communicates through the app's integrated chat feature, exchanging ideas and finalizing the designs. Alex contributes unique patterns and sustainable material suggestions.
+- **Step 4**: After completing the designs, Alex and the team list the upcycled clothing collection on the app, each piece showcasing the collaborative effort and sustainable focus.
+- **Step 5**: Alex promotes the collection through their social media and monitors sales and feedback on the EcoStyle app, feeling fulfilled by contributing to both the art and sustainability communities.
+
+**Goal**: Alex successfully collaborates with other artists to create and sell a unique, upcycled fashion collection that supports sustainable practices.
+
+## Functional Scenario 12: Alex's Custom Sustainable Fashion Line
+
+**Persona**: Alex, 23 years old, graphic design student and freelance artist passionate about sustainable fashion and creative expression.
+
+**Scenario**: Alex wants to create a personalized fashion line of second-hand clothing that they’ve customized with their artistic designs and sell it through the EcoStyle app.
+
+- **Step 1**: Alex logs into the EcoStyle app and navigates to their Profile View to start listing their custom-designed second-hand clothing line.
+- **Step 2**: They upload images of the items, each customized with original graphic designs and hand-painted patterns. Alex includes descriptions emphasizing the artistic and eco-friendly aspects of the pieces, such as using recycled materials and non-toxic paints.
+- **Step 3**: Alex categorizes the pieces as "Custom Artistic Creations" and applies filters to ensure that users looking for one-of-a-kind sustainable items can easily discover them.
+- **Step 4**: Alex shares the collection on their social media, engaging with their community of fellow artists and eco-conscious followers. The app notifies Alex of user interest and purchases.
+- **Step 5**: Alex reviews the feedback and sustainability impact of their clothing line, feeling proud of both the artistic contribution and the positive environmental impact.
+
+**Goal**: Alex successfully creates and sells a custom fashion line that merges their artistic talents with sustainable fashion practices, reaching a like-minded audience on the EcoStyle app.
+
+
+
 # **9. Quality scenarios**
 
 | **Scenario Name**                    | **Attributes Involved**          | **App Status and Context**                                     | **Changes in the Context**                           | **System Reaction**                                                                                     |
