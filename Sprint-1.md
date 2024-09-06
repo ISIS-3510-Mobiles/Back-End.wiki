@@ -172,9 +172,13 @@ https://app.mural.co/t/grupo33web7413/m/grupo33web7413/1724170854293/6126410a63a
 
 ## **Type 4 Business Question (Benefits of Data):**
 
-- **Question:** "How can the user-generated data on fashion preferences be leveraged to create new revenue streams through partnerships with sustainable fashion brands, and what strategies would be most effective?"
+- **Question 1:** "How can the user-generated data on fashion preferences be leveraged to create new revenue streams through partnerships with sustainable fashion brands, and what strategies would be most effective?"
 
-- **Context:** This question focuses on leveraging the valuable data collected from user interactions within the app, such as their fashion preferences, purchasing habits, and sustainability interests. In this case the question evaluates how different strategies work in order to create new revenue streams and creating partnerships, and how successful are these strategies in acquiring new revenues by increasing the earning or new partnerships by expanding the amount of enterprises that offer their services within the app. Furthermore, by exploring partnerships with sustainable fashion brands, the company can identify opportunities to create more revenue streams, such as targeted advertising, affiliate marketing, or exclusive brand collaborations, all while aligning with the app's mission to promote sustainable fashion choices. The goal is to maximize the value of user data in a way that benefits both the company and the users by offering relevant and eco-friendly fashion options.
+- **Context 1:** This question focuses on leveraging the valuable data collected from user interactions within the app, such as their fashion preferences, purchasing habits, and sustainability interests. In this case the question evaluates how different strategies work in order to create new revenue streams and creating partnerships, and how successful are these strategies in acquiring new revenues by increasing the earning or new partnerships by expanding the amount of enterprises that offer their services within the app. Furthermore, by exploring partnerships with sustainable fashion brands, the company can identify opportunities to create more revenue streams, such as targeted advertising, affiliate marketing, or exclusive brand collaborations, all while aligning with the app's mission to promote sustainable fashion choices. The goal is to maximize the value of user data in a way that benefits both the company and the users by offering relevant and eco-friendly fashion options.
+
+- **Question 2:** "How can the data on user sustainability goals and impact tracking be used to create personalized reward programs that increase user engagement and retention, and what metrics should be tracked to optimize these programs?"
+
+- **Context 2:** This question explores the opportunity to leverage data from users' sustainability goals and their impact tracking on the environment, which is collected through the app. By analyzing how users set and achieve these goals, the company can create personalized reward programs that not only enhance user engagement but also motivate users to continue using the app for their eco-friendly shopping. The question also evaluates the effectiveness of using this data to incentivize behaviors through discounts, badges, or recognition within the community. Metrics such as goal completion rates, frequency of app use, and the types of rewards redeemed can provide insights into optimizing the programs and boosting user retention, and the comparison of time of usage by the users once the personalized reward program is created as well as the increase in redeemed rewards. 
 
 ## **Type\* Business Question (Multi-Topic):**
 
@@ -238,19 +242,19 @@ Emily loves to stay on top of the latest fashion trends, but she also enjoys fin
 
 **Goal:** Emily successfully finds and purchases unique, fashion-forward second-hand clothing, enhancing her wardrobe while staying aligned with current trends.
 
-### Functional Scenario 5: Max's Last-Minute Event Outfit Hunt
+### Functional Scenario 5: Emily's Last-Minute Event Outfit Hunt
 
-**Persona:** Max, 22 years old, university student, budget-conscious student.
+**Persona:** Emily Carter, 23 years old, university student, fashion-driven.
 
-**Scenario:** Max has been invited to a last-minute social event and needs a stylish outfit quickly. He turns to the EcoStyle app to find the perfect second-hand ensemble that will make him stand out at the event while aligning with his values of sustainability.
+**Scenario:** Emily has been invited to a last-minute social event and needs a stylish outfit quickly. She turns to the EcoStyle app to find the perfect second-hand ensemble that will make her stand out at the event while aligning with her individual expression.
 
-- **Step 1:** Max opens the EcoStyle app and logs in using his university credentials. He quickly navigates to the marketplace’s main interface, where he filters items by category, size, and style to find event-appropriate clothing.
-- **Step 2:** Max spots a trendy jacket and a pair of vintage jeans that catch his eye. He clicks on the items to view their details, checking the images, condition, and seller ratings to ensure they meet his standards.
-- **Step 3:** Satisfied with his selections, Max adds the jacket and jeans to his cart. He checks the app's estimated delivery times to ensure the items will arrive before the event.
-- **Step 4:** Max proceeds to checkout, selecting the fastest available shipping option. He applies a student discount and completes the purchase.
-- **Step 5:** The app confirms his order, and Max receives a notification that his items will arrive the next day. He feels relieved and excited about his new outfit, confident that he’ll make a great impression at the event while staying true to his sustainable shopping habits.
+- **Step 1:** Emily opens the EcoStyle app and logs in using his university credentials. SHe quickly navigates to the marketplace’s main interface, where she filters items by category, size, and style to find event-appropriate clothing.
+- **Step 2:** Emily spots a trendy old style jacket and a pair of vintage jeans that catch her eye. She clicks on the items to view their details, checking the images, condition, and seller ratings to ensure they meet her standards.
+- **Step 3:** Satisfied with her selections, Emily adds the jacket and jeans to her cart. She checks the app's estimated delivery times to ensure the items will arrive before the event.
+- **Step 4:** Emily proceeds to checkout, selecting the fastest available shipping option. She applies a student discount and completes the purchase.
+- **Step 5:** The app confirms her order, and Emily receives a notification that her items will arrive the next day. She feels relieved and excited about her new outfit, confident that she’ll make a great impression at the event while showing off her own style alignments.
 
-**Goal:** Max successfully finds and purchases a stylish outfit on short notice, ensuring he’s ready for his event without compromising on his commitment to sustainability.
+**Goal:** Emily successfully finds and purchases a stylish outfit on short notice, ensuring she’s ready for her event while keeping up to her own style standards and individuality.
 
 ### Functional Scenario 6: Daniel's Contribution to the Campus Eco-Community
 
@@ -281,6 +285,19 @@ Emily loves to stay on top of the latest fashion trends, but she also enjoys fin
 **Goal:** Daniel successfully uses the app’s sustainability tracking feature to make an informed purchase that aligns with his environmental values.
 
 
+### Functional Scenario 8: Sarah's Eco-Friendly Fashion Promotion
+
+**Persona:** Sarah, 20 years old, university student, environmentally conscious.
+
+**Scenario:** Sarah wants to promote eco-friendly fashion by sharing second-hand clothing items from her wardrobe and her friends' collections. Each item carries an environmental message or has been crafted using sustainable methods. She decides to use the EcoStyle app to list and showcase these pieces.
+
+- **Step 1:** Sarah logs into the EcoStyle app and navigates to her Profile View, where she can manage her listings and personal details.
+- **Step 2:** She selects the option to list new items from her wardrobe. Sarah carefully uploads images of the second-hand clothing, each with a brief description highlighting its eco-friendly message or sustainable production methods.
+- **Step 3:** Sarah uses the List of Items View to filter her items into categories such as "Eco-friendly," ensuring that her clothes are easy to find for users interested in sustainability.
+- **Step 4:** Once her items are live, Sarah shares the link with her friends, encouraging them to upload their own clothing with similar environmental themes. Her goal is to create a small, eco-conscious fashion collection within the app's marketplace.
+- **Step 5:** Sarah tracks the engagement on her listings via the Profile View, viewing how many users have saved or purchased her items. She feels fulfilled as more users appreciate her effort to promote sustainable fashion through second-hand clothing.
+
+**Goal:** Sarah successfully lists and promotes eco-friendly second-hand clothing on the EcoStyle app, contributing to sustainable fashion awareness while supporting her values.
 
 # **9. Quality scenarios**
 
@@ -292,6 +309,8 @@ Emily loves to stay on top of the latest fashion trends, but she also enjoys fin
 | Notification Overload                | User experience, engagement      | Sarah is receiving multiple notifications from the app throughout the day. | Sarah feels overwhelmed by the frequency of notifications. | The app suggests enabling "Do Not Disturb" mode, allowing Sarah to manage notification frequency in settings for a less intrusive experience. |
 | Night Mode Usability                 | Usability, user experience       | Daniel is browsing the app late at night in a dimly lit room.  | The bright screen causes eye strain, making it uncomfortable for Daniel to continue using the app. He switches his phone to Night Mode. | The app automatically switches to Night Mode, applying a dark theme to minimize eye strain. |
 | Large File Upload for Selling Items  | Performance, efficiency          | Daniel is uploading high-resolution images of clothes he wants to sell. | The large files cause the app to lag, affecting he user experience.  | The app compresses the images automatically, providing a message: "Images compressed for faster upload. Original quality retained for viewing." |
+| Selling During High Traffic Hours    | Performance, scalability         | Sarah is listing new items for sale during peak app usage hours. | The app experiences higher load due to increased traffic.  | The app prioritizes load distribution and reduces non-essential background tasks to maintain smooth browsing. |
+| Student Discount Validation Issues   | Usability, error handling        | Max is applying a student discount during checkout but encounters an error. | The discount code isn’t validated due to a glitch. | The app displays an error message with clear steps to troubleshoot the issue or contact support for assistance. |
 
 
 ### # 
