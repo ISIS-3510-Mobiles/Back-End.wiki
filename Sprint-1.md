@@ -360,7 +360,8 @@ Emily loves to stay on top of the latest fashion trends, but she also enjoys fin
 | Student Discount Validation Issues   | Usability, error handling        | Max is applying a student discount during checkout but encounters an error. | The discount code isn’t validated due to a glitch. | The app displays an error message with clear steps to troubleshoot the issue or contact support for assistance. |
 | Image Quality Adjustments in Low Light | Usability, accessibility        | Alex is trying to upload item photos in low-light conditions.    | The images appear too dark or unclear due to low light.  | The app suggests activating the "Low-Light Mode" for photos, which automatically adjusts brightness and contrast before upload. |
 | Bulk Item Listing Delay             | Performance, scalability         | Sarah is listing multiple items for sale simultaneously.        | The bulk upload causes a delay in processing.           | The app queues the listings and provides a progress bar with a message: "Listing items in progress, please wait..." |
-
+| Accessibility for Visually Impaired Users | Usability, accessibility | Chris is using a screen reader while browsing the app. | Certain interactive elements are not easily interpreted by the screen reader. | The app adjusts, providing clear, accessible labels for buttons and other interactive elements, ensuring compatibility with screen readers for better navigation. | 
+| Seasonal Fashion Recommendations | Personalization, adaptability | Emily is shopping for sustainable fashion and wants items appropriate for the current season. | The app is displaying items without considering the current weather or season. | The app adapts its recommendations based on Emily’s location and the current season, showing a message: "Check out our fall collection, perfect for cooler weather!" |
 
 ### # 
 
