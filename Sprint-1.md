@@ -299,6 +299,32 @@ Emily loves to stay on top of the latest fashion trends, but she also enjoys fin
 
 **Goal:** Sarah successfully lists and promotes eco-friendly second-hand clothing on the EcoStyle app, contributing to sustainable fashion awareness while supporting her values.
 
+###Functional Scenario 8: Sarah's Sustainable Wardrobe Expansion
+**Persona:** Sarah, 21 years old, university student, passionate about environmental science and sustainability.
+
+**Scenario:** Sarah wants to expand her sustainable wardrobe by purchasing new second-hand clothing items that align with her eco-friendly values. She uses the EcoStyle app to browse for clothes that match her style and fit.
+
+- **Step 1:** Sarah logs into the EcoStyle app using her university credentials. The personalized home screen displays sustainable items curated based on her previous purchases and profile preferences.
+- **Step 2:** She navigates to the List of Items View and applies filters for size, clothing type, and eco-friendly production methods, like "Organic Cotton" or "Fair Trade."
+- **Step 3:** Sarah selects a couple of items and adds them to her wishlist. She then uses the Detail View to examine each item’s sustainability score and user reviews for quality and fit.
+- **Step 4:** After deciding on a few pieces, Sarah proceeds to the Cart View, reviews the items, and applies a student discount before completing the purchase.
+- **Step 5:** Finally, Sarah checks her Sustainability Dashboard to track how much carbon and water her new purchases have saved, reinforcing her commitment to eco-friendly fashion.
+
+**Goal:** Sarah successfully expands her wardrobe with second-hand, sustainable clothing through the EcoStyle app, ensuring the items align with her eco-conscious lifestyle​.
+
+###Functional Scenario 2: Alex's Artistic Sustainable Fashion Curation
+**Persona:** Alex, 23 years old, graphic design student and freelance artist, passionate about sustainable fashion and creative expression.
+
+**Scenario:** Alex is looking to sell some unique, artistic second-hand clothing pieces on the EcoStyle app to showcase their creativity while supporting sustainable fashion.
+
+- **Step 1:** Alex logs into the EcoStyle app and navigates to their Profile View where they manage their listings.
+- **Step 2:** They upload a set of distinctive second-hand clothing items, each with a creative description and multiple images showcasing artistic angles. Alex highlights the sustainability aspect of each piece, such as upcycled fabrics or eco-friendly production methods.
+- **Step 3:** Alex categorizes the items as "Artistic & Unique" and uses the List of Items View filters to ensure that other users interested in distinctive, sustainable fashion can easily find the pieces.
+- **Step 4:** After the items go live, Alex shares the listings through their social media, encouraging their community of art and sustainability enthusiasts to check them out. They track views, likes, and sales via the app's Profile View.
+- **Step 5:** Alex feels fulfilled as their listings attract attention, helping them advocate for eco-friendly fashion and support their artistic vision.
+
+**Goal:** Alex successfully curates and sells unique, artistic pieces through the EcoStyle app, connecting with other users passionate about sustainable and creative fashion​
+
 # **9. Quality scenarios**
 
 | **Scenario Name**                    | **Attributes Involved**          | **App Status and Context**                                     | **Changes in the Context**                           | **System Reaction**                                                                                     |
