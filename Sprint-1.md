@@ -178,13 +178,13 @@ https://app.mural.co/t/grupo33web7413/m/grupo33web7413/1724170854293/6126410a63a
 
 ## **Type 4 Business Question (Benefits of Data):**
 
-- **Question 1:** "How can the user-generated data on fashion preferences be leveraged to create new revenue streams through partnerships with sustainable fashion brands, and what strategies would be most effective?"
+- **Question 1:** "Which user demographics are most likely to purchase eco-friendly or sustainable fashion items?"
 
-- **Context 1:** This question focuses on leveraging the valuable data collected from user interactions within the app, such as their fashion preferences, purchasing habits, and sustainability interests. In this case the question evaluates how different strategies work in order to create new revenue streams and creating partnerships, and how successful are these strategies in acquiring new revenues by increasing the earning or new partnerships by expanding the amount of enterprises that offer their services within the app. Furthermore, by exploring partnerships with sustainable fashion brands, the company can identify opportunities to create more revenue streams, such as targeted advertising, affiliate marketing, or exclusive brand collaborations, all while aligning with the app's mission to promote sustainable fashion choices. The goal is to maximize the value of user data in a way that benefits both the company and the users by offering relevant and eco-friendly fashion options.
+- **Context 1:** This question can help the app identify valuable data segments to share or sell to eco-friendly clothing brands or sustainable fashion organizations that may want to target these users with tailored advertising or promotions.
 
-- **Question 2:** "How can the data on user sustainability goals and impact tracking be used to create personalized reward programs that increase user engagement and retention, and what metrics should be tracked to optimize these programs?"
+- **Question 2:** "What types of clothing or brands have the highest resale value on our platform?"
 
-- **Context 2:** This question explores the opportunity to leverage data from users' sustainability goals and their impact tracking on the environment, which is collected through the app. By analyzing how users set and achieve these goals, the company can create personalized reward programs that not only enhance user engagement but also motivate users to continue using the app for their eco-friendly shopping. The question also evaluates the effectiveness of using this data to incentivize behaviors through discounts, badges, or recognition within the community. Metrics such as goal completion rates, frequency of app use, and the types of rewards redeemed can provide insights into optimizing the programs and boosting user retention, and the comparison of time of usage by the users once the personalized reward program is created as well as the increase in redeemed rewards. 
+- **Context 2:** This data could be of interest to fashion brands or resellers who want to understand which of their products retain value over time and might be marketed as having a high resale value to encourage initial purchases. 
 
 ## **Type\* Business Question (Multi-Topic):**
 
