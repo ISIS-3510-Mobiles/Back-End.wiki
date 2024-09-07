@@ -166,9 +166,9 @@ https://app.mural.co/t/grupo33web7413/m/grupo33web7413/1724170854293/6126410a63a
 - **Question2:** "How effectively is the ‘Wishlist’ feature being utilized by users, and what potential benefits or drawbacks could arise from removing or redesigning it?"
 - **Context Q2:** This question is designed to assess whether the current ‘Wishlist’ feature adds value to the user experience or if it’s being overlooked. By analyzing user engagement data, the business can decide whether to remove the feature, redesign it for better utility, or leave it as is. The goal is to optimize the app’s functionality by ensuring that all features contribute positively to user satisfaction and retention.
 
-- **Question 3:** "How could the implementation of a social sharing feature influence user acquisition and brand visibility, and what specific benefits could it bring to the platform?"
+- **Question 3:** "Which product listing categories (e.g., vintage, branded, casual wear) receive the least traffic and conversions?"
 
-- **Context Q3:** This question aims to explore whether adding a social sharing feature could increase user acquisition and enhance brand awareness. By encouraging users to share their positive experiences, EcoStyle could benefit from organic growth through social networks, while also reinforcing the app's focus on sustainability and community engagement.
+- **Context Q3:** This question helps analyze whether certain categories are underperforming. Based on the insights, the app team can decide to remove or merge these categories, promote them differently, or revamp their presentation to increase their appeal.
 
 - **Question 4:** "How could integrating an in-app messaging system between buyers and sellers improve transaction completion rates and overall user satisfaction?"
 
