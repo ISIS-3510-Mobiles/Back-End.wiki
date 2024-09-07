@@ -104,7 +104,8 @@ Here is a markdown table summarizing all the PAS entries:
 
 ## Analytic persona
 [Analytics Persona](https://drive.google.com/file/d/1ap0O87gQKzrHoCqYw4RDBcj4_EdP8P6t/view?usp=drive_link)
-![Analytics Persona drawio](https://github.com/user-attachments/assets/c6c9be5a-9c8d-46bd-822a-e6c1f4ff6510)
+![Analytics Persona drawio](https://github.com/user-attachments/assets/e96050b6-3bc1-4470-8a07-00218071a865)
+
 
 # 5. Empathy maps
 
