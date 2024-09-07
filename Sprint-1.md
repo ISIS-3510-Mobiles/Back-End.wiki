@@ -187,8 +187,7 @@ https://app.mural.co/t/grupo33web7413/m/grupo33web7413/1724170854293/6126410a63a
 - **Question 1:** "How can user activity data be utilized to improve in-app advertisements while simultaneously enhancing user satisfaction through personalized content, and what strategies can balance these two objectives?"
 - **Context 1:** This question blends insights from benefits of data and user experience metrics to find a balance between monetizing through ads and delivering value to the users with the help of the information provided by their usage of the app. By analyzing where users spend the most time and what content they engage with, the app can strategically place personalized ads that are less intrusive and more aligned with user interests, thereby increasing revenue without compromising user satisfaction.
 
-- **Question 2:**  
-*"What percentage of users remain active after their first 30 days, and which specific app features are most commonly used by these retained users?"*
+- **Question 2:** "What percentage of users remain active after their first 30 days, and which specific app features are most commonly used by these retained users?"*
 
 - **Context 2:**  
 This question seeks to quantify user retention by examining the percentage of users who continue to engage with the app after the first 30 days. It also aims to identify the specific features that contribute to this retention, allowing the team to understand which aspects of the app drive ongoing engagement. By focusing on these key features, the app can further optimize user experience to enhance retention rates and build long-term loyalty.
