@@ -200,7 +200,7 @@ This question seeks to quantify user retention by examining the percentage of us
 
 
 # **7. VD Map**
-[![VD map drawio(3)](https://github.com/user-attachments/assets/46ad5e70-e873-4f6f-abbf-e6d10d5da3b9)](https://drive.google.com/file/d/1RdRKC7x542najp47G8jvYwImumL1jKh3/view?usp=drive_link)
+[![Copy of VD map drawio](https://github.com/user-attachments/assets/0c0f4a48-d155-45de-acaf-e7d79fbfbe11)](https://drive.google.com/file/d/1Q63xCjt3JQpyeVZZYf8xeghIwTle5oiY/view?usp=drive_link)
 
 # **8. Functional scenarios**
 
