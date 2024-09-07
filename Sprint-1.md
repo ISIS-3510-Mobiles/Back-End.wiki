@@ -399,4 +399,6 @@ Emily loves to stay on top of the latest fashion trends, but she also enjoys fin
 
 ### # 
 
+# **10. Ethics video**
 
+[Youtube](https://youtu.be/sGF1VguMaao) 
