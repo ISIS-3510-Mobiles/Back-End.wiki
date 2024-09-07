@@ -157,8 +157,12 @@ https://app.mural.co/t/grupo33web7413/m/grupo33web7413/1724170854293/6126410a63a
 
 
 ## **Type 3 Business Question (Features Analysis):**
-- **Question1:** "What impact would implementing a personalized item recommendation engine have on user engagement and conversion rates, and how could this feature enhance the overall user experience?"
-- **Context Q1:** This question aims to evaluate whether a new feature—personalized item recommendations—would be worth implementing, focusing on how it might impact key business metrics such as engagement and sales conversions. It helps in making an informed decision about feature development.
+
+
+
+
+- **Question1:** "Which filtering options (e.g., size, color, brand) are used the least by users, and should they be modified or removed?"
+- **Context Q1:** This question helps identify underused filtering options that may not be adding value to the user experience. The app team could decide to remove, simplify, or enhance these filters based on this insight.
 
 - **Question2:** "How effectively is the ‘Wishlist’ feature being utilized by users, and what potential benefits or drawbacks could arise from removing or redesigning it?"
 - **Context Q2:** This question is designed to assess whether the current ‘Wishlist’ feature adds value to the user experience or if it’s being overlooked. By analyzing user engagement data, the business can decide whether to remove the feature, redesign it for better utility, or leave it as is. The goal is to optimize the app’s functionality by ensuring that all features contribute positively to user satisfaction and retention.
