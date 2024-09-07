@@ -148,7 +148,7 @@ https://app.mural.co/t/grupo33web7413/m/grupo33web7413/1724170854293/6126410a63a
 
 - **Question2:** "How often do notifications directly lead to a purchase, and what factors influence whether users act on them?"
 - **Context Q2:** This question aims to evaluate the effectiveness of app notifications by analyzing how frequently they result in a sale. By understanding what drives users to make a purchase after receiving a notification, the app can optimize its notification strategies to boost conversion rates and overall engagement.
-- **Question 3:** "What steps can be taken to simplify the process of listing an item for sale, and how could these changes encourage more users to sell their unwanted clothes on the platform?"
+- **Question 3:** "Are there any particular pain points in the process of putting an item on sale, and how could these be changed to encourage more users to sell their unwanted clothes on the platform?"
 
 - **Context Q3:** This question addresses the user experience of selling items on EcoStyle. By streamlining the process and reducing friction points, the goal is to increase the number of listings, which in turn would create a more dynamic marketplace with a wider variety of products for buyers. This can enhance overall user satisfaction and engagement.
 
@@ -158,8 +158,6 @@ https://app.mural.co/t/grupo33web7413/m/grupo33web7413/1724170854293/6126410a63a
 
 
 ## **Type 3 Business Question (Features Analysis):**
-
-
 
 
 - **Question1:** "Which filtering options (e.g., size, color, brand) are used the least by users, and should they be modified or removed?"
