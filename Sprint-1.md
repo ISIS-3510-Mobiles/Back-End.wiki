@@ -142,11 +142,11 @@ https://app.mural.co/t/grupo33web7413/m/grupo33web7413/1724170854293/6126410a63a
 
 ## **Type 2 Business Question (Direct User Experience Improvement):**
 
-- **Question1:** "What specific changes can be made to the checkout process to reduce the time it takes for users to complete a purchase, and how might these improvements affect cart abandonment rates?"
-- **Context Q1:** This question focuses on optimizing a key interaction within the app (the checkout process) to enhance user experience by making it faster and easier, which in turn can boost satisfaction and lower the likelihood of users abandoning their carts.
+- **Question1:** "What specific points in the checkout process contribute most to cart abandonment, and how can they be addressed to improve conversion rates?"
+- **Context Q1:** This question focuses on identifying the key pain points within the checkout process that lead to cart abandonment. By understanding which steps are causing users to abandon their purchases, targeted improvements can be made to enhance the overall user experience and increase conversion rates.
 
-- **Question2:** "In what ways do users engage with the app’s notifications, and how do these interactions influence their overall engagement and purchasing behavior?"
-- **Context Q2:** This question aims to evaluate the effectiveness of app notifications by entering the app when a notification appears or ignoring it completely. By understanding how users respond to notifications, the goal is to optimize notification strategies to encourage more frequent interactions and ultimately boost sales. This can lead to a more personalized and engaging user experience, as well as improved revenue outcomes for the app.
+- **Question2:** "How often do notifications directly lead to a purchase, and what factors influence whether users act on them?"
+- **Context Q2:** This question aims to evaluate the effectiveness of app notifications by analyzing how frequently they result in a sale. By understanding what drives users to make a purchase after receiving a notification, the app can optimize its notification strategies to boost conversion rates and overall engagement.
 - **Question 3:** "What steps can be taken to simplify the process of listing an item for sale, and how could these changes encourage more users to sell their unwanted clothes on the platform?"
 
 - **Context Q3:** This question addresses the user experience of selling items on EcoStyle. By streamlining the process and reducing friction points, the goal is to increase the number of listings, which in turn would create a more dynamic marketplace with a wider variety of products for buyers. This can enhance overall user satisfaction and engagement.
