@@ -15,3 +15,6 @@ In this wiki, we add evidence of the team's weekly work.
 - [MS3](https://github.com/ISIS-3510-Mobiles/Back-End/wiki/MS3)
 - [MS4](https://github.com/ISIS-3510-Mobiles/Back-End/wiki/MS4)
 - [Sprint1](https://github.com/ISIS-3510-Mobiles/Back-End/wiki/Sprint-1)
+
+## Sprint 2
+- [MS6](https://github.com/ISIS-3510-Mobiles/Back-End/wiki/MS6)
