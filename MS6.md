@@ -2,9 +2,9 @@
 ![image](https://github.com/user-attachments/assets/da57ae56-e16c-4fa5-9df2-0b89e2f624db)
 
 ### 1. **Color Palette and Rationale**  
-The **dark green** (#006400) is used as the primary background color, symbolizing the eco-friendly, nature-centric values of EcoStyle. According to the psychology of color, green evokes feelings of stability, balance, and growth, which aligns perfectly with the app’s emphasis on sustainable fashion.  
+The **dark green** (#012826) is used as the primary background color, symbolizing the eco-friendly, nature-centric values of EcoStyle. According to the psychology of color, green evokes feelings of stability, balance, and growth, which aligns perfectly with the app’s emphasis on sustainable fashion.  
 The **lime green** (#32CD32) is used sparingly for call-to-action buttons like "Add to Cart" and "Buy." This vibrant green draws attention to key actions without overwhelming the user, signaling energy and renewal, qualities that resonate with the ethos of the app.  
-The **gray** (#D3D3D3) provides a neutral tone for the product boxes and supporting UI elements. Gray helps maintain a modern, minimalistic aesthetic, ensuring that the vibrant green accents stand out without being too bold.  
+The **gray** (#ECECEC) provides a neutral tone for the product boxes and supporting UI elements. Gray helps maintain a modern, minimalistic aesthetic, ensuring that the vibrant green accents stand out without being too bold.  
 Finally, **white** (#FFFFFF) is used for text and negative space, creating a clean, crisp appearance. White conveys simplicity and cleanliness, allowing the user to focus on the eco-friendly message without distractions.
 
 ### 2. **Fonts**  
