@@ -24,6 +24,8 @@ The **gray** (#ECECEC) (ACACAC) provides a neutral tone for the product boxes an
 Finally, **white** (#FFFFFF) is used for text and negative space, creating a clean, crisp appearance. White conveys simplicity and cleanliness, allowing the user to focus on the eco-friendly message without distractions.
 
 ### 2. **Fonts**  
+![image](https://github.com/user-attachments/assets/04f3837c-45b3-43a9-aae2-6a9ee448c5e0)
+
 The **Ubuntu** font has been selected for its balance between modernity and readability. Its rounded and friendly forms create an inviting and accessible atmosphere, which aligns with the app's goal to reach a wide, diverse audience of eco-conscious consumers. This font is legible across different screen sizes, providing an optimal reading experience.
 
 ### 3. **Icons and Images**  
