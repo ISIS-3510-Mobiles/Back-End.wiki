@@ -1,6 +1,6 @@
 
-![image](https://github.com/user-attachments/assets/da57ae56-e16c-4fa5-9df2-0b89e2f624db)
-https://www.figma.com/design/sGVOnVIWEcPEYcTw2GYU5W/EcoStyle?node-id=126-23&node-type=canvas&t=q39CYEnFvYIDCHry-0
+[![image](https://github.com/user-attachments/assets/da57ae56-e16c-4fa5-9df2-0b89e2f624db)](
+https://www.figma.com/design/sGVOnVIWEcPEYcTw2GYU5W/EcoStyle?node-id=126-23&node-type=canvas&t=q39CYEnFvYIDCHry-0)
 
 ### 1. **Color Palette and Rationale**  
 The **dark green** (#012826) is used as the primary background color, symbolizing the eco-friendly, nature-centric values of EcoStyle. According to the psychology of color, green evokes feelings of stability, balance, and growth, which aligns perfectly with the app’s emphasis on sustainable fashion.  
