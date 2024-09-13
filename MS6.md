@@ -16,9 +16,11 @@ Together, these smart and CAS features help EcoStyle deliver a unique blend of f
 https://www.figma.com/design/sGVOnVIWEcPEYcTw2GYU5W/EcoStyle?node-id=126-23&node-type=canvas&t=q39CYEnFvYIDCHry-0)
 
 ### 1. **Color Palette and Rationale**  
+![image](https://github.com/user-attachments/assets/e107a291-8e40-4b28-93f9-b2bd6bd73e6d)
+
 The **dark green** (#012826) is used as the primary background color, symbolizing the eco-friendly, nature-centric values of EcoStyle. According to the psychology of color, green evokes feelings of stability, balance, and growth, which aligns perfectly with the app’s emphasis on sustainable fashion.  
-The **lime green** (#32CD32) is used sparingly for call-to-action buttons like "Add to Cart" and "Buy." This vibrant green draws attention to key actions without overwhelming the user, signaling energy and renewal, qualities that resonate with the ethos of the app.  
-The **gray** (#ECECEC) provides a neutral tone for the product boxes and supporting UI elements. Gray helps maintain a modern, minimalistic aesthetic, ensuring that the vibrant green accents stand out without being too bold.  
+The **lime green** (#007451) is used sparingly for call-to-action buttons like "Add to Cart" and "Buy." This vibrant green draws attention to key actions without overwhelming the user, signaling energy and renewal, qualities that resonate with the ethos of the app.  
+The **gray** (#ECECEC) (ACACAC) provides a neutral tone for the product boxes and supporting UI elements. Gray helps maintain a modern, minimalistic aesthetic, ensuring that the vibrant green accents stand out without being too bold.  
 Finally, **white** (#FFFFFF) is used for text and negative space, creating a clean, crisp appearance. White conveys simplicity and cleanliness, allowing the user to focus on the eco-friendly message without distractions.
 
 ### 2. **Fonts**  
