@@ -12,8 +12,8 @@ Together, these smart and CAS features help EcoStyle deliver a unique blend of f
 ### FIGMA
 
 
-[![image](https://github.com/user-attachments/assets/da57ae56-e16c-4fa5-9df2-0b89e2f624db)](
-https://www.figma.com/design/sGVOnVIWEcPEYcTw2GYU5W/EcoStyle?node-id=126-23&node-type=canvas&t=q39CYEnFvYIDCHry-0)
+![image](https://github.com/user-attachments/assets/41c0f462-f738-47a5-8c72-86fbd9b45181)
+https://www.figma.com/design/sGVOnVIWEcPEYcTw2GYU5W/EcoStyle?node-id=126-23&node-type=canvas&t=q39CYEnFvYIDCHry-0
 
 ### 1. **Color Palette and Rationale**  
 ![image](https://github.com/user-attachments/assets/e107a291-8e40-4b28-93f9-b2bd6bd73e6d)
