@@ -25,6 +25,16 @@ On the other hand, **context-aware system (CAS) features** make the app more res
 Together, these smart and CAS features help EcoStyle deliver a unique blend of functionality, sustainability, and community-driven value, contributing to its growth while enriching the user experience.
 
 
+# 2. Important aspects of the UI/UX design
+
+This section provides an overview of the **UI/UX design** choices, as shown in the **Figma prototype**.
+
+- 1. Colour Palette and Rationale: we have selected an eco-friendly colour palette that includes green, black, and white. Further rationale for each colour choice will be explained later.
+- 2. Fonts: the fonts are selected, which are chosen for readability and to align with the app's aesthetic.
+- 3. Icons and Images: simple icons and neutral background images are used to enhance user experience and ensure clarity in the app's interface.
+- 4. UI Prototype: a description of the **UI prototype** design and why was it created this way.
+- 5. Navigational Patterns: a listing of the user-friendly navigational patterns which guide users through the app with ease.
+
 ### FIGMA
 
 
