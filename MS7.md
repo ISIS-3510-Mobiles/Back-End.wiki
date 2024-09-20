@@ -15,10 +15,13 @@ Each team will implement the same six views, ensuring consistency across both pl
 ## **1. Login/Register View**
 
 ### **Dart Team**
-<img width="496" alt="image" src="https://github.com/user-attachments/assets/0844aa7e-d5ae-4c30-899b-5fbdb2ca0f6f"> 
-<img width="497" alt="image" src="https://github.com/user-attachments/assets/c01a3c28-46e0-45f8-b4d6-b15ccf05d806">
 
-- **Description of the view:**  The Login/Register view in EcoStyle is designed to streamline user access while maintaining a seamless and user-friendly experience. The login screen allows users to enter their email and password with clear fields, offering a distinct call-to-action button for signing in. Additionally, the view includes a "Don't have an account? Register" option, guiding new users to the registration form. The registration screen captures essential user information such as email, password, name, address, and phone number, which ensures that all relevant details are stored for a personalized experience. The contrast and color palette, which includes dark green and lime green for buttons, enhances readability and provides a clean, eco-friendly look in line with the app’s values.
+<div style="display: flex; justify-content: space-between;">
+  <img src="https://github.com/user-attachments/assets/0844aa7e-d5ae-4c30-899b-5fbdb2ca0f6f" alt="Login View" width="48%">
+  <img src="https://github.com/user-attachments/assets/c01a3c28-46e0-45f8-b4d6-b15ccf05d806" alt="Register View" width="48%">
+</div>
+
+- **Description of the view:** The Login/Register view in EcoStyle is designed to streamline user access while maintaining a seamless and user-friendly experience. The login screen allows users to enter their email and password with clear fields, offering a distinct call-to-action button for signing in. Additionally, the view includes a "Don't have an account? Register" option, guiding new users to the registration form. The registration screen captures essential user information such as email, password, name, address, and phone number, which ensures that all relevant details are stored for a personalized experience. The contrast and color palette, which includes dark green and lime green for buttons, enhances readability and provides a clean, eco-friendly look in line with the app’s values.
 
 - [[GitHub Link Login]](https://github.com/ISIS-3510-Mobiles/Flutter/blob/main/ecostyle/lib/views/login_view.dart)
 - [[GitHub Link Register]](https://github.com/ISIS-3510-Mobiles/Flutter/blob/main/ecostyle/lib/views/register_view.dart)
