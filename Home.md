@@ -18,3 +18,4 @@ In this wiki, we add evidence of the team's weekly work.
 
 ## Sprint 2
 - [MS6](https://github.com/ISIS-3510-Mobiles/Back-End/wiki/MS6)
+- [MS7](https://github.com/ISIS-3510-Mobiles/Back-End/wiki/MS7)
