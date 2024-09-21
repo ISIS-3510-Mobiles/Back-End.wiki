@@ -59,7 +59,7 @@ Each team will implement the same six views, ensuring consistency across both pl
 ### **Kotlin Team**
 - **Upload Image:** 
  
-![image](https://github.com/user-attachments/assets/3b48d569-fc31-46bb-9fc0-2e133d513324)
+![image](https://github.com/user-attachments/assets/0199f256-0604-4448-ad6b-35236dd7ed9d)
 
 - **Description of the view:**  
 The List View serves as the primary shopping interface, showcasing multiple products in a neatly organized grid layout. Each product card features an image, the name "Item 1," and the price "$120,000," all clearly displayed for quick browsing. The grid format allows users to view multiple items simultaneously, promoting an efficient shopping experience. The heart icon next to each product suggests that users can easily favorite items for future reference. This view also includes a search bar at the top, designed with rounded corners for a modern look, and supports easy navigation with icons for accessing the menu and the shopping cart. The use of a clean, minimalistic design with a dark green (#012826) header provides a cohesive aesthetic that aligns with EcoStyle’s eco-conscious branding. This view is particularly useful for users who want to quickly scan through the product catalog and narrow down their choices using the search functionality.
