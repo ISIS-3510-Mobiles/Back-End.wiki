@@ -59,6 +59,8 @@ Each team will implement the same six views, ensuring consistency across both pl
 ### **Kotlin Team**
 - **Upload Image:** 
  
+![image](https://github.com/user-attachments/assets/3b48d569-fc31-46bb-9fc0-2e133d513324)
+
 - **Description of the view:**  
 The List View serves as the primary shopping interface, showcasing multiple products in a neatly organized grid layout. Each product card features an image, the name "Item 1," and the price "$120,000," all clearly displayed for quick browsing. The grid format allows users to view multiple items simultaneously, promoting an efficient shopping experience. The heart icon next to each product suggests that users can easily favorite items for future reference. This view also includes a search bar at the top, designed with rounded corners for a modern look, and supports easy navigation with icons for accessing the menu and the shopping cart. The use of a clean, minimalistic design with a dark green (#012826) header provides a cohesive aesthetic that aligns with EcoStyle’s eco-conscious branding. This view is particularly useful for users who want to quickly scan through the product catalog and narrow down their choices using the search functionality.
 
@@ -77,6 +79,8 @@ The List View serves as the primary shopping interface, showcasing multiple prod
 ### **Kotlin Team**
 - **Upload Image:** 
  
+![image](https://github.com/user-attachments/assets/a00d9473-1629-4b6c-88b7-2350a9dcc2a3)
+
 - **Description of the view:**  
 The Product Detail View offers a focused presentation of a single product, allowing users to explore it in greater detail. A large, high-quality product image dominates the upper section, making it easy for users to visualize the item they are interested in. The product name  is displayed prominently, followed by a bold price tag ensuring the key information is immediately visible. Below the price, a brief description of the product provides additional context, such as size and usage details, enhancing the user’s understanding of the item. The view includes two clear call-to-action buttons— "Comprar" (Buy) and "Agregar al Carrito" (Add to Cart)—to guide users toward the next steps in the purchasing process. The inclusion of a heart icon next to the price allows users to favorite the product for future reference. With its clean layout, this view is highly functional for users looking to make informed purchasing decisions. The consistent use of EcoStyle’s color palette, especially the dark green and lime green accents, helps maintain a cohesive user experience across different sections of the app.
 - **[GitHub Link]**
