@@ -15,9 +15,6 @@ Each team will implement the same six views, ensuring consistency across both pl
 ## **1. Login/Register View**
 
 ### **Dart Team**
-## **1. Login/Register View**
-
-### **Dart Team**
 
 | Login View | Register View |
 |------------|---------------|
