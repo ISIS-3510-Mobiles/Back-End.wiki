@@ -17,8 +17,8 @@ Each team will implement the same six views, ensuring consistency across both pl
 ### **Dart Team**
 
 <div style="display: flex; justify-content: space-between;">
-  <img src="https://github.com/user-attachments/assets/0844aa7e-d5ae-4c30-899b-5fbdb2ca0f6f" alt="Login View" width="48%">
-  <img src="https://github.com/user-attachments/assets/c01a3c28-46e0-45f8-b4d6-b15ccf05d806" alt="Register View" width="48%">
+  <img width="498" alt="image" src="https://github.com/user-attachments/assets/9154d4fe-e192-4ab3-8880-94865d4c5bfc">
+  <img width="498" alt="image" src="https://github.com/user-attachments/assets/e35a2920-8ea4-42e0-bb57-77cf65a71114">
 </div>
 
 - **Description of the view:** The Login/Register view in EcoStyle is designed to streamline user access while maintaining a seamless and user-friendly experience. The login screen allows users to enter their email and password with clear fields, offering a distinct call-to-action button for signing in. Additionally, the view includes a "Don't have an account? Register" option, guiding new users to the registration form. The registration screen captures essential user information such as email, password, name, address, and phone number, which ensures that all relevant details are stored for a personalized experience. The contrast and color palette, which includes dark green and lime green for buttons, enhances readability and provides a clean, eco-friendly look in line with the app’s values.
@@ -36,7 +36,7 @@ Each team will implement the same six views, ensuring consistency across both pl
 ## **2. Profile View**
 
 ### **Dart Team**
- <img width="499" alt="image" src="https://github.com/user-attachments/assets/6c47819b-1749-4a97-9440-778349e817a0">
+ <img width="500" alt="image" src="https://github.com/user-attachments/assets/9d4d3358-ef0f-4bd5-a4c8-14e4f15252f7">
 
 - **Description of the view:**  The Profile View in EcoStyle offers users a centralized hub to view and update their personal information. It displays a profile picture, along with fields for name, email, phone number, and address—all of which are neatly centered and easy to read, adhering to the app’s color palette for clarity and consistency. The inclusion of an "Update Data" button allows users to conveniently modify their profile details and navigate back to the registration form for further changes. This view is useful as it gives users control over their data in a visually clean interface, promoting engagement and trust while keeping the overall user experience smooth and intuitive.
 
