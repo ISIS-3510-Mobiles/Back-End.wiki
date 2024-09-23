@@ -119,7 +119,7 @@ Progress bars for each sustainability metric stipulated on the project descripti
 
 - **Description of the view:**  
 Progress bars for each sustainability metric stipulated on the project description.
-- **[GitHub Link]**
+- [**[GitHub Link]**] (https://github.com/ISIS-3510-Mobiles/Kotlin/blob/checkout-view/app/src/main/res/layout/activity_sustainability.xml)
 
 ---
 
@@ -159,6 +159,6 @@ Together, these views guide the user through the shopping experience, from revie
 
 - **Description of the view:**  
 
-- **[GitHub Link]**
+- [**[GitHub Link]**] (https://github.com/ISIS-3510-Mobiles/Kotlin/blob/checkout-view/app/src/main/res/layout/activity_checkout.xml)
 
 
