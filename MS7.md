@@ -91,13 +91,16 @@ The Product Detail View offers a focused presentation of a single product, allow
 
 ### **Dart Team**
 - **Upload Image:**  
+![image](https://github.com/user-attachments/assets/1d920352-0fa2-4690-b3d8-4cc1ba0a85a8)
+
 - **Description of the view:**  
+Progress bars for each sustainability metric stipulated on the project description.
 - **[GitHub Link]**
 
 ### **Kotlin Team**
 - **Upload Image:**  
 - **Description of the view:**  
-- **[GitHub Link]**
+- [**[GitHub Link]**](https://github.com/ISIS-3510-Mobiles/Flutter/tree/sustainability/flutter_application_1/lib/features/personalization/screens/sustainability)
 
 ---
 
