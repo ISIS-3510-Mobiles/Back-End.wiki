@@ -129,7 +129,7 @@ The Checkout View finalizes the purchase and collects the necessary details for 
 - Checkout Button: Allows the user to finalize the order, triggering a success confirmation message or completion process.
 
 Together, these views guide the user through the shopping experience, from reviewing their cart to completing their order.
-- **[GitHub Link]**
+- [**[GitHub Link]**](https://github.com/ISIS-3510-Mobiles/Flutter/tree/sustainability/flutter_application_1/lib/features/shop/screens)
 
 ### **Kotlin Team**
 - **Upload Image:**  
