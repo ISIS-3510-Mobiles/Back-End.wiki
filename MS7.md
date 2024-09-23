@@ -115,7 +115,10 @@ Progress bars for each sustainability metric stipulated on the project descripti
 
 ### **Kotlin Team**
 - **Upload Image:**  
+<img width="229" alt="Captura de pantalla 2024-09-21 a la(s) 3 44 19 a m" src="https://github.com/user-attachments/assets/66f3cfe6-8d2c-4925-89c8-b2ee7da2518b">
+
 - **Description of the view:**  
+Progress bars for each sustainability metric stipulated on the project description.
 - **[GitHub Link]**
 
 ---
@@ -152,7 +155,10 @@ Together, these views guide the user through the shopping experience, from revie
 
 ### **Kotlin Team**
 - **Upload Image:**  
+![purchase](https://github.com/user-attachments/assets/42555080-2882-4e8e-a392-6a7ce7395ec2)
+
 - **Description of the view:**  
+
 - **[GitHub Link]**
 
 
