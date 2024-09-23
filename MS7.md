@@ -118,11 +118,14 @@ Progress bars for each sustainability metric stipulated on the project descripti
 <img width="229" alt="Captura de pantalla 2024-09-21 a la(s) 3 44 19 a m" src="https://github.com/user-attachments/assets/66f3cfe6-8d2c-4925-89c8-b2ee7da2518b">
 
 - **Description of the view:**  
-- **Header:** Displays "EcoStyle" in white text against a dark green background. Next to the title is a search bar and a shopping cart icon.
-- **Input Fields:** Includes three grey input fields for entering the user's name, address, and phone number.
-- **Payment Methods:** Shows a section for payment methods, with "Nequi" listed as an option.
-- **Product and Price:** Sections for entering product quantity and displaying the total price.
-- **Complete Purchase Button:** A green button labeled "COMPLETE PURCHASE" for completing the transaction.
+- **Description of the view:**  
+- **Header:** Features "EcoStyle" in white text on a dark green background, with a search bar and a shopping cart icon.
+- **Circular Icon:** A large recycling symbol, representing sustainability and eco-friendly actions.
+- **Environmental Data:** Displays three horizontal bars indicating:
+  - **Water Saved:** Blue and grey bar.
+  - **Waste Diverted from Landfill:** Yellow and grey bar.
+  - **CO2 Emissions Prevented:** Green and grey bar.
+- **CO2 Emissions Bar:** A larger bar at the bottom highlights "CO2 Emissions Prevented" as the main focus.
 
 - [**[GitHub Link]**] (https://github.com/ISIS-3510-Mobiles/Kotlin/blob/checkout-view/app/src/main/res/layout/activity_sustainability.xml)
 
@@ -163,13 +166,12 @@ Together, these views guide the user through the shopping experience, from revie
 ![purchase](https://github.com/user-attachments/assets/42555080-2882-4e8e-a392-6a7ce7395ec2)
 
 - **Description of the view:**  
-- **Header:** Features "EcoStyle" in white text on a dark green background, with a search bar and a shopping cart icon.
-- **Circular Icon:** A large recycling symbol, representing sustainability and eco-friendly actions.
-- **Environmental Data:** Displays three horizontal bars indicating:
-  - **Water Saved:** Blue and grey bar.
-  - **Waste Diverted from Landfill:** Yellow and grey bar.
-  - **CO2 Emissions Prevented:** Green and grey bar.
-- **CO2 Emissions Bar:** A larger bar at the bottom highlights "CO2 Emissions Prevented" as the main focus.
+
+- **Header:** Displays "EcoStyle" in white text against a dark green background. Next to the title is a search bar and a shopping cart icon.
+- **Input Fields:** Includes three grey input fields for entering the user's name, address, and phone number.
+- **Payment Methods:** Shows a section for payment methods, with "Nequi" listed as an option.
+- **Product and Price:** Sections for entering product quantity and displaying the total price.
+- **Complete Purchase Button:** A green button labeled "COMPLETE PURCHASE" for completing the transaction.
 
 - [**[GitHub Link]**] (https://github.com/ISIS-3510-Mobiles/Kotlin/blob/checkout-view/app/src/main/res/layout/activity_checkout.xml)
 
