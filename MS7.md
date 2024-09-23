@@ -54,7 +54,8 @@ Each team will implement the same six views, ensuring consistency across both pl
 ### **Dart Team**
 ![image](https://github.com/user-attachments/assets/e22160ce-bf1c-4684-92d7-b140b3aa1ca8)
 
-- **Description of the view:**  
+- **Description of the view:** 
+The List of Items view showcases multiple product listings, all featuring the same "Uniandes hoodie" (just to preview the final product, it will include all the products offered in further micro-sprints).  The items are displayed in a grid format, with four identical product cards in a 2-columns layout. Each card contains a product image, the price ($120,000), and a short description ("Uniandes hoodie"). The design is clean and symmetrical, with a white background highlighting the items and a small heart icon under each card in order to add items to a favorites list. The consistent use of product cards offers a user-friendly browsing experience, allowing for quick scanning of available items. The search bar and navigation icons at the top facilitate easy product searching and cart access.
 
 - [[Github Link List]](https://github.com/ISIS-3510-Mobiles/Flutter/tree/list-details)
 
@@ -77,6 +78,7 @@ The List View serves as the primary shopping interface, showcasing multiple prod
 ![image](https://github.com/user-attachments/assets/7d156ea7-947a-4d13-9a62-6734ee3249f1)
 
 - **Description of the view:**  
+The Detail View provides a focused look at a specific product, in this case, a "Uniandes hoodie." The page highlights the product image at the center with a clear price label, "$120,000", followed by a description of the item, including size information and personal notes from the seller. The user is presented with two distinct green buttons, one for buying the product and another for adding it to the shopping cart, making the purchasing process straightforward and accessible. It also includes a button to go to the previous page (List of Items view) and a search button (not yet implemented with a search operation, but added nonetheless as it is supposed to work eventually).
 
 - [[Github Link Detail]](https://github.com/ISIS-3510-Mobiles/Flutter/tree/list-details)
 
