@@ -125,7 +125,7 @@ Progress bars for each sustainability metric stipulated on the project descripti
   - **Water Saved:** Blue and grey bar.
   - **Waste Diverted from Landfill:** Yellow and grey bar.
   - **CO2 Emissions Prevented:** Green and grey bar.
-- **CO2 Emissions Bar:** A larger bar at the bottom highlights "CO2 Emissions Prevented" as the main focus.
+- **Money Raised:** A larger bar at the bottom highlights "Money Raised" as the main focus.
 
 - [**[GitHub Link]**] (https://github.com/ISIS-3510-Mobiles/Kotlin/blob/checkout-view/app/src/main/res/layout/activity_sustainability.xml)
 
