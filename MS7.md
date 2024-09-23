@@ -36,7 +36,7 @@ Each team will implement the same six views, ensuring consistency across both pl
 ## **2. Profile View**
 
 ### **Dart Team**
- <img width="500" alt="image" src="https://github.com/user-attachments/assets/9d4d3358-ef0f-4bd5-a4c8-14e4f15252f7">
+ <img width="500" alt="image" src="https://github.com/user-attachments/assets/2cda1e69-e194-4856-a6d4-3f343f730cdd">
 
 - **Description of the view:**  The Profile View in EcoStyle offers users a centralized hub to view and update their personal information. It displays a profile picture, along with fields for name, email, phone number, and address—all of which are neatly centered and easy to read, adhering to the app’s color palette for clarity and consistency. The inclusion of an "Update Data" button allows users to conveniently modify their profile details and navigate back to the registration form for further changes. This view is useful as it gives users control over their data in a visually clean interface, promoting engagement and trust while keeping the overall user experience smooth and intuitive.
 
