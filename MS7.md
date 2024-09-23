@@ -105,7 +105,30 @@ The Product Detail View offers a focused presentation of a single product, allow
 
 ### **Dart Team**
 - **Upload Image:**  
+![image](https://github.com/user-attachments/assets/ef1b03ba-f86a-4331-ae13-f89f11b3cc3f)
+![image](https://github.com/user-attachments/assets/47201dc9-1b5e-4efe-91f6-828e3c463958)
+
 - **Description of the view:**  
+Cart View:
+
+The Cart View displays the list of items a user has added to their shopping cart. It typically includes:
+
+- Cart Items: A detailed list of products with each item's name, price, and quantity.
+- Buttons: Options to increase/decrease item quantities, remove items, or proceed to checkout.
+- Subtotal: Shows the total price of the items before any taxes, shipping, or discounts.
+
+This view allows users to review, modify, or remove items before proceeding to the payment process.
+Checkout View:
+
+The Checkout View finalizes the purchase and collects the necessary details for the order. It contains:
+
+- List of Cart Items: A summary of all items in the cart.
+- Subtotal, Shipping, and Total: A breakdown of the costs (subtotal, shipping, and final total).
+- Payment Methods: Options for users to choose their preferred payment method (e.g., Credit Card, Cash on Delivery).
+- Shipping Address: Displays the shipping details where the order will be delivered, with a placeholder address in this case.
+- Checkout Button: Allows the user to finalize the order, triggering a success confirmation message or completion process.
+
+Together, these views guide the user through the shopping experience, from reviewing their cart to completing their order.
 - **[GitHub Link]**
 
 ### **Kotlin Team**
