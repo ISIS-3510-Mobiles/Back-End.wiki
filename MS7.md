@@ -40,7 +40,7 @@ Each team will implement the same six views, ensuring consistency across both pl
 
 - **Description of the view:**  The Profile View in EcoStyle offers users a centralized hub to view and update their personal information. It displays a profile picture, along with fields for name, email, phone number, and address—all of which are neatly centered and easy to read, adhering to the app’s color palette for clarity and consistency. The inclusion of an "Update Data" button allows users to conveniently modify their profile details and navigate back to the registration form for further changes. This view is useful as it gives users control over their data in a visually clean interface, promoting engagement and trust while keeping the overall user experience smooth and intuitive.
 
-- [[GitHub Link Profile]](https://github.com/ISIS-3510-Mobiles/Flutter/blob/main/ecostyle/lib/views/profile_view.dart)
+- [[GitHub Link Profile]](https://github.com/ISIS-3510-Mobiles/Flutter/blob/profile/ecostyle/lib/views/profile_view.dart)
 
 ### **Kotlin Team**
 - **Upload Image:**  
