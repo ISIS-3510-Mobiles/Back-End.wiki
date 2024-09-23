@@ -52,9 +52,11 @@ Each team will implement the same six views, ensuring consistency across both pl
 ## **3. List View**
 
 ### **Dart Team**
-- **Upload Image:**  
+![image](https://github.com/user-attachments/assets/e22160ce-bf1c-4684-92d7-b140b3aa1ca8)
+
 - **Description of the view:**  
-- **[GitHub Link]**
+
+- [[Github Link List]](https://github.com/ISIS-3510-Mobiles/Flutter/tree/list-details)
 
 ### **Kotlin Team**
 - **Upload Image:** 
@@ -72,9 +74,11 @@ The List View serves as the primary shopping interface, showcasing multiple prod
 ## **4. Detail View**
 
 ### **Dart Team**
-- **Upload Image:**  
+![image](https://github.com/user-attachments/assets/7d156ea7-947a-4d13-9a62-6734ee3249f1)
+
 - **Description of the view:**  
-- **[GitHub Link]**
+
+- [[Github Link Detail]](https://github.com/ISIS-3510-Mobiles/Flutter/tree/list-details)
 
 ### **Kotlin Team**
 - **Upload Image:** 
