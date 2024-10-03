@@ -1,4 +1,4 @@
-# 1 List all the business questions that you will implement with their respective type (and rationale). (WIKI)
+# 1 List all the business questions that you will implement with their respective type
 
 ## Type 1 Business Question (App's Telemetry): 
 
@@ -85,4 +85,4 @@ Links to the implementations:
 Links to the implementations:
 | Implementation | Description |
 |----------------|-------------|
-| [Login View](https://github.com/ISIS-3510-Mobiles/Flutter/blob/login-register/ecostyle/lib/views/login_view.dart) | Contains the registration of the time of the app and other stadistics needed to fulfill BQ 2 Type 1 |
+| [Login View](https://github.com/ISIS-3510-Mobiles/Flutter/blob/login-register/ecostyle/lib/views/login_view.dart) | Contains the registration of the time of the app and other statistics needed to fulfill BQ 2 Type 1 |
