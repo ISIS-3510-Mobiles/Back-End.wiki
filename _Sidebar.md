@@ -18,3 +18,5 @@
 
 [MS7](https://github.com/ISIS-3510-Mobiles/Back-End/wiki/MS7)
 
+[Sprint2](https://github.com/ISIS-3510-Mobiles/Back-End/wiki/Sprint-2)
+
