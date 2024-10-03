@@ -75,10 +75,10 @@ Incorporating Firebase services in the Business Logic Layer offers secure user m
 Links to the implementations:
 | Implementation | Description |
 |----------------|-------------|
-| [Login View](https://github.com/ISIS-3510-Mobiles/Flutter/blob/login-register/ecostyle/lib/views/login_view.dart) | Contains the implementation of user login functionality, including email/password authentication and Face ID integration. |
-| [Profile View](https://github.com/ISIS-3510-Mobiles/Flutter/blob/login-register/ecostyle/lib/views/profile_view.dart) | Displays user profile information and allows users to manage their account details. |
-| [Firebase Options](https://github.com/ISIS-3510-Mobiles/Flutter/blob/login-register/ecostyle/lib/firebase_options.dart) | Contains Firebase configuration settings for the application, essential for enabling authentication features. |
-| [Main Application File](https://github.com/ISIS-3510-Mobiles/Flutter/blob/login-register/ecostyle/lib/main.dart) | Contains The Main view of the app |
+| [Login View](https://github.com/ISIS-3510-Mobiles/Flutter/blob/Checkpoint-Sprint-2/ecostyle/lib/views/login_view.dart) | Contains the implementation of user login functionality, including email/password authentication and Face ID integration. |
+| [Profile View](https://github.com/ISIS-3510-Mobiles/Flutter/blob/Checkpoint-Sprint-2/ecostyle/lib/views/profile_view.dart) | Displays user profile information and allows users to manage their account details. |
+| [Firebase Options](https://github.com/ISIS-3510-Mobiles/Flutter/blob/Checkpoint-Sprint-2/ecostyle/lib/firebase_options.dart) | Contains Firebase configuration settings for the application, essential for enabling authentication features. |
+| [Main Application File](https://github.com/ISIS-3510-Mobiles/Flutter/blob/Checkpoint-Sprint-2/ecostyle/lib/main.dart)| Contains The Main view of the app |
 
 # 7 Implement business questions (BQ).
 
@@ -86,4 +86,4 @@ Links to the implementations:
 Links to the implementations:
 | Implementation | Description |
 |----------------|-------------|
-| [Login View](https://github.com/ISIS-3510-Mobiles/Flutter/blob/login-register/ecostyle/lib/views/login_view.dart) | Contains the registration of the time of the app and other statistics needed to fulfill BQ 2 Type 1 |
+| [Login View](https://github.com/ISIS-3510-Mobiles/Flutter/blob/Checkpoint-Sprint-2/ecostyle/lib/views/login_view.dart) | Contains the registration of the time of the app and other statistics needed to fulfill BQ 2 Type 1 |
