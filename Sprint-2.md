@@ -14,8 +14,8 @@ The implementation of phone biometrics in the *Profile* view for secure password
 
 https://github.com/user-attachments/assets/20c34853-7fed-4ae9-b018-a98f1308c7a1
 
+https://github.com/user-attachments/assets/11b131a5-4482-4d99-97b2-201e664330ca
 
-https://github.com/user-attachments/assets/a8d1f221-6769-4289-9d24-d41f4b223234
 
 
 
@@ -30,7 +30,8 @@ https://github.com/user-attachments/assets/c1736e23-e6b5-44e5-9e0e-01aa01775c84
 
 - Successful Auth Firebase:
 
-https://github.com/user-attachments/assets/814adf47-8df0-4bdc-a41a-e20e99b54cd1
+https://github.com/user-attachments/assets/a8d1f221-6769-4289-9d24-d41f4b223234
+
 
 
 
