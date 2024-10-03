@@ -8,7 +8,8 @@ Dart - Context Q2: Knowing when users are most active can help tailor content de
 
 # 2 List all the implemented functionalities.
 
-- use of at least one sensor in the phone
+### Use of at least one sensor in the phone
+
 The implementation of phone biometrics in the *Profile* view for secure password changes, as well as in the login process, effectively fulfills the requirement of utilizing at least one sensor in the mobile app. By leveraging the phone's biometric sensors, such as fingerprint or face recognition, the app allows users to authenticate their identity seamlessly and securely during both login and password changes. This dual use enhances user experience by providing a convenient method for accessing their accounts and making secure updates, while also reinforcing the app's security measures. Integrating biometric authentication demonstrates an innovative use of the phone's capabilities, aligning with the goal of enhancing app functionality while prioritizing user safety.
 
 
@@ -20,7 +21,7 @@ https://github.com/user-attachments/assets/11b131a5-4482-4d99-97b2-201e664330ca
 
 
 
-- allow users authentication and use external services
+### Allow users authentication and use external services
 
 The implementation of Firebase for authentication in the Login-Register functionality fulfills key requirements for secure user management while allowing authentication through external services. By leveraging Firebase Authentication, the app ensures secure user sign-up, login, and session management, protecting sensitive data with built-in security features. This integration streamlines user management, making it easier for developers to handle authentication workflows efficiently, ultimately improving both security and usability in the app.
 
