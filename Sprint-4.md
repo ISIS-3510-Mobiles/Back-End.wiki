@@ -4,4 +4,4 @@
 
 [Teamwork video](https://youtu.be/6RJaugJ8ihA)
 
-[Ethics video]
+[Ethics video](https://youtu.be/CJ2DvW9XQpY)
